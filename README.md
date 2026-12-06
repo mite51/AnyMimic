@@ -4,7 +4,7 @@ AnyMimic turns an animated creature into one that supports its own weight. Start
 
 ![Spineback walking, with the authored reference on the left and the physically driven character on the right](docs/anymimic/spineback-walk.gif)
 
-[Quick start](#quick-start) · [How it works](#how-it-works) · [Full Mimic report](docs/full-mimic-report.md) · [Watch the 1,250 kg sphere test](docs/anymimic/study-heldout-1280.mp4)
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Full Mimic report](docs/full-mimic-report.md) · [Watch the 1,250 kg sphere test](https://github.com/user-attachments/assets/528672bd-4cd5-452a-ad49-202a1666ee54)
 
 ## What AnyMimic adds
 
@@ -69,7 +69,7 @@ We trained the [SuperMimic](https://github.com/HybridRobotics/supermimic) Spineb
 
 https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007
 
-**[Watch the 22-second comparison](docs/anymimic/all-controllers-comparison.mp4)** · [5.18 min](docs/anymimic/supermimic-05.180min.mp4) · [5.77 min](docs/anymimic/supermimic-05.770min.mp4) · [36.9 min](docs/anymimic/supermimic-36.900min.mp4) · [41.2 min](docs/anymimic/supermimic-41.200min.mp4)
+**[Watch the 22-second comparison](https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007)** · [5.18 min](https://github.com/user-attachments/assets/517906c1-ad4f-42c9-a0d8-a418e567eacc) · [5.77 min](https://github.com/user-attachments/assets/7d348bde-6727-483e-9d3a-f90921c688b6) · [36.9 min](https://github.com/user-attachments/assets/f649f3d4-49cd-4c65-93fa-44ff193ad000) · [41.2 min](https://github.com/user-attachments/assets/c1f13935-323d-4d79-a443-f7c10dc33d98)
 
 The collision-rig replay shows AnyMimic residual at upper left, ProtoMotions Mimic at upper right, Mini-Brain v5 at lower left and SuperMimic at lower right. The reference is centered at half the width and height of a controller panel, in its own column so it covers no controller. It uses seed 0 and phase-zero trial 0, with each panel labeled by its actual training time. Cameras follow each pelvis; forward travel starts at zero for each panel.
 

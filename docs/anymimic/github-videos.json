@@ -24,6 +24,138 @@
       "source_sha256": "6c211c589774bc2a8f5f7c4a1d8a5672894c860b6fb18933dd7633ec4e8f1533",
       "upload_sha256": "6c211c589774bc2a8f5f7c4a1d8a5672894c860b6fb18933dd7633ec4e8f1533",
       "upload_bytes": 3414566
+    },
+    "docs/anymimic/troll-authored.mp4": {
+      "url": "https://github.com/user-attachments/assets/f900cceb-32d5-4028-aae8-ed67d0ee0eec",
+      "source_sha256": "d2553c3ca60a579f64ae84b958ae32a650192e80acc3bfa2ef98039278e00016",
+      "upload_sha256": "d2553c3ca60a579f64ae84b958ae32a650192e80acc3bfa2ef98039278e00016",
+      "upload_bytes": 1991781
+    },
+    "docs/anymimic/troll-source-walk.mp4": {
+      "url": "https://github.com/user-attachments/assets/05c8b5ad-3da6-4a47-99b3-12a9f3a6d332",
+      "source_sha256": "ac53d86033b4829493f5c66ec5e139a22ccb0fda8e4fc1688813fdd80bea29da",
+      "upload_sha256": "ac53d86033b4829493f5c66ec5e139a22ccb0fda8e4fc1688813fdd80bea29da",
+      "upload_bytes": 1401103
+    },
+    "docs/anymimic/troll-source-run.mp4": {
+      "url": "https://github.com/user-attachments/assets/cba7634b-dc6a-429a-9e86-b6eb40c6c7b7",
+      "source_sha256": "b570b68db11e290ecdc6bdc2580ca56a77f671e23d04d7990476473731af6514",
+      "upload_sha256": "b570b68db11e290ecdc6bdc2580ca56a77f671e23d04d7990476473731af6514",
+      "upload_bytes": 1761882
+    },
+    "docs/anymimic/troll-source-display.mp4": {
+      "url": "https://github.com/user-attachments/assets/ba377519-c4b9-40bb-9e28-7e93d4c0a76e",
+      "source_sha256": "5691f2300ed08997165326fc7b3de6d9bfd53b35ac6947ed2571bae0d11a7bcb",
+      "upload_sha256": "5691f2300ed08997165326fc7b3de6d9bfd53b35ac6947ed2571bae0d11a7bcb",
+      "upload_bytes": 710682
+    },
+    "characters/cave_troll_meshy/reports/troll_contacts.mp4": {
+      "url": "https://github.com/user-attachments/assets/da1e2b90-e38d-4a97-ad4e-2c3cb6ebb546",
+      "source_sha256": "d956df5f7aa8c9369831ac2457bb83bef116185215bd865ec3137bb4676d334f",
+      "upload_sha256": "d956df5f7aa8c9369831ac2457bb83bef116185215bd865ec3137bb4676d334f",
+      "upload_bytes": 2492339
+    },
+    "characters/classic_jabberwocky/exports/authored-motions.mp4": {
+      "url": "https://github.com/user-attachments/assets/8a22d203-b091-4433-a867-ae4e2e55a443",
+      "source_sha256": "7ec8a19afb6be25eb49a1b112c6972cdf4be6b451dc1cfe141220acb6888879b",
+      "upload_sha256": "7ec8a19afb6be25eb49a1b112c6972cdf4be6b451dc1cfe141220acb6888879b",
+      "upload_bytes": 1357534
+    },
+    "characters/classic_jabberwocky/exports/physics-motions-colliders.mp4": {
+      "url": "https://github.com/user-attachments/assets/12aec619-5d62-4260-98bd-fa1544b841cd",
+      "source_sha256": "ad26471ba59815d7ecb68bc28d8b72f4501261b1c9dd5157184b73b7f6f74792",
+      "upload_sha256": "ad26471ba59815d7ecb68bc28d8b72f4501261b1c9dd5157184b73b7f6f74792",
+      "upload_bytes": 5322667
+    },
+    "characters/spineback/exports/authored-motions.mp4": {
+      "url": "https://github.com/user-attachments/assets/cfc11517-2c45-4c36-9340-3851d6865661",
+      "source_sha256": "afbb82a31f28224b90adbe93e4860142a8f20261fb9ecbfbcf39db45b2de81aa",
+      "upload_sha256": "afbb82a31f28224b90adbe93e4860142a8f20261fb9ecbfbcf39db45b2de81aa",
+      "upload_bytes": 3086135
+    },
+    "characters/spineback/exports/physics-motions-colliders.mp4": {
+      "url": "https://github.com/user-attachments/assets/e871452b-168b-4959-8f71-080b821ae2c6",
+      "source_sha256": "566e56d1a549a65596bdab71f255c6983485beaf6830f12819a067225a9730b9",
+      "upload_sha256": "566e56d1a549a65596bdab71f255c6983485beaf6830f12819a067225a9730b9",
+      "upload_bytes": 7458248
+    },
+    "characters/spineback/exports/spineback-heavy-sphere-drops.mp4": {
+      "url": "https://github.com/user-attachments/assets/8adc8c56-91af-417f-be1f-3d1c0cfa7113",
+      "source_sha256": "13cf34e2102776582916fcd7d927fffb8bcd0d154485f4d1d120c1b4e45a5cdd",
+      "upload_sha256": "13cf34e2102776582916fcd7d927fffb8bcd0d154485f4d1d120c1b4e45a5cdd",
+      "upload_bytes": 7721609
+    },
+    "characters/spineback/exports/spineback-sphere-drops-1250kg.mp4": {
+      "url": "https://github.com/user-attachments/assets/9f5917cf-568d-417b-83f2-63ebb7fc1dcc",
+      "source_sha256": "06661bc6fb77a27d1741b760f7d19836149ae582933e4678019df04f4596f60d",
+      "upload_sha256": "06661bc6fb77a27d1741b760f7d19836149ae582933e4678019df04f4596f60d",
+      "upload_bytes": 7880020
+    },
+    "docs/anymimic/supermimic-05.180min.mp4": {
+      "url": "https://github.com/user-attachments/assets/517906c1-ad4f-42c9-a0d8-a418e567eacc",
+      "source_sha256": "b542e10a8040c5dc573da55b72a79f439f74be51cf4b0e1a454684ce2647cce3",
+      "upload_sha256": "b542e10a8040c5dc573da55b72a79f439f74be51cf4b0e1a454684ce2647cce3",
+      "upload_bytes": 4778579
+    },
+    "docs/anymimic/supermimic-05.770min.mp4": {
+      "url": "https://github.com/user-attachments/assets/7d348bde-6727-483e-9d3a-f90921c688b6",
+      "source_sha256": "ec43365087f75cf2e4cb000ab6df3a3efb164a15deeb114a41df1106af675500",
+      "upload_sha256": "ec43365087f75cf2e4cb000ab6df3a3efb164a15deeb114a41df1106af675500",
+      "upload_bytes": 5045110
+    },
+    "docs/anymimic/supermimic-36.900min.mp4": {
+      "url": "https://github.com/user-attachments/assets/f649f3d4-49cd-4c65-93fa-44ff193ad000",
+      "source_sha256": "e21172d593b0216164688c6f89239412565af21fb573dc5e12b8afa0ab5a2403",
+      "upload_sha256": "e21172d593b0216164688c6f89239412565af21fb573dc5e12b8afa0ab5a2403",
+      "upload_bytes": 5098938
+    },
+    "docs/anymimic/supermimic-41.200min.mp4": {
+      "url": "https://github.com/user-attachments/assets/c1f13935-323d-4d79-a443-f7c10dc33d98",
+      "source_sha256": "4f5797d6f99152bcc29eccc4f207d55a65129dc82ac3e7eb07c9cba1d2bdd446",
+      "upload_sha256": "4f5797d6f99152bcc29eccc4f207d55a65129dc82ac3e7eb07c9cba1d2bdd446",
+      "upload_bytes": 5103853
+    },
+    "docs/anymimic/supermimic-pilot.mp4": {
+      "url": "https://github.com/user-attachments/assets/faeec030-4472-4739-8d09-4b40dec3ccfe",
+      "source_sha256": "19170c6ecf9c9b3153f41b185e33dc6ba0d6befcdd6b5e7710c00d1a4be1010e",
+      "upload_sha256": "19170c6ecf9c9b3153f41b185e33dc6ba0d6befcdd6b5e7710c00d1a4be1010e",
+      "upload_bytes": 5007332
+    },
+    "docs/anymimic/study-clean-1280.mp4": {
+      "url": "https://github.com/user-attachments/assets/de93a65a-9df5-4d00-94bd-a3b71b5b431f",
+      "source_sha256": "3a2b1eb089817600f9c3717b53c21b9d4a825cebec67a07f967f7ce558e8ecc4",
+      "upload_sha256": "b533a34c7cc6aa8472fae87e63d7b6399153800bfc44b6ef904d2fd05bcd6fc8",
+      "upload_bytes": 7238184
+    },
+    "docs/anymimic/study-heldout-1280.mp4": {
+      "url": "https://github.com/user-attachments/assets/528672bd-4cd5-452a-ad49-202a1666ee54",
+      "source_sha256": "815a49d5d7bf9c682b6d16de744d390782a8bb794195dfb3737af34a9c289621",
+      "upload_sha256": "480c6512f456f6f53ac1caadfe84c2591f3f34795529e26aa78fd6170866d848",
+      "upload_bytes": 6184403
+    },
+    "docs/anymimic/study-clean-640.mp4": {
+      "url": "https://github.com/user-attachments/assets/1275e52e-3dbe-4c05-b6e4-131e1616edbe",
+      "source_sha256": "dab4d0897a3e2fc81822fd3177df7b8a1cf78bed6fd5219b4252117980253908",
+      "upload_sha256": "ab19b80d842c1bbfd4b18b759259ca30d04f482772ba6cbc13ae8cc95868f28b",
+      "upload_bytes": 7264642
+    },
+    "docs/anymimic/study-heldout-640.mp4": {
+      "url": "https://github.com/user-attachments/assets/d054d61e-da4c-4eb0-a49d-5dc962e4a77f",
+      "source_sha256": "d9b1eaf6a8e0ca67108c9257cd12aa224b7f8d1da3c790f989a2ba5448fe762b",
+      "upload_sha256": "bee8e8ba87227818dad59809c58d859c96fdcc9da82d2819995b318c9aa73d7d",
+      "upload_bytes": 6128729
+    },
+    "characters/spineback/reports/comparison/spineback-impacts.mp4": {
+      "url": "https://github.com/user-attachments/assets/68a81994-d6a9-49ae-985d-49a382ffe8c6",
+      "source_sha256": "6c3394760e1d6702a09f2842d304a4346c27ec42e3e0ff32766d730cc7cd62b7",
+      "upload_sha256": "6c3394760e1d6702a09f2842d304a4346c27ec42e3e0ff32766d730cc7cd62b7",
+      "upload_bytes": 9592391
+    },
+    "characters/spineback/reports/comparison/spineback-clean.mp4": {
+      "url": "https://github.com/user-attachments/assets/1246d41c-a17e-427a-9944-3f37ca0683d8",
+      "source_sha256": "7c75e90ab69f0ec8aea2e5f37b895a0e951e7de207c401e5e2cdf6bf847299d1",
+      "upload_sha256": "7c75e90ab69f0ec8aea2e5f37b895a0e951e7de207c401e5e2cdf6bf847299d1",
+      "upload_bytes": 7829718
     }
   }
 }

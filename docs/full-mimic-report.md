@@ -16,11 +16,11 @@ Selected concept
 
 https://github.com/user-attachments/assets/8eea5052-dfae-43f8-99eb-459201e577ec
 
-Measured physics rollout · [Download MP4](../characters/cave_troll_meshy/reports/troll_walk.mp4)
+Measured physics rollout · [Open video](https://github.com/user-attachments/assets/8eea5052-dfae-43f8-99eb-459201e577ec)
 
 A Nano Banana concept became the Meshy troll. AnyMove captured two-view takes and trained a 27-landmark pose reader on 2,113 training samples with 89 validation samples. After 20 epochs the mean validation errors were 3.68 front-view pixels and 5.65 side-view pixels. The authored walk, run, stand and display became native motions. The physics pilot used the walk. Its one-update checkpoint reloaded after a directory move with the original path absent. The 4,271 kg rig has 22 bodies and 63 driven hinges. The selected update-100 controller took 3.13 PPO minutes and walked 26.14 m in 15.83 s on average, passing 10/10 trials. At update 280 it still passed 10/10, with slightly higher stance slip. Reference-only PD and disabled-drive controls both fell in the paired test.
 
-[Meshy source GLB](anymimic/troll-mesh.glb) · [Authored walk and angry run](anymimic/troll-authored.mp4) · Offline archive: Trained pose reader · [Captured take scores](anymimic/troll-takes.csv) · [Meshy job](anymimic/troll-mesh-task.json) · [Walk capture source](anymimic/troll-source-walk.mp4) · [Run capture source](anymimic/troll-source-run.mp4) · [Display capture source](anymimic/troll-source-display.mp4) · [Pose-reader training samples](anymimic/troll-reader-samples.jpg) · [Contact and reference overlay](../characters/cave_troll_meshy/reports/troll_contacts.mp4) · [Physics GLB](../characters/cave_troll_meshy/reports/troll_walk.glb) · [Relocation proof](../characters/cave_troll_meshy/reports/portability.json) · [Scored trials](../characters/cave_troll_meshy/reports/check100.json) · Offline archive: Full rig and checkpoint
+[Meshy source GLB](anymimic/troll-mesh.glb) · [Authored walk and angry run](https://github.com/user-attachments/assets/f900cceb-32d5-4028-aae8-ed67d0ee0eec) · Offline archive: Trained pose reader · [Captured take scores](anymimic/troll-takes.csv) · [Meshy job](anymimic/troll-mesh-task.json) · [Walk capture source](https://github.com/user-attachments/assets/05c8b5ad-3da6-4a47-99b3-12a9f3a6d332) · [Run capture source](https://github.com/user-attachments/assets/cba7634b-dc6a-429a-9e86-b6eb40c6c7b7) · [Display capture source](https://github.com/user-attachments/assets/ba377519-c4b9-40bb-9e28-7e93d4c0a76e) · [Pose-reader training samples](anymimic/troll-reader-samples.jpg) · [Contact and reference overlay](https://github.com/user-attachments/assets/da1e2b90-e38d-4a97-ad4e-2c3cb6ebb546) · [Physics GLB](../characters/cave_troll_meshy/reports/troll_walk.glb) · [Relocation proof](../characters/cave_troll_meshy/reports/portability.json) · [Scored trials](../characters/cave_troll_meshy/reports/check100.json) · Offline archive: Full rig and checkpoint
 
 ### Classic Jabberwocky
 
@@ -30,11 +30,11 @@ Selected concept
 
 https://github.com/user-attachments/assets/f7fe6296-21e9-4d08-bfba-456038618391
 
-Measured physics rollout · [Download MP4](../characters/classic_jabberwocky/exports/physics-motions.mp4)
+Measured physics rollout · [Open video](https://github.com/user-attachments/assets/f7fe6296-21e9-4d08-bfba-456038618391)
 
 The neutral-pose review moved the design from a dinosaur-like silhouette toward the supplied classic illustration. The approved GPT Image concept went through Meshy, then skinning. Its 2,949 kg physics rig has 36 bodies and 105 hinges. Across 16 starts per action the 180-update policy walked 9.64 m in 12.97 s, turned its head through 130°, whipped its tail through 112°, and cleared the ground with both feet by 1.79 m in the median jump. All jumps landed upright. Tail and wing tracking exceeded 1 m during the whip and jump. PPO took 8.66 minutes for 5,898,240 transitions.
 
-[Supplied illustration](../assets/jabberwocky/concepts/classic-reference.png) · [Meshy job](../characters/classic_jabberwocky/source/mesh-task.json) · [Meshy source GLB](../characters/classic_jabberwocky/source/meshy.glb) · [Authored four-action GLB](../characters/classic_jabberwocky/exports/jabberwocky.glb) · [Authored motion reel](../characters/classic_jabberwocky/exports/authored-motions.mp4) · [Physics collider reel](../characters/classic_jabberwocky/exports/physics-motions-colliders.mp4) · [Physics GLB](../characters/classic_jabberwocky/exports/jabberwocky-physics.glb) · [Action measurements](../characters/classic_jabberwocky/reports/measured.json) · Offline archive: Full rig and checkpoint
+[Supplied illustration](../assets/jabberwocky/concepts/classic-reference.png) · [Meshy job](../characters/classic_jabberwocky/source/mesh-task.json) · [Meshy source GLB](../characters/classic_jabberwocky/source/meshy.glb) · [Authored four-action GLB](../characters/classic_jabberwocky/exports/jabberwocky.glb) · [Authored motion reel](https://github.com/user-attachments/assets/8a22d203-b091-4433-a867-ae4e2e55a443) · [Physics collider reel](https://github.com/user-attachments/assets/12aec619-5d62-4260-98bd-fa1544b841cd) · [Physics GLB](../characters/classic_jabberwocky/exports/jabberwocky-physics.glb) · [Action measurements](../characters/classic_jabberwocky/reports/measured.json) · Offline archive: Full rig and checkpoint
 
 ### Spineback
 
@@ -44,11 +44,11 @@ Selected concept
 
 https://github.com/user-attachments/assets/a9887886-4b84-40f8-901c-dde298e65bc1
 
-Measured physics rollout · [Download MP4](../characters/spineback/exports/physics-motions.mp4)
+Measured physics rollout · [Open video](https://github.com/user-attachments/assets/a9887886-4b84-40f8-901c-dde298e65bc1)
 
 The supplied concept became a four-metre Meshy quadruped. Its 27-body rig weighs 1,304 kg and has 78 torque-limited hinges. The original residual controller took 6.04 PPO minutes. All 64 unperturbed starts finished upright. Median speeds were 1.34 m/s walking, 3.61 running and 0.68 stalking. The stalk carried its pelvis about 25 cm lower than the walk. The median jump cleared all four paws by 0.55 m. The 500 kg drops hit 11/11 times and all four actions finished upright. At 1,250 kg, all 11 again hit, but only stalk and jump finished upright. Each heavy sphere is about 96% of the character’s mass.
 
-[Meshy job](../characters/spineback/source/mesh-task.json) · [Meshy source GLB](../characters/spineback/source/model.glb) · [Authored four-action GLB](../characters/spineback/exports/spineback-authored.glb) · [Authored motion reel](../characters/spineback/exports/authored-motions.mp4) · [Physics collider reel](../characters/spineback/exports/physics-motions-colliders.mp4) · [Original physics GLB](../characters/spineback/exports/spineback-physics.glb) · [500 kg drops](../characters/spineback/exports/spineback-heavy-sphere-drops.mp4) · [Original 1,250 kg test](../characters/spineback/exports/spineback-sphere-drops-1250kg.mp4) · [Original scores](../characters/spineback/reports/release/summary.json)
+[Meshy job](../characters/spineback/source/mesh-task.json) · [Meshy source GLB](../characters/spineback/source/model.glb) · [Authored four-action GLB](../characters/spineback/exports/spineback-authored.glb) · [Authored motion reel](https://github.com/user-attachments/assets/cfc11517-2c45-4c36-9340-3851d6865661) · [Physics collider reel](https://github.com/user-attachments/assets/e871452b-168b-4959-8f71-080b821ae2c6) · [Original physics GLB](../characters/spineback/exports/spineback-physics.glb) · [500 kg drops](https://github.com/user-attachments/assets/8adc8c56-91af-417f-be1f-3d1c0cfa7113) · [Original 1,250 kg test](https://github.com/user-attachments/assets/9f5917cf-568d-417b-83f2-63ebb7fc1dcc) · [Original scores](../characters/spineback/reports/release/summary.json)
 
 ## Mimic training
 
@@ -72,7 +72,7 @@ The comparison asks two questions. Which complete recipe reproduces the motions 
 
 https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007
 
-[Download the controller comparison](anymimic/all-controllers-comparison.mp4). The 22-second collision-rig reel shows seed 0, trial 0, across walk, run, stalk and jump at real time. Baseline panels use their existing 1,280-update checkpoints. The four controller panels surround a centered reference at half their width and height, without overlap. Labels show their actual per-run training times: 37.52 minutes for AnyMimic residual, 35.63 for Mimic, 41.33 for v5 and 41.20 for SuperMimic. Each camera follows its own pelvis; the forward-travel counters start at zero independently. Tables below use all 16 starts per motion.
+[Open the controller comparison](https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007). The 22-second collision-rig reel shows seed 0, trial 0, across walk, run, stalk and jump at real time. Baseline panels use their existing 1,280-update checkpoints. The four controller panels surround a centered reference at half their width and height, without overlap. Labels show their actual per-run training times: 37.52 minutes for AnyMimic residual, 35.63 for Mimic, 41.33 for v5 and 41.20 for SuperMimic. Each camera follows its own pelvis; the forward-travel counters start at zero independently. Tables below use all 16 starts per motion.
 
 ### Fixed training budgets
 
@@ -130,7 +130,7 @@ Evaluation used the original study's 201 walk, 175 run, 194 stalk and 90 jump co
 
 ### Watch and reproduce
 
-Individual reference-versus-SuperMimic replays: [5.18 minutes](anymimic/supermimic-05.180min.mp4) · [5.77 minutes](anymimic/supermimic-05.770min.mp4) · [36.9 minutes](anymimic/supermimic-36.900min.mp4) · [41.2 minutes](anymimic/supermimic-41.200min.mp4).
+Individual reference-versus-SuperMimic replays: [5.18 minutes](https://github.com/user-attachments/assets/517906c1-ad4f-42c9-a0d8-a418e567eacc) · [5.77 minutes](https://github.com/user-attachments/assets/7d348bde-6727-483e-9d3a-f90921c688b6) · [36.9 minutes](https://github.com/user-attachments/assets/f649f3d4-49cd-4c65-93fa-44ff193ad000) · [41.2 minutes](https://github.com/user-attachments/assets/c1f13935-323d-4d79-a443-f7c10dc33d98).
 
 The final model includes converted reference clips, so a fresh SuperMimic replay does not require Isaac Lab or a ProtoMotions installation. From `characters/spineback`, with `uv` installed:
 
@@ -147,7 +147,7 @@ Run `./run supermimic timed` for a fresh experiment with all four fixed budgets.
 
 ## SuperMimic controller pilot
 
-[Watch the reference-versus-pilot replay](anymimic/supermimic-pilot.mp4). The 22-second collision-rig reel shows phase-zero trial 0 for walk, run, stalk and jump at real time. Reference is left and measured physics is right; each camera follows its own pelvis. This is one of the 16 scored starts per motion.
+[Watch the reference-versus-pilot replay](https://github.com/user-attachments/assets/faeec030-4472-4739-8d09-4b40dec3ccfe). The 22-second collision-rig reel shows phase-zero trial 0 for walk, run, stalk and jump at real time. Reference is left and measured physics is right; each camera follows its own pelvis. This is one of the 16 scored starts per motion.
 
 **The integration trains and reloads, but the small pilot did not learn usable motion.** On December 6, 2026, we added the [official SuperMimic learner](https://github.com/HybridRobotics/supermimic) as a separate Spineback controller. Its actor learns through a differentiable world model in MuJoCo-Warp/mjlab. This is a separate training route from the Isaac Lab PPO recipes above.
 
@@ -276,17 +276,17 @@ AnyMimic residual · clean had the shortest steady update time (1.81 s for 32,76
 
 ### How the four motions look
 
-[Watch the replay](anymimic/study-clean-1280.mp4)
+[Watch the replay](https://github.com/user-attachments/assets/de93a65a-9df5-4d00-94bd-a3b71b5b431f)
 
 Unperturbed tracking at update 1,280. Each row shows the same controller trained clean on the left and with drops on the right. The bottom two rows isolate live and masked loads in v5. Seed 0 and the first starting phase were selected before comparing performance. Orange contact labels mark measured airborne impulses near a character collider.
 
-[Watch the replay](anymimic/study-heldout-1280.mp4)
+[Watch the replay](https://github.com/user-attachments/assets/528672bd-4cd5-452a-ad49-202a1666ee54)
 
 Novel sphere timing and aim at update 1,280. Each row shows the same controller trained clean on the left and with drops on the right. The bottom two rows isolate live and masked loads in v5. Seed 0 and the first starting phase were selected before comparing performance. Orange contact labels mark measured airborne impulses near a character collider.
 
 Compare the same starts and sphere releases halfway through training.
 
-[640-update clean replay](anymimic/study-clean-640.mp4) · [640-update held-out replay](anymimic/study-heldout-640.mp4)
+[640-update clean replay](https://github.com/user-attachments/assets/1275e52e-3dbe-4c05-b6e4-131e1616edbe) · [640-update held-out replay](https://github.com/user-attachments/assets/d054d61e-da4c-4eb0-a49d-5dc962e4a77f)
 
 | Held-out upright / 16      | Walk | Run  | Stalk | Jump |
 |----------------------------|------|------|-------|------|
@@ -342,7 +342,7 @@ Seed zero resumed the five available pilot training states. The two matched v5 m
 
 Training with falling spheres improved Mini-Brain v5 from 14 to 39 upright finishes in 64 phase-varied impact trials. ProtoMotions Mimic stayed at 16 of 64 with either training condition. The original AnyMimic residual controller finished upright in 46 of 64 and reproduced the four unperturbed motions most closely.
 
-[Watch the replay](../characters/spineback/reports/comparison/spineback-impacts.mp4)
+[Watch the replay](https://github.com/user-attachments/assets/68a81994-d6a9-49ae-985d-49a382ffe8c6)
 
 The same test runs in each panel. Rows select the policy and columns select its training condition. Cyan outlines follow the rigid links, amber outlines mark paw colliders. Dark banded spheres are dynamic rigid bodies. Playback follows simulated time.
 
@@ -376,7 +376,7 @@ The original AnyMimic controller retained 13/16 walks, 16/16 stalks and 16/16 ju
 
 ### How well did the unperturbed motions track?
 
-[Watch the replay](../characters/spineback/reports/comparison/spineback-clean.mp4)
+[Watch the replay](https://github.com/user-attachments/assets/1246d41c-a17e-427a-9944-3f37ca0683d8)
 
 Each panel uses the first phase-zero trial. The table uses all 16 starts per action. Gait speed is signed distance along the authored forward axis divided by clip duration.
 
