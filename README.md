@@ -67,7 +67,7 @@ The [SuperMimic setup](characters/spineback/supermimic_adapter/README.md) reuses
 
 We trained the [SuperMimic](https://github.com/HybridRobotics/supermimic) Spineback port for **41.2 minutes on the RTX 5090**, saving fixed checkpoints at 5.18, 5.77, 36.9 and 41.2 minutes. The full-size actor and world model started fresh. The final model collected **4,822,016 real transitions**. Balance and walking improved, while the run, stalk and jump still missed their references.
 
-[![All four controllers with a half-size reference in the center](docs/anymimic/all-controllers-comparison.jpg)](docs/anymimic/all-controllers-comparison.mp4)
+https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007
 
 **[Watch the 22-second comparison](docs/anymimic/all-controllers-comparison.mp4)** · [5.18 min](docs/anymimic/supermimic-05.180min.mp4) · [5.77 min](docs/anymimic/supermimic-05.770min.mp4) · [36.9 min](docs/anymimic/supermimic-36.900min.mp4) · [41.2 min](docs/anymimic/supermimic-41.200min.mp4)
 

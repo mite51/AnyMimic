@@ -14,9 +14,9 @@ The AnyMimic workflow now requires an approved concept before Meshy generation. 
 
 Selected concept
 
-[Watch the replay](../characters/cave_troll_meshy/reports/troll_walk.mp4)
+https://github.com/user-attachments/assets/8eea5052-dfae-43f8-99eb-459201e577ec
 
-Measured physics rollout
+Measured physics rollout · [Download MP4](../characters/cave_troll_meshy/reports/troll_walk.mp4)
 
 A Nano Banana concept became the Meshy troll. AnyMove captured two-view takes and trained a 27-landmark pose reader on 2,113 training samples with 89 validation samples. After 20 epochs the mean validation errors were 3.68 front-view pixels and 5.65 side-view pixels. The authored walk, run, stand and display became native motions. The physics pilot used the walk. Its one-update checkpoint reloaded after a directory move with the original path absent. The 4,271 kg rig has 22 bodies and 63 driven hinges. The selected update-100 controller took 3.13 PPO minutes and walked 26.14 m in 15.83 s on average, passing 10/10 trials. At update 280 it still passed 10/10, with slightly higher stance slip. Reference-only PD and disabled-drive controls both fell in the paired test.
 
@@ -28,9 +28,9 @@ A Nano Banana concept became the Meshy troll. AnyMove captured two-view takes an
 
 Selected concept
 
-[Watch the replay](../characters/classic_jabberwocky/exports/physics-motions.mp4)
+https://github.com/user-attachments/assets/f7fe6296-21e9-4d08-bfba-456038618391
 
-Measured physics rollout
+Measured physics rollout · [Download MP4](../characters/classic_jabberwocky/exports/physics-motions.mp4)
 
 The neutral-pose review moved the design from a dinosaur-like silhouette toward the supplied classic illustration. The approved GPT Image concept went through Meshy, then skinning. Its 2,949 kg physics rig has 36 bodies and 105 hinges. Across 16 starts per action the 180-update policy walked 9.64 m in 12.97 s, turned its head through 130°, whipped its tail through 112°, and cleared the ground with both feet by 1.79 m in the median jump. All jumps landed upright. Tail and wing tracking exceeded 1 m during the whip and jump. PPO took 8.66 minutes for 5,898,240 transitions.
 
@@ -42,9 +42,9 @@ The neutral-pose review moved the design from a dinosaur-like silhouette toward 
 
 Selected concept
 
-[Watch the replay](../characters/spineback/exports/physics-motions.mp4)
+https://github.com/user-attachments/assets/a9887886-4b84-40f8-901c-dde298e65bc1
 
-Measured physics rollout
+Measured physics rollout · [Download MP4](../characters/spineback/exports/physics-motions.mp4)
 
 The supplied concept became a four-metre Meshy quadruped. Its 27-body rig weighs 1,304 kg and has 78 torque-limited hinges. The original residual controller took 6.04 PPO minutes. All 64 unperturbed starts finished upright. Median speeds were 1.34 m/s walking, 3.61 running and 0.68 stalking. The stalk carried its pelvis about 25 cm lower than the walk. The median jump cleared all four paws by 0.55 m. The 500 kg drops hit 11/11 times and all four actions finished upright. At 1,250 kg, all 11 again hit, but only stalk and jump finished upright. Each heavy sphere is about 96% of the character’s mass.
 
@@ -70,7 +70,9 @@ The comparison asks two questions. Which complete recipe reproduces the motions 
 
 **At 41.2 minutes, the current Spineback port finished upright in 54/64 trials and passed 0/64 continuous tracking trials.** Walking improved to 0.98 m/s with 16/16 upright finishes. Run, stalk and jump still missed their references. The existing AnyMimic residual, ProtoMotions Mimic and Mini-Brain v5 recipes passed 64/64 at their final budgets.
 
-[Watch all four controllers with the half-size reference in the middle](anymimic/all-controllers-comparison.mp4). The 22-second collision-rig reel shows seed 0, trial 0, across walk, run, stalk and jump at real time. Baseline panels use their existing 1,280-update checkpoints. The four controller panels surround a centered reference at half their width and height, without overlap. Labels show their actual per-run training times: 37.52 minutes for AnyMimic residual, 35.63 for Mimic, 41.33 for v5 and 41.20 for SuperMimic. Each camera follows its own pelvis; the forward-travel counters start at zero independently. Tables below use all 16 starts per motion.
+https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007
+
+[Download the controller comparison](anymimic/all-controllers-comparison.mp4). The 22-second collision-rig reel shows seed 0, trial 0, across walk, run, stalk and jump at real time. Baseline panels use their existing 1,280-update checkpoints. The four controller panels surround a centered reference at half their width and height, without overlap. Labels show their actual per-run training times: 37.52 minutes for AnyMimic residual, 35.63 for Mimic, 41.33 for v5 and 41.20 for SuperMimic. Each camera follows its own pelvis; the forward-travel counters start at zero independently. Tables below use all 16 starts per motion.
 
 ### Fixed training budgets
 

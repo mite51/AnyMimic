@@ -1,0 +1,29 @@
+{
+  "repository": "mite51/AnyMimic",
+  "videos": {
+    "docs/anymimic/all-controllers-comparison.mp4": {
+      "url": "https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007",
+      "source_sha256": "835346888f045208bebfcfa60bbcd9048bc6609d7293f3836a6547a289663f38",
+      "upload_sha256": "430c37eff6f925cd539ff9f3a0f8b44b0571ee49cc124da99e15952525179d13",
+      "upload_bytes": 6387312
+    },
+    "characters/cave_troll_meshy/reports/troll_walk.mp4": {
+      "url": "https://github.com/user-attachments/assets/8eea5052-dfae-43f8-99eb-459201e577ec",
+      "source_sha256": "929aa15763a035a7a208476c95145edcef878d2c8dbcfd3e6398d6eb8cd08f71",
+      "upload_sha256": "929aa15763a035a7a208476c95145edcef878d2c8dbcfd3e6398d6eb8cd08f71",
+      "upload_bytes": 2120222
+    },
+    "characters/classic_jabberwocky/exports/physics-motions.mp4": {
+      "url": "https://github.com/user-attachments/assets/f7fe6296-21e9-4d08-bfba-456038618391",
+      "source_sha256": "5ab7c4e0243e8f92f523c8f57914e0f630d2831674a58c2ec512bf140998a635",
+      "upload_sha256": "5ab7c4e0243e8f92f523c8f57914e0f630d2831674a58c2ec512bf140998a635",
+      "upload_bytes": 2331866
+    },
+    "characters/spineback/exports/physics-motions.mp4": {
+      "url": "https://github.com/user-attachments/assets/a9887886-4b84-40f8-901c-dde298e65bc1",
+      "source_sha256": "6c211c589774bc2a8f5f7c4a1d8a5672894c860b6fb18933dd7633ec4e8f1533",
+      "upload_sha256": "6c211c589774bc2a8f5f7c4a1d8a5672894c860b6fb18933dd7633ec4e8f1533",
+      "upload_bytes": 3414566
+    }
+  }
+}
