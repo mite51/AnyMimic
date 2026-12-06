@@ -1,0 +1,25 @@
+# Local simulator output and optimizer runs
+.ruff_cache/
+output/
+*.log
+*.lock.tmp
+results/*
+!results/spineback/
+results/spineback/*
+!results/spineback/last.ckpt
+!results/spineback/config.yaml
+!results/spineback/experiment_config.py
+!results/spineback/resolved_configs*
+!results/spineback/env_*.ckpt
+reports/**/*.npz
+reports/**/*.npy
+reports/long-study/*
+!reports/long-study/interpretation.html
+!reports/long-study/decision.json
+!reports/long-study/results.html
+reports/comparison/*
+!reports/comparison/measurements.json
+!reports/comparison/interpretation.json
+!reports/comparison/spineback-clean.mp4
+!reports/comparison/spineback-impacts.mp4
+reports/physics/

@@ -1,0 +1,3 @@
+motions:
+  - file: walk.motion
+    weight: 1.0

@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+export PYTHONPATH="$PWD:${PROTOMOTIONS_ROOT:-$HOME/Dev/ProtoMotions}${PYTHONPATH:+:$PYTHONPATH}"
+export OMNI_KIT_ACCEPT_EULA=YES ACCEPT_EULA=Y PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+python_bin=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
+export PROTO_PYTHON="$python_bin"
+name=$2
+case "$name" in
+  spineback) experiment=quadruped/experiment.py ;;
+  default-clean) experiment=comparison/default.py ;;
+  v5-clean) experiment=comparison/v5.py ;;
+  default-drops) experiment=comparison/default_drops.py ;;
+  v5-drops) experiment=comparison/v5_drops.py ;;
+  *) exit 2 ;;
+esac
+out="reports/comparison/$name"
+mkdir -p "$out"
+case "$1" in
+  train)
+    exec 9>"$out/train.lock"
+    flock 9
+    checkpoint="results/$name/last.ckpt"
+    if [[ -f $checkpoint ]] && "$python_bin" -c 'import sys,torch; sys.exit(int(torch.load(sys.argv[1],weights_only=False,map_location="cpu")["epoch"] != 160))' "$checkpoint"; then
+      exit 0
+    fi
+    exec ./run train --experiment-name "$name" --experiment-path "$experiment" --training-max-iterations 160 ;;
+  score)
+    export SPINE_SCORE=1 SPINE_OUT="$out/clean"
+    exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab --headless --num-envs 16 --checkpoint "results/$name/last.ckpt" --overrides agent.evaluator._target_=quadruped.evaluate.ActionEvaluator simulator.projectile.num_projectiles=0 ;;
+  impacts|panel)
+    environments=1
+    if [[ $1 == panel ]]; then
+      export SPINE_PHASE_PANEL=1
+      environments=32
+    fi
+    export SPINE_SPHERE_KG=1250 SPINE_OUT="$out/$1"
+    exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab --headless --num-envs "$environments" --checkpoint "results/$name/last.ckpt" --overrides agent.evaluator._target_=quadruped.impacts.ImpactEvaluator simulator.projectile.num_projectiles=3 "simulator.projectile.shapes=('sphere',)" "simulator.projectile.sphere_radius_range=(0.30,0.30)" simulator.projectile.density=11052.426603603844 simulator.projectile.hide_delay=60 ;;
+  *) exit 2 ;;
+esac

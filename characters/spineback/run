@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+proto=${PROTOMOTIONS_ROOT:-"$HOME/Dev/ProtoMotions"}
+python_bin=${PROTO_PYTHON:-python}
+if [[ -z ${PROTO_PYTHON:-} && -z ${VIRTUAL_ENV:-} && ${CONDA_DEFAULT_ENV:-base} == base &&
+      -x "$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python" ]]; then
+    python_bin="$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python"
+fi
+export PYTHONPATH="$PWD:$proto${PYTHONPATH:+:$PYTHONPATH}"
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-2}
+export OPENBLAS_NUM_THREADS=1
+command=${1:-help}
+if (( $# )); then shift; fi
+case "$command" in
+    build) exec "$python_bin" build.py "$@" ;;
+    check) exec "$python_bin" check_rig.py "$@" ;;
+    train|resume)
+        if [[ $command == resume && ! -f results/spineback/last.ckpt ]]; then
+            echo "Missing results/spineback/last.ckpt for resume" >&2
+            exit 1
+        fi
+        exec "$python_bin" -m protomotions.train_agent --robot-name quadruped.robot:build \
+            --simulator isaaclab --experiment-path quadruped/experiment.py \
+            --motion-file motions/library.yaml --headless --experiment-name spineback \
+            --num-envs 1024 --batch-size 4096 "$@" ;;
+    play) export SPINE_LIVE_SKIN=${SPINE_LIVE_SKIN:-1}
+        exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab \
+            --checkpoint results/spineback/last.ckpt "$@" ;;
+    score) export SPINE_SCORE=1
+        exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab --headless --num-envs 16 --checkpoint results/spineback/last.ckpt "$@" ;;
+    impacts)
+        export SPINE_SPHERE_KG=${1:-500}
+        density=$("$python_bin" -c 'import math, sys; mass = float(sys.argv[1]); assert math.isfinite(mass) and mass > 0, "mass must be positive and finite"; print(mass / (4 * math.pi * 0.30**3 / 3))' "$SPINE_SPHERE_KG")
+        exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab --headless \
+            --num-envs 1 --checkpoint results/spineback/last.ckpt --overrides \
+            agent.evaluator._target_=quadruped.impacts.ImpactEvaluator \
+            simulator.projectile.num_projectiles=3 "simulator.projectile.shapes=('sphere',)" \
+            "simulator.projectile.sphere_radius_range=(0.30,0.30)" \
+            "simulator.projectile.density=$density" simulator.projectile.hide_delay=60 ;;
+    render) exec "${BLENDER:-blender}" --factory-startup -b source/rigged.blend \
+            --python-exit-code 1 -P render.py -- "$@" ;;
+    *) echo "Usage: ./run {build|check|train|resume|play|score|impacts|render} [options]" >&2; exit 2 ;;
+esac

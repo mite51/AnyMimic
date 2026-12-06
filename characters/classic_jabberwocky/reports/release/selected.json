@@ -1,0 +1,18 @@
+{
+  "walk": {
+    "file": "walk.npz",
+    "trial": 6
+  },
+  "look_around": {
+    "file": "look_around.npz",
+    "trial": 5
+  },
+  "tail_whip": {
+    "file": "tail_whip.npz",
+    "trial": 2
+  },
+  "jump_attack": {
+    "file": "jump_attack.npz",
+    "trial": 7
+  }
+}

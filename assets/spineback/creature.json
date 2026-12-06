@@ -1,0 +1,69 @@
+{
+  "name": "spineback",
+  "noun": "spined quadruped",
+  "prep": {
+    "length_m": 4.0,
+    "axis": "y",
+    "rotz_deg": 0
+  },
+  "layout": {
+    "W_FRONT": 420,
+    "W_SIDE": 860,
+    "M_PER_PX": 0.006,
+    "GROUND_V": 630
+  },
+  "paint": {
+    "FL": {
+      "color": "#F53CD1",
+      "bones": [
+        "upperarm_L",
+        "forearm_L",
+        "pastern_L",
+        "fpaw_L"
+      ]
+    },
+    "FR": {
+      "color": "#2F6BFF",
+      "bones": [
+        "upperarm_R",
+        "forearm_R",
+        "pastern_R",
+        "fpaw_R"
+      ]
+    },
+    "HL": {
+      "color": "#FFD21F",
+      "bones": [
+        "thigh_L",
+        "shin_L",
+        "hock_L",
+        "hpaw_L"
+      ]
+    },
+    "HR": {
+      "color": "#19D3E0",
+      "bones": [
+        "thigh_R",
+        "shin_R",
+        "hock_R",
+        "hpaw_R"
+      ]
+    }
+  },
+  "feet": [
+    "fpaw_L",
+    "fpaw_R",
+    "hpaw_L",
+    "hpaw_R"
+  ],
+  "describe": "Pale ridged hide, swept dorsal spines, wedge-shaped head and long tapering tail.",
+  "colour_code": "front-left leg pink, front-right leg blue, hind-left leg yellow, hind-right leg cyan",
+  "count": "Exactly four legs, one tail, one head.",
+  "flank": "flank",
+  "limbs": "legs",
+  "camera": {
+    "cam": "-3.2,-3.0,1.6",
+    "target": "0,0,0.5",
+    "lens": 50
+  }
+}

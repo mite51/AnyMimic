@@ -1,0 +1,80 @@
+{
+  "extend": true,
+  "by_condition": {
+    "anymove-clean": {
+      "error_seeds": [
+        2
+      ],
+      "balance_seeds": [
+        0,
+        2
+      ]
+    },
+    "anymove-drops": {
+      "error_seeds": [
+        2
+      ],
+      "balance_seeds": []
+    },
+    "default-clean": {
+      "error_seeds": [
+        0,
+        1,
+        2
+      ],
+      "balance_seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "default-drops": {
+      "error_seeds": [
+        0,
+        1,
+        2
+      ],
+      "balance_seeds": [
+        1,
+        2
+      ]
+    },
+    "v5-clean": {
+      "error_seeds": [
+        0,
+        1,
+        2
+      ],
+      "balance_seeds": [
+        1
+      ]
+    },
+    "v5-drops": {
+      "error_seeds": [
+        1
+      ],
+      "balance_seeds": [
+        2
+      ]
+    },
+    "v5-off-clean": {
+      "error_seeds": [
+        0,
+        1,
+        2
+      ],
+      "balance_seeds": []
+    },
+    "v5-off-drops": {
+      "error_seeds": [
+        0,
+        1,
+        2
+      ],
+      "balance_seeds": [
+        0,
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ppo_updates": 160,
+  "environment_transitions": 5242880,
+  "environments": 1024,
+  "wall_training_minutes": 6.03593111038208,
+  "checkpoint_sha256": "813f5c8537f57c2fde2a973abe31e0f435110c6c50ac114b9e0b5f929ae87b92",
+  "relocated": true,
+  "peak_glb_sample_error_mm": 0.03396370643355356
+}

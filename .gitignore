@@ -15,3 +15,8 @@ assets/*/rigged/testpose*.png
 *.part
 # Patch's brand kit (Patch Pixel is Patch's own typeface): link or copy it here to rebuild the README art
 brand-kit
+
+# Local caches and private environment overrides
+.ruff_cache/
+.env.*
+!.env.example

@@ -1,14 +1,24 @@
 {
-  "name": "anymove",
-  "displayName": "anymove",
+  "name": "anymimic",
+  "displayName": "AnyMimic",
   "version": "0.1.1",
-  "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader trained on the creature, the rig fitted in both views, a GLB out. Skills for rigging, filming, training, capturing, packing and the H3 LoRA.",
+  "description": "Turn an AnyMove character into a physically driven creature with collision geometry, motion references and a Mini-Brain v5 controller in Isaac Lab.",
   "author": {
-    "name": "Patch",
-    "url": "https://patch.gg"
+    "name": "mite51",
+    "url": "https://github.com/mite51"
   },
-  "homepage": "https://github.com/Patch-gg/anymove",
-  "repository": "https://github.com/Patch-gg/anymove",
+  "homepage": "https://github.com/mite51/AnyMimic",
+  "repository": "https://github.com/mite51/AnyMimic",
   "license": "Apache-2.0",
-  "keywords": ["animation", "motion-capture", "mocap", "creature", "rigging", "blender", "dinov2", "video-generation", "gamedev"]
+  "keywords": [
+    "animation",
+    "motion-capture",
+    "mocap",
+    "creature",
+    "rigging",
+    "blender",
+    "dinov2",
+    "video-generation",
+    "gamedev"
+  ]
 }

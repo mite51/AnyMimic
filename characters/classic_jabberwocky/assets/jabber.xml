@@ -1,0 +1,363 @@
+<mujoco model="classic_jabberwocky">
+  <compiler angle="radian" inertiafromgeom="false" />
+  <option timestep="0.00416666667" integrator="implicitfast" />
+  <worldbody>
+    <body name="pelvis" pos="0 -1.53999996 1.08000004" quat="1 0 0 0">
+      <inertial pos="-0.00275292498 -0.208107402 -0.251699974" mass="91.59712" quat="-0.245304405 -0.659596777 0.245857993 0.666567091" diaginertia="3.05915057 9.02628133 9.4156694" />
+      <freejoint name="root" />
+      <geom name="pelvis_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="5.12379632e-16 -0.0400000112 0.059999991 7.68569448e-16 -0.0600000168 0.0899999865" size="0.45" />
+      <body name="spine1" pos="1.28094908e-15 -0.100000024 0.149999976" quat="0.580038494 0.814589066 9.30906413e-08 1.30733772e-07">
+        <inertial pos="-0.00342515303 0.129796127 0.407653043" mass="284.18432" quat="0.406323888 0.576155224 -0.569814812 0.422205087" diaginertia="21.719985 31.1580793 36.130437" />
+        <joint name="spine1_x" type="hinge" axis="1 0 0" limited="true" range="-0.34906585 0.34906585" armature="54.25433" />
+        <joint name="spine1_y" type="hinge" axis="0 1 0" limited="true" range="-0.261799388 0.261799388" armature="39.5947942" />
+        <joint name="spine1_z" type="hinge" axis="0 0 1" limited="true" range="-0.20943951 0.20943951" armature="42.3619641" />
+        <geom name="spine1_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="3.76086583e-15 0.110054529 -1.45435323e-08 5.64129875e-15 0.165081794 -2.18152984e-08" size="0.45" />
+        <body name="spine2" pos="-5.00357767e-15 0.275136316 1.55883966e-08" quat="0.997694018 -0.0678722786 -1.52686933e-07 -1.13985392e-08">
+          <inertial pos="0.00347665076 0.147167755 0.136945821" mass="136.35552" quat="-0.417700169 0.592365314 0.558744544 0.403031561" diaginertia="5.61122925 7.91874726 10.9540765" />
+          <joint name="spine2_x" type="hinge" axis="1 0 0" limited="true" range="-0.34906585 0.34906585" armature="43.3266113" />
+          <joint name="spine2_y" type="hinge" axis="0 1 0" limited="true" range="-0.261799388 0.261799388" armature="37.8427044" />
+          <joint name="spine2_z" type="hinge" axis="0 0 1" limited="true" range="-0.20943951 0.20943951" armature="32.8669142" />
+          <geom name="spine2_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-6.09898662e-16 0.101980383 -1.22189532e-08 -9.14847993e-16 0.152970575 -1.83284298e-08" size="0.358727296" />
+          <body name="chest" pos="1.95087894e-17 0.254950972 -1.30918915e-09" quat="0.995133336 -0.0985375257 -7.41436285e-09 -7.34173042e-10">
+            <inertial pos="0.00397660819 0.156608178 0.330877201" mass="10.77984" quat="0.712566745 -0.104144179 0.674521922 -0.162550916" diaginertia="0.0876259635 0.117892534 0.130900392" />
+            <joint name="chest_x" type="hinge" axis="1 0 0" limited="true" range="-0.34906585 0.34906585" armature="36.2441098" />
+            <joint name="chest_y" type="hinge" axis="0 1 0" limited="true" range="-0.261799388 0.261799388" armature="36.4319301" />
+            <joint name="chest_z" type="hinge" axis="0 0 1" limited="true" range="-0.20943951 0.20943951" armature="27.0916909" />
+            <geom name="chest_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-1.68753845e-15 0.15199995 -2.03847819e-08 -2.53130767e-15 0.227999926 -3.05771728e-08" size="0.423122687" />
+            <body name="neck" pos="0 0.379999876 -0" quat="0.996592676 0.082480536 1.48503882e-08 1.22905581e-09">
+              <inertial pos="0.00292902075 0.299454426 -0.0028537514" mass="140.32704" quat="-0.555119183 -0.44061525 0.574366387 0.409639046" diaginertia="4.24858712 9.40537517 10.0428935" />
+              <joint name="neck_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="11.2191882" />
+              <joint name="neck_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="7.63370816" />
+              <joint name="neck_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="3.83051901" />
+              <geom name="neck_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-6.17535272e-16 0.1409747 -1.86489414e-08 -2.57990707e-15 0.588956843 -7.79105875e-08" size="0.216884151" />
+              <body name="upper_neck" pos="2.13162823e-16 0.729931528 -7.15255745e-09" quat="0.894100414 0.447866553 9.97274485e-08 6.33022313e-08">
+                <inertial pos="0.00047621688 0.325694575 -0.104411229" mass="84.72576" quat="0.50426545 0.494247548 0.493175607 0.508147163" diaginertia="1.57454823 4.67139955 4.8167765" />
+                <joint name="upper_neck_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="8.04484319" />
+                <joint name="upper_neck_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="3.45944433" />
+                <joint name="upper_neck_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="4.7874819" />
+                <geom name="upper_neck_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-6.74239499e-16 0.112385892 -6.05050643e-09 -3.37741682e-15 0.562966129 -3.03083432e-08" size="0.172901346" />
+                <body name="nape" pos="5.23340713e-15 0.675351813 -2.06951217e-08" quat="0.831969654 0.554821138 3.9381585e-08 1.66566478e-07">
+                  <inertial pos="0.000946773916 0.418503275 -0.0815803421" mass="95.88384" quat="0.467927035 0.528660844 0.453797576 0.543718458" diaginertia="1.92582496 6.6577879 7.00114994" />
+                  <joint name="nape_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="4.06362915" />
+                  <joint name="nape_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="0.334100905" />
+                  <joint name="nape_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="3.91472907" />
+                  <geom name="nape_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-3.05898769e-15 0.117526605 1.97402875e-08 -1.83695441e-14 0.705759676 1.18542511e-07" size="0.180810139" />
+                  <body name="head" pos="1.08605694e-15 0.823286268 -3.12488089e-09" quat="0.99971156 0.0240165791 -1.73725821e-07 4.17352383e-09">
+                    <inertial pos="0.00152542373 0.26421763 -0.0118695148" mass="238.03904" quat="-0.253199144 -0.661332867 0.235092901 0.665778012" diaginertia="15.5152459 31.0559342 32.635617" />
+                    <joint name="head_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="0.59066612" />
+                    <joint name="head_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="0.29399673" />
+                    <joint name="head_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="0.463177295" />
+                    <geom name="head_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="7.78086639e-15 0.178877574 3.01347813e-08 1.65354012e-14 0.380139217 6.4040516e-08" size="0.275196226" />
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body name="clavicle_L" pos="0.109999999 0.22000003 0.00999999046" quat="0.566258612 0.505351288 0.485803815 -0.43355036">
+              <inertial pos="-0.0932561413 0.108124369 0.0481366601" mass="56.98816" quat="0.542596922 0.839824338 -0.0134912001 0.0100821465" diaginertia="1.41540743 1.48540734 2.15586849" />
+              <joint name="clavicle_L_x" type="hinge" axis="1 0 0" limited="true" range="-0.261799388 0.261799388" armature="1.39778778" />
+              <joint name="clavicle_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.174532925 0.174532925" armature="0.581874034" />
+              <joint name="clavicle_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.34906585 0.34906585" armature="1.1612836" />
+              <geom name="clavicle_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-1.11677478e-09 0.105905632 8.22146195e-10 -1.67516217e-09 0.158858449 1.23321929e-09" size="0.226563483" />
+              <body name="upperarm_L" pos="-1.15890018e-10 0.26476404 -3.37143988e-09" quat="0.524494926 0.378209008 0.735850471 0.200965427">
+                <inertial pos="-0.037656893 0.357634737 -0.0461653749" mass="36.37408" quat="0.631579732 0.296844685 0.304855335 0.648115345" diaginertia="0.291233779 2.56392457 2.57104755" />
+                <joint name="upperarm_L_x" type="hinge" axis="1 0 0" limited="true" range="-1.74532925 1.3962634" armature="1.02297959" />
+                <joint name="upperarm_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.785398163 0.785398163" armature="0.459324033" />
+                <joint name="upperarm_L_z" type="hinge" axis="0 0 1" limited="true" range="-1.57079633 0.785398163" armature="0.705082676" />
+                <geom name="upperarm_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="1.04106263e-08 0.0704774659 -5.95371485e-09 1.0943044e-07 0.740818068 -6.25819825e-08" size="0.108426835" />
+                <body name="forearm_L" pos="6.2276309e-08 0.811295243 -1.47682323e-08" quat="-0.562042809 0.685985875 0.430458473 -0.168037983">
+                  <inertial pos="-0.0466841613 0.356051654 -0.00417754356" mass="19.29024" quat="0.0160503763 0.777364005 0.628841922 0.00232932544" diaginertia="0.120903128 0.721626027 0.735221078" />
+                  <joint name="forearm_L_x" type="hinge" axis="1 0 0" limited="true" range="-2.44346095 0.0872664626" armature="0.457995873" />
+                  <joint name="forearm_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+                  <joint name="forearm_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.174532925 0.174532925" armature="0.460098847" />
+                  <geom name="forearm_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="7.79166399e-09 0.0501954545 -5.20874073e-09 9.70063176e-08 0.624934059 -6.48488895e-08" size="0.0772237853" />
+                  <body name="hand_L" pos="-4.12870849e-08 0.675129619 6.53319338e-09" quat="0.948968797 0.291932493 0.101762001 -0.0622746884">
+                    <inertial pos="0.0398017845 0.280151082 -0.0529028877" mass="38.1392" quat="0.124832079 0.793046822 0.594177931 -0.0494598562" diaginertia="0.885165061 1.57434821 1.75721319" />
+                    <joint name="hand_L_x" type="hinge" axis="1 0 0" limited="true" range="-1.04719755 1.04719755" armature="0.0552910392" />
+                    <joint name="hand_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.34906585 0.34906585" armature="0.03" />
+                    <joint name="hand_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.698131701 0.698131701" armature="0.0570288603" />
+                    <geom name="hand_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="2.9406646e-08 0.109663369 -6.93394127e-09 1.01137758e-07 0.377163287 -2.38477817e-08" size="0.168712897" />
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body name="clavicle_R" pos="-0.109999999 0.22000003 0.00999999046" quat="0.566258612 0.505351288 -0.485803815 0.43355036">
+              <inertial pos="0.10458326 0.104680339 0.0358104134" mass="50.17984" quat="0.791148806 -0.503849231 -0.175926375 -0.298779901" diaginertia="1.23291732 1.38902646 1.96130507" />
+              <joint name="clavicle_R_x" type="hinge" axis="1 0 0" limited="true" range="-0.261799388 0.261799388" armature="1.3976267" />
+              <joint name="clavicle_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.174532925 0.174532925" armature="0.587663235" />
+              <joint name="clavicle_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.34906585 0.34906585" armature="1.15909233" />
+              <geom name="clavicle_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="1.11677478e-09 0.105905632 8.22146195e-10 1.67516217e-09 0.158858449 1.23321929e-09" size="0.224332944" />
+              <body name="upperarm_R" pos="1.15890018e-10 0.26476404 -3.37143988e-09" quat="-0.524494926 -0.378209008 0.735850471 0.200965427">
+                <inertial pos="0.0655359357 0.305945804 -0.0471951948" mass="42.93024" quat="0.0108303133 0.667590629 0.744266167 0.0165326759" diaginertia="0.508656868 3.54062865 3.72070906" />
+                <joint name="upperarm_R_x" type="hinge" axis="1 0 0" limited="true" range="-1.74532925 1.3962634" armature="1.02861714" />
+                <joint name="upperarm_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.785398163 0.785398163" armature="0.468325619" />
+                <joint name="upperarm_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.785398163 1.57079633" armature="0.708395421" />
+                <geom name="upperarm_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-1.10104132e-08 0.0745378804 -6.29672591e-09 -1.08830653e-07 0.736757654 -6.22389714e-08" size="0.114673625" />
+                <body name="forearm_R" pos="-6.2276309e-08 0.811295243 -1.47682323e-08" quat="-0.562042809 0.685985875 -0.430458473 0.168037983">
+                  <inertial pos="0.0536034717 0.355343273 -0.00239550017" mass="18.02944" quat="0.0305461586 0.628895979 0.776513933 0.0241431683" diaginertia="0.108736207 0.628394021 0.638287905" />
+                  <joint name="forearm_R_x" type="hinge" axis="1 0 0" limited="true" range="-2.44346095 0.0872664626" armature="0.462461446" />
+                  <joint name="forearm_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+                  <joint name="forearm_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.174532925 0.174532925" armature="0.463533418" />
+                  <geom name="forearm_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-7.83476024e-09 0.0504730892 -5.23755065e-09 -9.69632213e-08 0.624656424 -6.48200796e-08" size="0.0776509155" />
+                  <body name="hand_R" pos="4.12870849e-08 0.675129619 6.53319338e-09" quat="0.948968797 0.291932493 -0.101762001 0.0622746884">
+                    <inertial pos="-0.0352517206 0.277457864 -0.0506467156" mass="39.02176" quat="0.0660246885 0.608825899 0.78614062 -0.0833947933" diaginertia="0.916588966 1.63425537 1.81229217" />
+                    <joint name="hand_R_x" type="hinge" axis="1 0 0" limited="true" range="-1.04719755 1.04719755" armature="0.0561974142" />
+                    <joint name="hand_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.34906585 0.34906585" armature="0.03" />
+                    <joint name="hand_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.698131701 0.698131701" armature="0.0577938533" />
+                    <geom name="hand_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-2.88220729e-08 0.107483377 -6.79610183e-09 -1.01722331e-07 0.379343279 -2.39856211e-08" size="0.165359062" />
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body name="wing_L" pos="0.25 0.229999979 -0.299999952" quat="0.91520819 -0.387628992 -0.0429671746 -0.1014473">
+              <inertial pos="-0.0399218137 0.559765625 -0.211453876" mass="135.72512" quat="-0.441493972 -0.505931608 0.648093188 0.359293057" diaginertia="8.20568375 34.5152345 41.1879596" />
+              <joint name="wing_L_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="8.34478208" />
+              <joint name="wing_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="2.56918099" />
+              <joint name="wing_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="10.023222" />
+              <geom name="wing_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-8.97656611e-09 0.114126241 3.87677866e-09 -9.87689317e-08 1.25572817 4.26560984e-08" size="0.175578777" />
+              <body name="sail_L" pos="-2.60198689e-08 1.36985389 -4.93894356e-08" quat="0.328961889 0.476751169 0.797761537 -0.167537841">
+                <inertial pos="0.156979645 0.943962223 0.251825196" mass="174.87296" quat="0.479168703 -0.510936224 -0.41789865 0.578534569" diaginertia="16.5906328 66.1732778 81.7684102" />
+                <joint name="sail_L_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="2.98030543" />
+                <joint name="sail_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="0.405169267" />
+                <joint name="sail_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="2.69656657" />
+                <geom name="sail_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="4.32255585e-09 0.153616479 -1.35005556e-08 7.18385904e-08 2.55302457 -2.24372089e-07" size="0.236332974" />
+              </body>
+            </body>
+            <body name="wing_R" pos="-0.25 0.229999979 -0.299999952" quat="0.91520819 -0.387628992 0.0429671746 0.1014473">
+              <inertial pos="0.0394604864 0.558006473 -0.209539659" mass="136.92288" quat="0.444050538 0.500872595 0.654713864 0.351134618" diaginertia="8.48580957 34.7967944 41.6450672" />
+              <joint name="wing_R_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="8.35175524" />
+              <joint name="wing_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="2.56712259" />
+              <joint name="wing_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="10.0162514" />
+              <geom name="wing_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="9.21569957e-09 0.117166536 3.98005507e-09 9.85297983e-08 1.25268788 4.2552822e-08" size="0.180256151" />
+              <body name="sail_R" pos="2.60198689e-08 1.36985389 -4.93894356e-08" quat="-0.328961889 -0.476751169 0.797761537 -0.167537841">
+                <inertial pos="-0.157157153 0.937379472 0.25182361" mass="175.5664" quat="-0.420071318 0.576364768 0.482958074 -0.508030748" diaginertia="16.902021 66.1049399 82.0127638" />
+                <joint name="sail_R_x" type="hinge" axis="1 0 0" limited="true" range="-0.959931089 0.959931089" armature="2.96493952" />
+                <joint name="sail_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.872664626 0.872664626" armature="0.407186809" />
+                <joint name="sail_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="2.68010099" />
+                <geom name="sail_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-4.47905957e-09 0.159178362 -1.39893607e-08 -7.16820866e-08 2.54746268 -2.23883284e-07" size="0.244889714" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="thigh_L" pos="0.389999986 0.00999999046 -0.0200001001" quat="-0.318168571 0.937183407 0.135432597 0.0459786206">
+        <inertial pos="-0.0880599308 0.146764277 -0.0925431762" mass="212.94912" quat="0.524352305 -0.4140606 -0.389453821 0.633982808" diaginertia="10.4687228 13.6932649 15.2354848" />
+        <joint name="thigh_L_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="8.43115047" />
+        <joint name="thigh_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="8.43115047" />
+        <joint name="thigh_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="8.43115047" />
+        <geom name="thigh_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-1.90732289e-08 0.128262444 4.06048211e-09 -6.496796e-08 0.436892432 1.38309691e-08" size="0.197326787" />
+        <body name="shin_L" pos="-2.71396303e-09 0.56515477 4.48251271e-09" quat="0.611167231 0.778028638 0.0544773085 0.134826844">
+          <inertial pos="-0.014263426 0.18588034 -0.00220475797" mass="20.61408" quat="0.697879936 0.016015484 -0.128594829 0.704393689" diaginertia="0.186126978 0.402425096 0.438262246" />
+          <joint name="shin_L_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="6.05059034" />
+          <joint name="shin_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="6.05059034" />
+          <joint name="shin_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="6.05059034" />
+          <geom name="shin_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="4.89783995e-09 0.0606497291 2.09019586e-09 2.81333166e-08 0.348373577 1.20061379e-08" size="0.0933072637" />
+          <body name="hock_L" pos="-1.1274865e-09 0.40902328 2.67830911e-09" quat="0.775364846 -0.61643292 -0.0164375548 -0.136196978">
+            <inertial pos="-0.0113930035 0.140086091 0.0219959531" mass="11.41024" quat="0.690445352 -0.109069751 -0.0754040918 0.711128138" diaginertia="0.0702856944 0.145875416 0.151245038" />
+            <joint name="hock_L_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="4.56274026" />
+            <joint name="hock_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="4.56274026" />
+            <joint name="hock_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="4.56274026" />
+            <geom name="hock_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-6.84387548e-09 0.0563533449 -2.24309675e-09 -2.97363175e-08 0.244852637 -9.74615004e-09" size="0.086697414" />
+            <body name="foot_L" pos="2.47967661e-09 0.301205826 2.07895089e-08" quat="0.948512996 -0.297198587 -0.0837829038 -0.070544465">
+              <inertial pos="0.00790452108 0.0907653566 0.0602163504" mass="17.27296" quat="0.940111276 -0.303857329 -0.0670323646 0.139169587" diaginertia="0.17075809 0.233307142 0.289109776" />
+              <joint name="foot_L_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="2.77732016" />
+              <joint name="foot_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="2.77732016" />
+              <joint name="foot_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="2.77732016" />
+              <geom name="foot_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="box" size="0.167070625 0.146827969 0.087" pos="0.0239290975 0.0803842753 0.0910688084" quat="0.237390799 0.955772262 0.168503374 0.0418521675" />
+              <body name="toe_L" pos="1.09125809e-10 0.204694926 3.71346179e-10" quat="0.987262494 -0.120440814 -0.0305891279 0.0993533249">
+                <inertial pos="0.0334540889 0.137754518 -0.00494660136" mass="20.42496" quat="0.996421814 -0.0560227219 -0.0369292605 -0.0513931141" diaginertia="0.21360264 0.460483686 0.579657776" />
+                <joint name="toe_L_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="0.743925042" />
+                <joint name="toe_L_y" type="hinge" axis="0 1 0" limited="true" range="-0.0872664626 0.0872664626" armature="0.743925042" />
+                <joint name="toe_L_z" type="hinge" axis="0 0 1" limited="true" range="-0.0872664626 0.0872664626" armature="0.743925042" />
+                <geom name="toe_L_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="box" size="0.221911366 0.166816109 0.052" pos="0.0404524434 0.186706572 0.0153558634" quat="0.118256823 0.99021124 0.073618778 0.0087919538" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="thigh_R" pos="-0.389999986 0.00999999046 -0.0200001001" quat="-0.318168563 0.9371834 -0.135432663 -0.0459786228">
+        <inertial pos="0.0891928817 0.136952356 -0.0884015728" mass="208.53632" quat="-0.347745717 0.638739538 0.57631364 -0.372756365" diaginertia="10.2836803 13.3216607 14.5087976" />
+        <joint name="thigh_R_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="8.43115047" />
+        <joint name="thigh_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="8.43115047" />
+        <joint name="thigh_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="8.43115047" />
+        <geom name="thigh_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="8.01406015e-09 0.12795076 5.58744023e-09 2.73838236e-08 0.437204233 1.90921299e-08" size="0.196847252" />
+        <body name="shin_R" pos="-1.46951526e-08 0.565154776 4.4825111e-09" quat="0.611167191 0.778028654 -0.0544773969 -0.134826897">
+          <inertial pos="0.0198068528 0.188411424 -0.00117646839" mass="20.488" quat="-0.693683346 -0.00920452424 -0.127032514 0.70892978" diaginertia="0.182868112 0.395975576 0.431754429" />
+          <joint name="shin_R_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="6.05059034" />
+          <joint name="shin_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="6.05059034" />
+          <joint name="shin_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="6.05059034" />
+          <geom name="shin_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="-3.30413187e-09 0.061897229 3.45240471e-09 -1.8529915e-08 0.347126095 1.93614445e-08" size="0.0952264761" />
+          <body name="hock_R" pos="1.68392497e-10 0.409023204 1.70135155e-08" quat="0.775364824 -0.616432945 0.0164375646 0.136196992">
+            <inertial pos="0.0170406511 0.141841003 0.0230715049" mass="11.3472" quat="0.671110537 0.181507791 0.18954169 0.693353818" diaginertia="0.0698315506 0.148991723 0.154238024" />
+            <joint name="hock_R_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="4.56274026" />
+            <joint name="hock_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="4.56274026" />
+            <joint name="hock_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="4.56274026" />
+            <geom name="hock_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="3.07327349e-09 0.0580946304 5.38480513e-09 1.28608722e-08 0.243111334 2.25340475e-08" size="0.0893763186" />
+            <body name="foot_R" pos="-5.30296084e-09 0.301205835 4.67125804e-09" quat="0.948512996 -0.297198585 0.0837828939 0.0705444827">
+              <inertial pos="-0.00583117464 0.0920542955 0.0598914023" mass="17.20992" quat="0.929881052 -0.324992662 0.0546873593 -0.163432836" diaginertia="0.169411803 0.238488393 0.293785357" />
+              <joint name="foot_R_x" type="hinge" axis="1 0 0" limited="true" range="-1.83259571 1.83259571" armature="2.77732016" />
+              <joint name="foot_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="2.77732016" />
+              <joint name="foot_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.959931089 0.959931089" armature="2.77732016" />
+              <geom name="foot_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="box" size="0.167278909 0.146811119 0.087" pos="-0.0219496414 0.0799784396 0.0909124189" quat="0.237390799 0.955772264 -0.168503361 -0.0418521759" />
+              <body name="toe_R" pos="3.36228698e-09 0.204694935 -6.53052783e-09" quat="0.987262497 -0.120440791 0.0305891448 -0.0993533184">
+                <inertial pos="-0.0305424095 0.137828865 -0.00547927687" mass="20.36192" quat="0.996097845 -0.0573161844 0.0322484637 0.0588555467" diaginertia="0.213349036 0.461505607 0.58339869" />
+                <joint name="toe_R_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="0.743925042" />
+                <joint name="toe_R_y" type="hinge" axis="0 1 0" limited="true" range="-0.0872664626 0.0872664626" armature="0.743925042" />
+                <joint name="toe_R_z" type="hinge" axis="0 0 1" limited="true" range="-0.0872664626 0.0872664626" armature="0.743925042" />
+                <geom name="toe_R_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="box" size="0.227092442 0.165196776 0.052" pos="-0.0404753977 0.187545631 0.0151556634" quat="0.118256844 0.990211238 -0.0736187753 -0.00879194191" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="tail1" pos="5.32907052e-15 0.289999962 -0.100000024" quat="0.99828618 -0.0585209636 3.06668819e-08 -1.79773492e-09">
+        <inertial pos="0.00285632902 0.145315767 0.0161277356" mass="221.5856" quat="0.521983728 0.473756051 0.523321347 0.478772347" diaginertia="11.134685 17.4086265 19.5667247" />
+        <joint name="tail1_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="10.9364987" />
+        <joint name="tail1_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.194984526" />
+        <joint name="tail1_z" type="hinge" axis="0 0 1" limited="true" range="-0.872664626 0.872664626" armature="10.8660562" />
+        <geom name="tail1_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="1.90124522e-15 0.162994601 -1.44730383e-08 6.08529462e-15 0.521695022 -4.63236941e-08" size="0.250760953" />
+        <body name="tail2" pos="9.19319416e-16 0.684689709 -1.49631118e-08" quat="0.999468544 0.0325979908 -3.07032034e-08 1.00139534e-09">
+          <inertial pos="0.00144 0.347130415 -0.0305125844" mass="63.04" quat="0.704949571 0.0247485864 0.0237226823 0.708428432" diaginertia="0.896983932 3.38157134 3.40579467" />
+          <joint name="tail2_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="6.09597529" />
+          <joint name="tail2_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+          <joint name="tail2_z" type="hinge" axis="0 0 1" limited="true" range="-0.872664626 0.872664626" armature="6.09282342" />
+          <geom name="tail2_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="5.28040427e-16 0.0928126653 -8.69050934e-09 3.85863866e-15 0.678225605 -6.35056211e-08" size="0.14278872" />
+          <body name="tail3" pos="2.43042312e-22 0.771038311 2.20032106e-09" quat="0.999862608 0.0165760238 2.97982307e-08 4.94003424e-10">
+            <inertial pos="0.00132013327 0.3611861 -0.0211534539" mass="38.20224" quat="0.700975371 0.0828142122 0.0661397046 0.705266528" diaginertia="0.300548199 2.35759616 2.36284051" />
+            <joint name="tail3_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="2.95318788" />
+            <joint name="tail3_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+            <joint name="tail3_z" type="hinge" axis="0 0 1" limited="true" range="-0.872664626 0.872664626" armature="2.95314603" />
+            <geom name="tail3_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="6.82297343e-16 0.0629246867 -6.02334864e-09 7.99369048e-15 0.737215929 -7.05686241e-08" size="0.096807218" />
+            <body name="tail4" pos="4.01202713e-17 0.800140656 -6.73106346e-10" quat="0.999978246 0.00659606465 -2.98016741e-08 1.9657799e-10">
+              <inertial pos="8.77192982e-05 0.433404077 -0.0115397661" mass="28.74624" quat="0.0213276685 0.706905119 -0.706769658 -0.0175195114" diaginertia="0.160589122 1.8750813 1.8858232" />
+              <joint name="tail4_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="1.18859415" />
+              <joint name="tail4_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+              <joint name="tail4_z" type="hinge" axis="0 0 1" limited="true" range="-0.872664626 0.872664626" armature="1.18843373" />
+              <geom name="tail4_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="2.53433889e-16 0.0516332572 -5.0490806e-09 4.16414471e-15 0.848380442 -8.29608951e-08" size="0.0794358001" />
+              <body name="tail5" pos="1.62669948e-22 0.900013858 6.29446852e-11" quat="0.999996471 -0.00265678027 1.77627732e-15 3.24749542e-17">
+                <inertial pos="0.000891719745 0.42032976 -0.0163241095" mass="19.79456" quat="-0.696887321 -0.117844659 0.114853981 0.698046748" diaginertia="0.0753427411 1.38453446 1.3854323" />
+                <joint name="tail5_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="0.301752955" />
+                <joint name="tail5_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+                <joint name="tail5_z" type="hinge" axis="0 0 1" limited="true" range="-0.872664626 0.872664626" armature="0.301590907" />
+                <geom name="tail5_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="2.27614734e-16 0.0454999946 -4.46202657e-09 4.37497749e-15 0.874554332 -8.57645084e-08" size="0.07" />
+                <body name="tail6" pos="3.0442044e-24 0.920054477 1.20119749e-09" quat="0.999850755 -0.0172761954 2.97978781e-08 -5.14870766e-10">
+                  <inertial pos="0.00112994437 0.404582297 -0.0145817338" mass="11.15808" quat="-0.678447473 0.18887334 -0.205068571 0.679693143" diaginertia="0.0250275312 0.701347001 0.701868934" />
+                  <joint name="tail6_x" type="hinge" axis="1 0 0" limited="true" range="-0.698131701 0.698131701" armature="0.0303273618" />
+                  <joint name="tail6_y" type="hinge" axis="0 1 0" limited="true" range="-0.698131701 0.698131701" armature="0.03" />
+                  <joint name="tail6_z" type="hinge" axis="0 0 1" limited="true" range="-0.872664626 0.872664626" armature="0.0302985128" />
+                  <geom name="tail6_collision" friction="1.0 0.005 0.0001" rgba="0.27 0.39 0.32 1" type="capsule" fromto="5.08300397e-16 0.0454999945 -4.11000068e-09 9.33271755e-15 0.835408746 -7.54622182e-08" size="0.07" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="spine1_x" joint="spine1_x" gear="1" forcelimited="true" forcerange="-60647.0264 60647.0264" />
+    <motor name="spine1_y" joint="spine1_y" gear="1" forcelimited="true" forcerange="-45977.1931 45977.1931" />
+    <motor name="spine1_z" joint="spine1_z" gear="1" forcelimited="true" forcerange="-52982.6851 52982.6851" />
+    <motor name="spine2_x" joint="spine2_x" gear="1" forcelimited="true" forcerange="-49949.7118 49949.7118" />
+    <motor name="spine2_y" joint="spine2_y" gear="1" forcelimited="true" forcerange="-42775.8038 42775.8038" />
+    <motor name="spine2_z" joint="spine2_z" gear="1" forcelimited="true" forcerange="-43468.3761 43468.3761" />
+    <motor name="chest_x" joint="chest_x" gear="1" forcelimited="true" forcerange="-44088.475 44088.475" />
+    <motor name="chest_y" joint="chest_y" gear="1" forcelimited="true" forcerange="-42056.3862 42056.3862" />
+    <motor name="chest_z" joint="chest_z" gear="1" forcelimited="true" forcerange="-36628.3933 36628.3933" />
+    <motor name="neck_x" joint="neck_x" gear="1" forcelimited="true" forcerange="-15414.3659 15414.3659" />
+    <motor name="neck_y" joint="neck_y" gear="1" forcelimited="true" forcerange="-11516.8731 11516.8731" />
+    <motor name="neck_z" joint="neck_z" gear="1" forcelimited="true" forcerange="-8798.24624 8798.24624" />
+    <motor name="upper_neck_x" joint="upper_neck_x" gear="1" forcelimited="true" forcerange="-11502.4119 11502.4119" />
+    <motor name="upper_neck_y" joint="upper_neck_y" gear="1" forcelimited="true" forcerange="-6930.66366 6930.66366" />
+    <motor name="upper_neck_z" joint="upper_neck_z" gear="1" forcelimited="true" forcerange="-8962.90058 8962.90058" />
+    <motor name="nape_x" joint="nape_x" gear="1" forcelimited="true" forcerange="-7360.5115 7360.5115" />
+    <motor name="nape_y" joint="nape_y" gear="1" forcelimited="true" forcerange="-1897.56487 1897.56487" />
+    <motor name="nape_z" joint="nape_z" gear="1" forcelimited="true" forcerange="-7170.69205 7170.69205" />
+    <motor name="head_x" joint="head_x" gear="1" forcelimited="true" forcerange="-2252.4299 2252.4299" />
+    <motor name="head_y" joint="head_y" gear="1" forcelimited="true" forcerange="-1540.1807 1540.1807" />
+    <motor name="head_z" joint="head_z" gear="1" forcelimited="true" forcerange="-2017.58823 2017.58823" />
+    <motor name="clavicle_L_x" joint="clavicle_L_x" gear="1" forcelimited="true" forcerange="-2487.99566 2487.99566" />
+    <motor name="clavicle_L_y" joint="clavicle_L_y" gear="1" forcelimited="true" forcerange="-1649.59831 1649.59831" />
+    <motor name="clavicle_L_z" joint="clavicle_L_z" gear="1" forcelimited="true" forcerange="-2284.06371 2284.06371" />
+    <motor name="clavicle_R_x" joint="clavicle_R_x" gear="1" forcelimited="true" forcerange="-2484.81515 2484.81515" />
+    <motor name="clavicle_R_y" joint="clavicle_R_y" gear="1" forcelimited="true" forcerange="-1654.62489 1654.62489" />
+    <motor name="clavicle_R_z" joint="clavicle_R_z" gear="1" forcelimited="true" forcerange="-2278.13417 2278.13417" />
+    <motor name="upperarm_L_x" joint="upperarm_L_x" gear="1" forcelimited="true" forcerange="-1863.88641 1863.88641" />
+    <motor name="upperarm_L_y" joint="upperarm_L_y" gear="1" forcelimited="true" forcerange="-1091.9816 1091.9816" />
+    <motor name="upperarm_L_z" joint="upperarm_L_z" gear="1" forcelimited="true" forcerange="-1585.44028 1585.44028" />
+    <motor name="upperarm_R_x" joint="upperarm_R_x" gear="1" forcelimited="true" forcerange="-1882.79582 1882.79582" />
+    <motor name="upperarm_R_y" joint="upperarm_R_y" gear="1" forcelimited="true" forcerange="-1134.01082 1134.01082" />
+    <motor name="upperarm_R_z" joint="upperarm_R_z" gear="1" forcelimited="true" forcerange="-1619.07453 1619.07453" />
+    <motor name="forearm_L_x" joint="forearm_L_x" gear="1" forcelimited="true" forcerange="-1011.17635 1011.17635" />
+    <motor name="forearm_L_y" joint="forearm_L_y" gear="1" forcelimited="true" forcerange="-208.077502 208.077502" />
+    <motor name="forearm_L_z" joint="forearm_L_z" gear="1" forcelimited="true" forcerange="-1016.58885 1016.58885" />
+    <motor name="forearm_R_x" joint="forearm_R_x" gear="1" forcelimited="true" forcerange="-1017.11323 1017.11323" />
+    <motor name="forearm_R_y" joint="forearm_R_y" gear="1" forcelimited="true" forcerange="-209.293301 209.293301" />
+    <motor name="forearm_R_z" joint="forearm_R_z" gear="1" forcelimited="true" forcerange="-1021.74234 1021.74234" />
+    <motor name="hand_L_x" joint="hand_L_x" gear="1" forcelimited="true" forcerange="-271.035814 271.035814" />
+    <motor name="hand_L_y" joint="hand_L_y" gear="1" forcelimited="true" forcerange="-141.747075 141.747075" />
+    <motor name="hand_L_z" joint="hand_L_z" gear="1" forcelimited="true" forcerange="-281.903531 281.903531" />
+    <motor name="hand_R_x" joint="hand_R_x" gear="1" forcelimited="true" forcerange="-275.042851 275.042851" />
+    <motor name="hand_R_y" joint="hand_R_y" gear="1" forcelimited="true" forcerange="-142.171629 142.171629" />
+    <motor name="hand_R_z" joint="hand_R_z" gear="1" forcelimited="true" forcerange="-285.777362 285.777362" />
+    <motor name="thigh_L_x" joint="thigh_L_x" gear="1" forcelimited="true" forcerange="-59018.0533 59018.0533" />
+    <motor name="thigh_L_y" joint="thigh_L_y" gear="1" forcelimited="true" forcerange="-59018.0533 59018.0533" />
+    <motor name="thigh_L_z" joint="thigh_L_z" gear="1" forcelimited="true" forcerange="-59018.0533 59018.0533" />
+    <motor name="thigh_R_x" joint="thigh_R_x" gear="1" forcelimited="true" forcerange="-59018.0533 59018.0533" />
+    <motor name="thigh_R_y" joint="thigh_R_y" gear="1" forcelimited="true" forcerange="-59018.0533 59018.0533" />
+    <motor name="thigh_R_z" joint="thigh_R_z" gear="1" forcelimited="true" forcerange="-59018.0533 59018.0533" />
+    <motor name="shin_L_x" joint="shin_L_x" gear="1" forcelimited="true" forcerange="-42354.1324 42354.1324" />
+    <motor name="shin_L_y" joint="shin_L_y" gear="1" forcelimited="true" forcerange="-42354.1324 42354.1324" />
+    <motor name="shin_L_z" joint="shin_L_z" gear="1" forcelimited="true" forcerange="-42354.1324 42354.1324" />
+    <motor name="shin_R_x" joint="shin_R_x" gear="1" forcelimited="true" forcerange="-42354.1324 42354.1324" />
+    <motor name="shin_R_y" joint="shin_R_y" gear="1" forcelimited="true" forcerange="-42354.1324 42354.1324" />
+    <motor name="shin_R_z" joint="shin_R_z" gear="1" forcelimited="true" forcerange="-42354.1324 42354.1324" />
+    <motor name="hock_L_x" joint="hock_L_x" gear="1" forcelimited="true" forcerange="-31939.1818 31939.1818" />
+    <motor name="hock_L_y" joint="hock_L_y" gear="1" forcelimited="true" forcerange="-31939.1818 31939.1818" />
+    <motor name="hock_L_z" joint="hock_L_z" gear="1" forcelimited="true" forcerange="-31939.1818 31939.1818" />
+    <motor name="hock_R_x" joint="hock_R_x" gear="1" forcelimited="true" forcerange="-31939.1818 31939.1818" />
+    <motor name="hock_R_y" joint="hock_R_y" gear="1" forcelimited="true" forcerange="-31939.1818 31939.1818" />
+    <motor name="hock_R_z" joint="hock_R_z" gear="1" forcelimited="true" forcerange="-31939.1818 31939.1818" />
+    <motor name="foot_L_x" joint="foot_L_x" gear="1" forcelimited="true" forcerange="-19441.2411 19441.2411" />
+    <motor name="foot_L_y" joint="foot_L_y" gear="1" forcelimited="true" forcerange="-19441.2411 19441.2411" />
+    <motor name="foot_L_z" joint="foot_L_z" gear="1" forcelimited="true" forcerange="-19441.2411 19441.2411" />
+    <motor name="foot_R_x" joint="foot_R_x" gear="1" forcelimited="true" forcerange="-19441.2411 19441.2411" />
+    <motor name="foot_R_y" joint="foot_R_y" gear="1" forcelimited="true" forcerange="-19441.2411 19441.2411" />
+    <motor name="foot_R_z" joint="foot_R_z" gear="1" forcelimited="true" forcerange="-19441.2411 19441.2411" />
+    <motor name="toe_L_x" joint="toe_L_x" gear="1" forcelimited="true" forcerange="-5207.47529 5207.47529" />
+    <motor name="toe_L_y" joint="toe_L_y" gear="1" forcelimited="true" forcerange="-5207.47529 5207.47529" />
+    <motor name="toe_L_z" joint="toe_L_z" gear="1" forcelimited="true" forcerange="-5207.47529 5207.47529" />
+    <motor name="toe_R_x" joint="toe_R_x" gear="1" forcelimited="true" forcerange="-5207.47529 5207.47529" />
+    <motor name="toe_R_y" joint="toe_R_y" gear="1" forcelimited="true" forcerange="-5207.47529 5207.47529" />
+    <motor name="toe_R_z" joint="toe_R_z" gear="1" forcelimited="true" forcerange="-5207.47529 5207.47529" />
+    <motor name="tail1_x" joint="tail1_x" gear="1" forcelimited="true" forcerange="-9354.85997 9354.85997" />
+    <motor name="tail1_y" joint="tail1_y" gear="1" forcelimited="true" forcerange="-1655.5435 1655.5435" />
+    <motor name="tail1_z" joint="tail1_z" gear="1" forcelimited="true" forcerange="-9238.05577 9238.05577" />
+    <motor name="tail2_x" joint="tail2_x" gear="1" forcelimited="true" forcerange="-5264.20482 5264.20482" />
+    <motor name="tail2_y" joint="tail2_y" gear="1" forcelimited="true" forcerange="-359.574889 359.574889" />
+    <motor name="tail2_z" joint="tail2_z" gear="1" forcelimited="true" forcerange="-5261.87402 5261.87402" />
+    <motor name="tail3_x" joint="tail3_x" gear="1" forcelimited="true" forcerange="-2954.53583 2954.53583" />
+    <motor name="tail3_y" joint="tail3_y" gear="1" forcelimited="true" forcerange="-158.826287 158.826287" />
+    <motor name="tail3_z" joint="tail3_z" gear="1" forcelimited="true" forcerange="-2954.01578 2954.01578" />
+    <motor name="tail4_x" joint="tail4_x" gear="1" forcelimited="true" forcerange="-1497.08317 1497.08317" />
+    <motor name="tail4_y" joint="tail4_y" gear="1" forcelimited="true" forcerange="-87.3090188 87.3090188" />
+    <motor name="tail4_z" joint="tail4_z" gear="1" forcelimited="true" forcerange="-1497.04537 1497.04537" />
+    <motor name="tail5_x" joint="tail5_x" gear="1" forcelimited="true" forcerange="-546.020473 546.020473" />
+    <motor name="tail5_y" joint="tail5_y" gear="1" forcelimited="true" forcerange="-39.5200592 39.5200592" />
+    <motor name="tail5_z" joint="tail5_z" gear="1" forcelimited="true" forcerange="-546.143536 546.143536" />
+    <motor name="tail6_x" joint="tail6_x" gear="1" forcelimited="true" forcerange="-107.262729 107.262729" />
+    <motor name="tail6_y" joint="tail6_y" gear="1" forcelimited="true" forcerange="-25 25" />
+    <motor name="tail6_z" joint="tail6_z" gear="1" forcelimited="true" forcerange="-106.989921 106.989921" />
+    <motor name="wing_L_x" joint="wing_L_x" gear="1" forcelimited="true" forcerange="-9755.29321 9755.29321" />
+    <motor name="wing_L_y" joint="wing_L_y" gear="1" forcelimited="true" forcerange="-4810.33848 4810.33848" />
+    <motor name="wing_L_z" joint="wing_L_z" gear="1" forcelimited="true" forcerange="-10322.8355 10322.8355" />
+    <motor name="wing_R_x" joint="wing_R_x" gear="1" forcelimited="true" forcerange="-9784.24605 9784.24605" />
+    <motor name="wing_R_y" joint="wing_R_y" gear="1" forcelimited="true" forcerange="-4819.1158 4819.1158" />
+    <motor name="wing_R_z" joint="wing_R_z" gear="1" forcelimited="true" forcerange="-10347.5562 10347.5562" />
+    <motor name="sail_L_x" joint="sail_L_x" gear="1" forcelimited="true" forcerange="-4348.45322 4348.45322" />
+    <motor name="sail_L_y" joint="sail_L_y" gear="1" forcelimited="true" forcerange="-1492.89429 1492.89429" />
+    <motor name="sail_L_z" joint="sail_L_z" gear="1" forcelimited="true" forcerange="-3983.59482 3983.59482" />
+    <motor name="sail_R_x" joint="sail_R_x" gear="1" forcelimited="true" forcerange="-4335.1175 4335.1175" />
+    <motor name="sail_R_y" joint="sail_R_y" gear="1" forcelimited="true" forcerange="-1497.51412 1497.51412" />
+    <motor name="sail_R_z" joint="sail_R_z" gear="1" forcelimited="true" forcerange="-3973.84935 3973.84935" />
+  </actuator>
+</mujoco>

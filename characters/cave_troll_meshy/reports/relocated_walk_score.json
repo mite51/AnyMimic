@@ -1,0 +1,257 @@
+{
+  "steps": 476,
+  "dt": 0.03333333333333333,
+  "seed": 1200,
+  "simulated_mass_kg": 4271.2119140625,
+  "resets_after_initialization": 0,
+  "push_impulse_Ns": 768.8181762695312,
+  "trials": [
+    {
+      "mode": "policy",
+      "reset_seed": 1200,
+      "phase_s": 0.9136838692851837,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.152645111083984,
+      "forward_m_s": 1.6517460346221924,
+      "reference_m_s": 1.6535663604736328,
+      "foot_strikes": {
+        "L": 11,
+        "R": 10
+      },
+      "mean_body_error_m": 0.1153891310095787,
+      "median_toe_slip_m": 0.001513834809884429,
+      "saturated_fraction": 0.009270374816593305,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.03457736895421054
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1201,
+      "phase_s": 0.7043892510167785,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.186859130859375,
+      "forward_m_s": 1.6539069414138794,
+      "reference_m_s": 1.6535654067993164,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.1172686517238617,
+      "median_toe_slip_m": 0.0017837778432294726,
+      "saturated_fraction": 0.009370414832599707,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.029729191961318582
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1202,
+      "phase_s": 0.0730434637516316,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.115074157714844,
+      "forward_m_s": 1.649373173713684,
+      "reference_m_s": 1.6535673141479492,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11660613864660263,
+      "median_toe_slip_m": 0.001722598448395729,
+      "saturated_fraction": 0.008970254768574097,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.03198854070999854
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1203,
+      "phase_s": 0.09581889525723764,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.111026763916016,
+      "forward_m_s": 1.6491174697875977,
+      "reference_m_s": 1.653568148612976,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11658906191587448,
+      "median_toe_slip_m": 0.002428065985441208,
+      "saturated_fraction": 0.009403761504601841,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.033115281765493984
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1204,
+      "phase_s": 1.084443793205991,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.138214111328125,
+      "forward_m_s": 1.650834560394287,
+      "reference_m_s": 1.6535654067993164,
+      "foot_strikes": {
+        "L": 11,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11592492461204529,
+      "median_toe_slip_m": 0.002341390587389469,
+      "saturated_fraction": 0.009170334800586901,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.036131689893819194
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1205,
+      "phase_s": 1.271589452743575,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.19683074951172,
+      "forward_m_s": 1.6545367240905762,
+      "reference_m_s": 1.6535624265670776,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11778832972049713,
+      "median_toe_slip_m": 0.0016538092168048024,
+      "saturated_fraction": 0.009103641456582634,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.029320036793362394
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1206,
+      "phase_s": 0.2779966030578927,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.07853889465332,
+      "forward_m_s": 1.6470656394958496,
+      "reference_m_s": 1.653568148612976,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11645163595676422,
+      "median_toe_slip_m": 0.0022982029477134347,
+      "saturated_fraction": 0.009770574896625316,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.031060839030329843
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1207,
+      "phase_s": 0.2813997919553199,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.07587242126465,
+      "forward_m_s": 1.6468971967697144,
+      "reference_m_s": 1.653568148612976,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11646463721990585,
+      "median_toe_slip_m": 0.0019393224501982331,
+      "saturated_fraction": 0.00963718820861678,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.03403064018944318
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1208,
+      "phase_s": 0.7607025274419476,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.176586151123047,
+      "forward_m_s": 1.6532580852508545,
+      "reference_m_s": 1.6535654067993164,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11765055358409882,
+      "median_toe_slip_m": 0.0029514384223148227,
+      "saturated_fraction": 0.009737228224623183,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.03042850719925335
+    },
+    {
+      "mode": "policy",
+      "reset_seed": 1209,
+      "phase_s": 0.49406681829297916,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.14507293701172,
+      "forward_m_s": 1.6512677669525146,
+      "reference_m_s": 1.653563380241394,
+      "foot_strikes": {
+        "L": 10,
+        "R": 10
+      },
+      "mean_body_error_m": 0.1170177087187767,
+      "median_toe_slip_m": 0.0026321447221562266,
+      "saturated_fraction": 0.009503801520608243,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.03100918449718513
+    },
+    {
+      "mode": "reference_PD",
+      "reset_seed": 1200,
+      "phase_s": 0.9136838692851837,
+      "fell": true,
+      "first_done": 10,
+      "displacement_m": 2.2627458572387695,
+      "forward_m_s": 0.14291027188301086,
+      "reference_m_s": 1.6535658836364746,
+      "foot_strikes": {
+        "L": 12,
+        "R": 14
+      },
+      "mean_body_error_m": 11.312241554260254,
+      "median_toe_slip_m": 0.09701957181096077,
+      "saturated_fraction": 0.02284247032146192,
+      "walk_gate_passed": false,
+      "median_stance_slip_m": 0.014036412317480717
+    },
+    {
+      "mode": "drives_disabled",
+      "reset_seed": 1200,
+      "phase_s": 0.9136838692851837,
+      "fell": true,
+      "first_done": 7,
+      "displacement_m": 4.39519739151001,
+      "forward_m_s": 0.27759140729904175,
+      "reference_m_s": 1.6535658836364746,
+      "foot_strikes": {
+        "L": 5,
+        "R": 17
+      },
+      "mean_body_error_m": 9.978012084960938,
+      "median_toe_slip_m": 0.042119527235627174,
+      "saturated_fraction": 0.0,
+      "walk_gate_passed": false,
+      "median_stance_slip_m": 0.00844331440104199
+    },
+    {
+      "mode": "lateral_push",
+      "reset_seed": 1200,
+      "phase_s": 0.9136838692851837,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 26.1514892578125,
+      "forward_m_s": 1.6516730785369873,
+      "reference_m_s": 1.6535654067993164,
+      "foot_strikes": {
+        "L": 11,
+        "R": 10
+      },
+      "mean_body_error_m": 0.11513826251029968,
+      "median_toe_slip_m": 0.0014012407045811415,
+      "saturated_fraction": 0.00923702814459117,
+      "walk_gate_passed": true,
+      "median_stance_slip_m": 0.0347342496572928
+    }
+  ]
+}

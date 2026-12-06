@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+root=$PWD
+base=$root/reports/comparison
+export BLENDER=${BLENDER:-$HOME/Downloads/blender-5.2.1-linux-x64/blender}
+export PROTO_PYTHON=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
+# Reload the policies from an independent copy for the phase-matched controls.
+stage=$(mktemp -d -t anymove-spineback-panel.XXXXXXXX)
+trap 'rm -rf -- "$stage"' EXIT
+mkdir -p "$stage/source"
+cp -a --reflink=auto comparison quadruped assets motions results character.json run "$stage/"
+cp -a source/rig.json "$stage/source/"
+export PYTHONPATH=${PROTOMOTIONS_ROOT:-$HOME/Dev/ProtoMotions}
+for name in spineback default-clean v5-clean default-drops v5-drops; do
+    if [[ ! -f "$base/$name.panel.ok" ]]; then
+        for attempt in 1 2; do
+            if timeout --kill-after=10s 180s "$stage/comparison/job" panel "$name" >> "$base/$name.panel.log" 2>&1; then break; fi
+            if [[ $attempt == 2 ]]; then exit 1; fi
+        done
+        test -s "$stage/reports/comparison/$name/panel/jump.npz"
+        mkdir -p "$base/$name/panel"
+        cp "$stage/reports/comparison/$name/panel/"*.npz "$base/$name/panel/"
+        sha256sum "$stage/results/$name/last.ckpt" > "$base/$name.panel.ok"
+    fi
+done
+"$PROTO_PYTHON" comparison/measure.py
+"$PROTO_PYTHON" comparison/reels.py

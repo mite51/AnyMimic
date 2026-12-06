@@ -1,0 +1,42 @@
+{
+  "spineback-authored.glb": {
+    "jump": {
+      "duration_s": 3.1666667461395264,
+      "channels": 81
+    },
+    "run": {
+      "duration_s": 6.300000190734863,
+      "channels": 81
+    },
+    "stalk": {
+      "duration_s": 6.933333396911621,
+      "channels": 81
+    },
+    "walk": {
+      "duration_s": 7.199999809265137,
+      "channels": 81
+    }
+  },
+  "spineback-physics.glb": {
+    "jump": {
+      "duration_s": 2.9666666984558105,
+      "channels": 81,
+      "worst_sampled_joint_position_error_m": 3.112493104039465e-05
+    },
+    "run": {
+      "duration_s": 5.800000190734863,
+      "channels": 81,
+      "worst_sampled_joint_position_error_m": 3.3963706433553554e-05
+    },
+    "stalk": {
+      "duration_s": 6.433333396911621,
+      "channels": 81,
+      "worst_sampled_joint_position_error_m": 2.6971380178839405e-05
+    },
+    "walk": {
+      "duration_s": 6.666666507720947,
+      "channels": 81,
+      "worst_sampled_joint_position_error_m": 3.193194299364268e-05
+    }
+  }
+}

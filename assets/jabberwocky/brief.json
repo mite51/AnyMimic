@@ -1,0 +1,26 @@
+{
+  "concept": "concepts/classic-neutral-02.png",
+  "source": "GPT Image",
+  "sha256": "2d23d7c32ffa6af2f74765095dcc05ee6fb7333b17ca8c69bab8ff4453fafb48",
+  "status": "approved",
+  "motions": [
+    {
+      "name": "walk",
+      "intent": "Travel forward with alternating planted feet and a repeatable stride."
+    },
+    {
+      "name": "look_around",
+      "intent": "Keep both feet planted, turn the head and neck to scan both sides, then return to neutral."
+    },
+    {
+      "name": "tail_whip",
+      "intent": "Wind up, sweep the articulated tail, and recover balance."
+    },
+    {
+      "name": "jump_attack",
+      "intent": "Crouch, push off, make a forward airborne lunge, and land under control.",
+      "height_target": "Aim for peak clearance of the lowest hind foot equal to 0.5 times neutral standing height, measured from the ground to the crown. Record both hind-foot clearance and center-of-mass rise. Report achieved height if the rig cannot reach the target."
+    }
+  ],
+  "design_reference": "concepts/classic-reference.png"
+}

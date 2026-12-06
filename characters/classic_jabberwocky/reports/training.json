@@ -1,0 +1,8 @@
+{
+  "ppo_updates": 180,
+  "transitions": 5898240,
+  "parallel_environments": 1024,
+  "steps_per_update_per_environment": 32,
+  "wall_training_minutes": 8.658113479614258,
+  "checkpoint_sha256": "857eee0a047c2d857913b3a85060d80d93da2ace815c7e5d0b5a845db640f04f"
+}

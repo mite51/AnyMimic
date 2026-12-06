@@ -1,2 +1,10 @@
-# Line endings stay LF on every OS: bash on Windows reads a script with CRLF as commands ending in .
+# Keep shell scripts usable on every platform.
 * text=auto eol=lf
+
+# Unified diffs use a leading space on blank context lines.
+*.patch whitespace=-blank-at-eol,-blank-at-eof
+*.gif binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.glb binary

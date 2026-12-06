@@ -1,0 +1,29 @@
+{
+  "steps": 36,
+  "dt": 0.03333333333333333,
+  "seed": 701,
+  "simulated_mass_kg": 4271.2119140625,
+  "resets_after_initialization": 0,
+  "push_impulse_Ns": null,
+  "trials": [
+    {
+      "mode": "policy",
+      "reset_seed": 701,
+      "phase_s": 1.4611215977633225,
+      "fell": false,
+      "first_done": null,
+      "displacement_m": 1.8673732280731201,
+      "forward_m_s": 1.6006057262420654,
+      "reference_m_s": 1.6945610046386719,
+      "foot_strikes": {
+        "L": 1,
+        "R": 1
+      },
+      "mean_body_error_m": 0.12311505526304245,
+      "median_toe_slip_m": 0.0005758045008406043,
+      "saturated_fraction": 0.014109347442680775,
+      "median_stance_slip_m": null,
+      "walk_gate_passed": false
+    }
+  ]
+}

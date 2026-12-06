@@ -1,0 +1,2808 @@
+robot:
+  asset:
+    asset_root: assets
+    self_collisions: 'False'
+    asset_file_name: spineback.xml
+    replace_cylinder_with_capsule: None
+    thickness: None
+    max_angular_velocity: None
+    max_linear_velocity: None
+    density: None
+    angular_damping: None
+    linear_damping: None
+    disable_gravity: None
+    fix_base_link: None
+  common_naming_to_robot_body_names:
+    all_left_foot_bodies:
+    - fpaw_L
+    - hpaw_L
+    all_right_foot_bodies:
+    - fpaw_R
+    - hpaw_R
+    all_left_hand_bodies:
+    - fpaw_L
+    all_right_hand_bodies:
+    - fpaw_R
+    head_body_name:
+    - head
+    torso_body_name:
+    - chest
+  default_root_height: '1.68'
+  semantic_forward_axis_xy: (0.0, -1.0)
+  default_dof_pos:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  contact_bodies:
+  - fpaw_L
+  - hpaw_L
+  - fpaw_R
+  - hpaw_R
+  trackable_bodies_subset:
+  - pelvis
+  - spine
+  - chest
+  - neck
+  - head
+  - upperarm_L
+  - forearm_L
+  - pastern_L
+  - fpaw_L
+  - upperarm_R
+  - forearm_R
+  - pastern_R
+  - fpaw_R
+  - tail1
+  - tail2
+  - tail3
+  - tail4
+  - tail5
+  - tail6
+  - thigh_L
+  - shin_L
+  - hock_L
+  - hpaw_L
+  - thigh_R
+  - shin_R
+  - hock_R
+  - hpaw_R
+  non_termination_contact_bodies:
+  - fpaw_L
+  - hpaw_L
+  - fpaw_R
+  - hpaw_R
+  init_state: None
+  reset_noise: None
+  mimic_small_marker_bodies: None
+  anchor_body_name: None
+  contact_pairs_multiplier: '16'
+  control:
+    override_control_info:
+      spine_x:
+        stiffness: '224111.06871066042'
+        damping: '22411.106871066044'
+        armature: '8.300409952246682'
+        friction: None
+        effort_limit: '14535.656517245821'
+        velocity_limit: '18.0'
+      spine_y:
+        stiffness: '78553.77463027697'
+        damping: '7855.377463027696'
+        armature: '2.9093990603806286'
+        friction: None
+        effort_limit: '7303.532894813507'
+        velocity_limit: '18.0'
+      spine_z:
+        stiffness: '160346.46849792992'
+        damping: '16034.64684979299'
+        armature: '5.938758092515923'
+        friction: None
+        effort_limit: '12446.30325965422'
+        velocity_limit: '18.0'
+      chest_x:
+        stiffness: '133049.67245169508'
+        damping: '13304.967245169508'
+        armature: '4.927765646359076'
+        friction: None
+        effort_limit: '10093.781864204313'
+        velocity_limit: '18.0'
+      chest_y:
+        stiffness: '85372.04178504074'
+        damping: '8537.204178504075'
+        armature: '3.161927473520027'
+        friction: None
+        effort_limit: '7161.075805577912'
+        velocity_limit: '18.0'
+      chest_z:
+        stiffness: '61915.76743783236'
+        damping: '6191.5767437832355'
+        armature: '2.2931765717715686'
+        friction: None
+        effort_limit: '7111.912520945219'
+        velocity_limit: '18.0'
+      neck_x:
+        stiffness: '10264.16775992058'
+        damping: '1026.416775992058'
+        armature: '0.38015436147854'
+        friction: None
+        effort_limit: '1272.3948046736173'
+        velocity_limit: '18.0'
+      neck_y:
+        stiffness: '4860.186301467787'
+        damping: '486.0186301467787'
+        armature: '0.18000690005436248'
+        friction: None
+        effort_limit: '694.610352402034'
+        velocity_limit: '18.0'
+      neck_z:
+        stiffness: '6150.7833366191635'
+        damping: '615.0783336619163'
+        armature: '0.2278067902451542'
+        friction: None
+        effort_limit: '981.5787011976026'
+        velocity_limit: '18.0'
+      head_x:
+        stiffness: '1172.259710045134'
+        damping: '114.5791373589841'
+        armature: '0.04147854307757982'
+        friction: None
+        effort_limit: '266.4226613738941'
+        velocity_limit: '18.0'
+      head_y:
+        stiffness: '597.4403956663367'
+        damping: '39.70731993979583'
+        armature: '0.03'
+        friction: None
+        effort_limit: '135.7819081059856'
+        velocity_limit: '18.0'
+      head_z:
+        stiffness: '1177.9127085636594'
+        damping: '114.88954846909748'
+        armature: '0.04150344755464891'
+        friction: None
+        effort_limit: '267.707433764468'
+        velocity_limit: '18.0'
+      tail1_x:
+        stiffness: '85840.45274649675'
+        damping: '8584.045274649674'
+        armature: '3.179276027648028'
+        friction: None
+        effort_limit: '4591.396947534517'
+        velocity_limit: '18.0'
+      tail1_y:
+        stiffness: '6889.735753207464'
+        damping: '688.9735753207464'
+        armature: '0.25517539826694313'
+        friction: None
+        effort_limit: '1276.7790027555734'
+        velocity_limit: '18.0'
+      tail1_z:
+        stiffness: '79744.90479796138'
+        damping: '7974.490479796138'
+        armature: '2.9535149925170883'
+        friction: None
+        effort_limit: '4409.954081177681'
+        velocity_limit: '18.0'
+      tail2_x:
+        stiffness: '48512.49685640006'
+        damping: '4851.249685640006'
+        armature: '1.7967591428296317'
+        friction: None
+        effort_limit: '2969.065396956246'
+        velocity_limit: '18.0'
+      tail2_y:
+        stiffness: '3031.905982785921'
+        damping: '284.88007106028823'
+        armature: '0.09913902508617958'
+        friction: None
+        effort_limit: '689.0695415422547'
+        velocity_limit: '18.0'
+      tail2_z:
+        stiffness: '46193.39239865726'
+        damping: '4619.339239865726'
+        armature: '1.710866385135454'
+        friction: None
+        effort_limit: '2882.343667710612'
+        velocity_limit: '18.0'
+      tail3_x:
+        stiffness: '23212.489101241445'
+        damping: '2321.2489101241445'
+        armature: '0.8597218185644979'
+        friction: None
+        effort_limit: '1750.1283250625486'
+        velocity_limit: '18.0'
+      tail3_y:
+        stiffness: '1511.802584429649'
+        damping: '124.80118745836933'
+        armature: '0.03815738355786143'
+        friction: None
+        effort_limit: '343.59149646128384'
+        velocity_limit: '18.0'
+      tail3_z:
+        stiffness: '22410.41105833122'
+        damping: '2241.0411058331224'
+        armature: '0.8300152243826379'
+        friction: None
+        effort_limit: '1692.9607322625404'
+        velocity_limit: '18.0'
+      tail4_x:
+        stiffness: '8703.356143683986'
+        damping: '870.3356143683986'
+        armature: '0.32234652384014767'
+        friction: None
+        effort_limit: '864.2618215433254'
+        velocity_limit: '18.0'
+      tail4_y:
+        stiffness: '997.9906958014643'
+        damping: '85.26374081944915'
+        armature: '0.03'
+        friction: None
+        effort_limit: '226.81606722760552'
+        velocity_limit: '18.0'
+      tail4_z:
+        stiffness: '8100.066062556533'
+        damping: '810.0066062556534'
+        armature: '0.3000024467613531'
+        friction: None
+        effort_limit: '818.3387925853406'
+        velocity_limit: '18.0'
+      tail5_x:
+        stiffness: '2265.478738124463'
+        damping: '226.54787381244628'
+        armature: '0.08390661993053565'
+        friction: None
+        effort_limit: '325.3787264859653'
+        velocity_limit: '18.0'
+      tail5_y:
+        stiffness: '453.930921247142'
+        damping: '35.40696698737595'
+        armature: '0.03'
+        friction: None
+        effort_limit: '103.16611846525954'
+        velocity_limit: '18.0'
+      tail5_z:
+        stiffness: '2040.2823278114154'
+        damping: '204.02823278114155'
+        armature: '0.07556601214116353'
+        friction: None
+        effort_limit: '306.0267883280012'
+        velocity_limit: '18.0'
+      tail6_x:
+        stiffness: '316.29812181110447'
+        damping: '30.131533165462827'
+        armature: '0.03'
+        friction: None
+        effort_limit: '71.88593677525101'
+        velocity_limit: '18.0'
+      tail6_y:
+        stiffness: '126.47974451813724'
+        damping: '8.588538117920747'
+        armature: '0.03'
+        friction: None
+        effort_limit: '28.745396481394824'
+        velocity_limit: '18.0'
+      tail6_z:
+        stiffness: '290.47764466508204'
+        damping: '27.229120813284084'
+        armature: '0.03'
+        friction: None
+        effort_limit: '66.01764651479137'
+        velocity_limit: '18.0'
+      upperarm_L_x:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_L_y:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_L_z:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_R_x:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_R_y:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_R_z:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      forearm_L_x:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_L_y:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_L_z:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_R_x:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_R_y:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_R_z:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      pastern_L_x:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_L_y:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_L_z:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_R_x:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_R_y:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_R_z:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      fpaw_L_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_L_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_L_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_R_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_R_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_R_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      thigh_L_x:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_L_y:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_L_z:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_R_x:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_R_y:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_R_z:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      shin_L_x:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_L_y:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_L_z:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_R_x:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_R_y:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_R_z:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      hock_L_x:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_L_y:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_L_z:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_R_x:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_R_y:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_R_z:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hpaw_L_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_L_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_L_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_R_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_R_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_R_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+    control_type: built_in_pd
+    soft_pos_limit: '0.9'
+    control_info:
+      spine_x:
+        stiffness: '224111.06871066042'
+        damping: '22411.106871066044'
+        armature: '8.300409952246682'
+        friction: None
+        effort_limit: '14535.656517245821'
+        velocity_limit: '18.0'
+      spine_y:
+        stiffness: '78553.77463027697'
+        damping: '7855.377463027696'
+        armature: '2.9093990603806286'
+        friction: None
+        effort_limit: '7303.532894813507'
+        velocity_limit: '18.0'
+      spine_z:
+        stiffness: '160346.46849792992'
+        damping: '16034.64684979299'
+        armature: '5.938758092515923'
+        friction: None
+        effort_limit: '12446.30325965422'
+        velocity_limit: '18.0'
+      chest_x:
+        stiffness: '133049.67245169508'
+        damping: '13304.967245169508'
+        armature: '4.927765646359076'
+        friction: None
+        effort_limit: '10093.781864204313'
+        velocity_limit: '18.0'
+      chest_y:
+        stiffness: '85372.04178504074'
+        damping: '8537.204178504075'
+        armature: '3.161927473520027'
+        friction: None
+        effort_limit: '7161.075805577912'
+        velocity_limit: '18.0'
+      chest_z:
+        stiffness: '61915.76743783236'
+        damping: '6191.5767437832355'
+        armature: '2.2931765717715686'
+        friction: None
+        effort_limit: '7111.912520945219'
+        velocity_limit: '18.0'
+      neck_x:
+        stiffness: '10264.16775992058'
+        damping: '1026.416775992058'
+        armature: '0.38015436147854'
+        friction: None
+        effort_limit: '1272.3948046736173'
+        velocity_limit: '18.0'
+      neck_y:
+        stiffness: '4860.186301467787'
+        damping: '486.0186301467787'
+        armature: '0.18000690005436248'
+        friction: None
+        effort_limit: '694.610352402034'
+        velocity_limit: '18.0'
+      neck_z:
+        stiffness: '6150.7833366191635'
+        damping: '615.0783336619163'
+        armature: '0.2278067902451542'
+        friction: None
+        effort_limit: '981.5787011976026'
+        velocity_limit: '18.0'
+      head_x:
+        stiffness: '1172.259710045134'
+        damping: '114.5791373589841'
+        armature: '0.04147854307757982'
+        friction: None
+        effort_limit: '266.4226613738941'
+        velocity_limit: '18.0'
+      head_y:
+        stiffness: '597.4403956663367'
+        damping: '39.70731993979583'
+        armature: '0.03'
+        friction: None
+        effort_limit: '135.7819081059856'
+        velocity_limit: '18.0'
+      head_z:
+        stiffness: '1177.9127085636594'
+        damping: '114.88954846909748'
+        armature: '0.04150344755464891'
+        friction: None
+        effort_limit: '267.707433764468'
+        velocity_limit: '18.0'
+      upperarm_L_x:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_L_y:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_L_z:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      forearm_L_x:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_L_y:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_L_z:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      pastern_L_x:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_L_y:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_L_z:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      fpaw_L_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_L_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_L_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      upperarm_R_x:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_R_y:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      upperarm_R_z:
+        stiffness: '108067.38492211206'
+        damping: '10118.151226484759'
+        armature: '3.508681328640002'
+        friction: None
+        effort_limit: '24560.769300480013'
+        velocity_limit: '18.0'
+      forearm_R_x:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_R_y:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      forearm_R_z:
+        stiffness: '76998.01175700482'
+        damping: '7209.1827488703875'
+        armature: '2.499935446656001'
+        friction: None
+        effort_limit: '17499.548126592003'
+        velocity_limit: '18.0'
+      pastern_R_x:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_R_y:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      pastern_R_z:
+        stiffness: '51332.00783800322'
+        damping: '4806.121832580259'
+        armature: '1.6666236311040006'
+        friction: None
+        effort_limit: '11666.365417728004'
+        velocity_limit: '18.0'
+      fpaw_R_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_R_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      fpaw_R_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      tail1_x:
+        stiffness: '85840.45274649675'
+        damping: '8584.045274649674'
+        armature: '3.179276027648028'
+        friction: None
+        effort_limit: '4591.396947534517'
+        velocity_limit: '18.0'
+      tail1_y:
+        stiffness: '6889.735753207464'
+        damping: '688.9735753207464'
+        armature: '0.25517539826694313'
+        friction: None
+        effort_limit: '1276.7790027555734'
+        velocity_limit: '18.0'
+      tail1_z:
+        stiffness: '79744.90479796138'
+        damping: '7974.490479796138'
+        armature: '2.9535149925170883'
+        friction: None
+        effort_limit: '4409.954081177681'
+        velocity_limit: '18.0'
+      tail2_x:
+        stiffness: '48512.49685640006'
+        damping: '4851.249685640006'
+        armature: '1.7967591428296317'
+        friction: None
+        effort_limit: '2969.065396956246'
+        velocity_limit: '18.0'
+      tail2_y:
+        stiffness: '3031.905982785921'
+        damping: '284.88007106028823'
+        armature: '0.09913902508617958'
+        friction: None
+        effort_limit: '689.0695415422547'
+        velocity_limit: '18.0'
+      tail2_z:
+        stiffness: '46193.39239865726'
+        damping: '4619.339239865726'
+        armature: '1.710866385135454'
+        friction: None
+        effort_limit: '2882.343667710612'
+        velocity_limit: '18.0'
+      tail3_x:
+        stiffness: '23212.489101241445'
+        damping: '2321.2489101241445'
+        armature: '0.8597218185644979'
+        friction: None
+        effort_limit: '1750.1283250625486'
+        velocity_limit: '18.0'
+      tail3_y:
+        stiffness: '1511.802584429649'
+        damping: '124.80118745836933'
+        armature: '0.03815738355786143'
+        friction: None
+        effort_limit: '343.59149646128384'
+        velocity_limit: '18.0'
+      tail3_z:
+        stiffness: '22410.41105833122'
+        damping: '2241.0411058331224'
+        armature: '0.8300152243826379'
+        friction: None
+        effort_limit: '1692.9607322625404'
+        velocity_limit: '18.0'
+      tail4_x:
+        stiffness: '8703.356143683986'
+        damping: '870.3356143683986'
+        armature: '0.32234652384014767'
+        friction: None
+        effort_limit: '864.2618215433254'
+        velocity_limit: '18.0'
+      tail4_y:
+        stiffness: '997.9906958014643'
+        damping: '85.26374081944915'
+        armature: '0.03'
+        friction: None
+        effort_limit: '226.81606722760552'
+        velocity_limit: '18.0'
+      tail4_z:
+        stiffness: '8100.066062556533'
+        damping: '810.0066062556534'
+        armature: '0.3000024467613531'
+        friction: None
+        effort_limit: '818.3387925853406'
+        velocity_limit: '18.0'
+      tail5_x:
+        stiffness: '2265.478738124463'
+        damping: '226.54787381244628'
+        armature: '0.08390661993053565'
+        friction: None
+        effort_limit: '325.3787264859653'
+        velocity_limit: '18.0'
+      tail5_y:
+        stiffness: '453.930921247142'
+        damping: '35.40696698737595'
+        armature: '0.03'
+        friction: None
+        effort_limit: '103.16611846525954'
+        velocity_limit: '18.0'
+      tail5_z:
+        stiffness: '2040.2823278114154'
+        damping: '204.02823278114155'
+        armature: '0.07556601214116353'
+        friction: None
+        effort_limit: '306.0267883280012'
+        velocity_limit: '18.0'
+      tail6_x:
+        stiffness: '316.29812181110447'
+        damping: '30.131533165462827'
+        armature: '0.03'
+        friction: None
+        effort_limit: '71.88593677525101'
+        velocity_limit: '18.0'
+      tail6_y:
+        stiffness: '126.47974451813724'
+        damping: '8.588538117920747'
+        armature: '0.03'
+        friction: None
+        effort_limit: '28.745396481394824'
+        velocity_limit: '18.0'
+      tail6_z:
+        stiffness: '290.47764466508204'
+        damping: '27.229120813284084'
+        armature: '0.03'
+        friction: None
+        effort_limit: '66.01764651479137'
+        velocity_limit: '18.0'
+      thigh_L_x:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_L_y:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_L_z:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      shin_L_x:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_L_y:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_L_z:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      hock_L_x:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_L_y:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_L_z:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hpaw_L_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_L_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_L_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      thigh_R_x:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_R_y:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      thigh_R_z:
+        stiffness: '114821.59647974404'
+        damping: '10750.535678140051'
+        armature: '3.7279739116800013'
+        friction: None
+        effort_limit: '26095.817381760007'
+        velocity_limit: '18.0'
+      shin_R_x:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_R_y:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      shin_R_z:
+        stiffness: '82401.38100311042'
+        damping: '7715.090310194627'
+        armature: '2.675369513088001'
+        friction: None
+        effort_limit: '18727.586591616004'
+        velocity_limit: '18.0'
+      hock_R_x:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_R_y:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hock_R_z:
+        stiffness: '62138.746330214424'
+        damping: '5817.936955228735'
+        armature: '2.0174917639680006'
+        friction: None
+        effort_limit: '14122.442347776005'
+        velocity_limit: '18.0'
+      hpaw_R_x:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_R_y:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+      hpaw_R_z:
+        stiffness: '24315.16160747521'
+        damping: '2276.5840259590705'
+        armature: '0.7894532989440004'
+        friction: None
+        effort_limit: '5526.173092608002'
+        velocity_limit: '18.0'
+  kinematic_info:
+    body_names:
+    - pelvis
+    - spine
+    - chest
+    - neck
+    - head
+    - upperarm_L
+    - forearm_L
+    - pastern_L
+    - fpaw_L
+    - upperarm_R
+    - forearm_R
+    - pastern_R
+    - fpaw_R
+    - tail1
+    - tail2
+    - tail3
+    - tail4
+    - tail5
+    - tail6
+    - thigh_L
+    - shin_L
+    - hock_L
+    - hpaw_L
+    - thigh_R
+    - shin_R
+    - hock_R
+    - hpaw_R
+    dof_names:
+    - spine_x
+    - spine_y
+    - spine_z
+    - chest_x
+    - chest_y
+    - chest_z
+    - neck_x
+    - neck_y
+    - neck_z
+    - head_x
+    - head_y
+    - head_z
+    - upperarm_L_x
+    - upperarm_L_y
+    - upperarm_L_z
+    - forearm_L_x
+    - forearm_L_y
+    - forearm_L_z
+    - pastern_L_x
+    - pastern_L_y
+    - pastern_L_z
+    - fpaw_L_x
+    - fpaw_L_y
+    - fpaw_L_z
+    - upperarm_R_x
+    - upperarm_R_y
+    - upperarm_R_z
+    - forearm_R_x
+    - forearm_R_y
+    - forearm_R_z
+    - pastern_R_x
+    - pastern_R_y
+    - pastern_R_z
+    - fpaw_R_x
+    - fpaw_R_y
+    - fpaw_R_z
+    - tail1_x
+    - tail1_y
+    - tail1_z
+    - tail2_x
+    - tail2_y
+    - tail2_z
+    - tail3_x
+    - tail3_y
+    - tail3_z
+    - tail4_x
+    - tail4_y
+    - tail4_z
+    - tail5_x
+    - tail5_y
+    - tail5_z
+    - tail6_x
+    - tail6_y
+    - tail6_z
+    - thigh_L_x
+    - thigh_L_y
+    - thigh_L_z
+    - shin_L_x
+    - shin_L_y
+    - shin_L_z
+    - hock_L_x
+    - hock_L_y
+    - hock_L_z
+    - hpaw_L_x
+    - hpaw_L_y
+    - hpaw_L_z
+    - thigh_R_x
+    - thigh_R_y
+    - thigh_R_z
+    - shin_R_x
+    - shin_R_y
+    - shin_R_z
+    - hock_R_x
+    - hock_R_y
+    - hock_R_z
+    - hpaw_R_x
+    - hpaw_R_y
+    - hpaw_R_z
+    parent_indices:
+    - -1
+    - 0
+    - 1
+    - 2
+    - 3
+    - 2
+    - 5
+    - 6
+    - 7
+    - 2
+    - 9
+    - 10
+    - 11
+    - 0
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 0
+    - 19
+    - 20
+    - 21
+    - 0
+    - 23
+    - 24
+    - 25
+    local_pos:
+    - - 0.0
+      - -0.03500000014901161
+      - 1.6799999475479126
+    - - 0.0
+      - -0.26500001549720764
+      - 0.05000007152557373
+    - - 5.291732458852835e-16
+      - 0.35014280676841736
+      - -8.809502460849217e-09
+    - - -1.7427703948548414e-15
+      - 0.4726521074771881
+      - 5.238300904153448e-10
+    - - -2.3044545122611986e-16
+      - 0.33060556650161743
+      - 1.1456200432746755e-09
+    - - 0.24999968707561493
+      - 0.40135225653648376
+      - 0.10303650796413422
+    - - -2.1185986298632997e-09
+      - 0.538516640663147
+      - -1.2765633883304872e-08
+    - - -1.771613300505237e-09
+      - 0.6117191910743713
+      - -7.144595315367042e-08
+    - - 1.7107472105593047e-09
+      - 0.41121789813041687
+      - -5.325574203851602e-09
+    - - -0.24000032246112823
+      - 0.44218575954437256
+      - 0.09732244163751602
+    - - 7.78200259787809e-09
+      - 0.44564566016197205
+      - 1.9348231905524926e-09
+    - - -1.1856502446505601e-09
+      - 0.7907593250274658
+      - 3.9588858413708294e-08
+    - - -1.3976736079130336e-15
+      - 0.4205949306488037
+      - 3.4514260338625036e-09
+    - - -5.551115123125783e-17
+      - 0.1550000011920929
+      - -0.019999980926513672
+    - - 3.6284877861232996e-22
+      - 0.3801315724849701
+      - 9.585645166509948e-09
+    - - -2.4949963337141705e-23
+      - 0.40804412961006165
+      - -1.896451529148635e-08
+    - - -1.3737905763803183e-35
+      - 0.42201900482177734
+      - -3.401340720188273e-08
+    - - -1.632512710938412e-42
+      - 0.4219006597995758
+      - 1.695319085115443e-08
+    - - 5.075006373803613e-16
+      - 0.41400501132011414
+      - -8.514447813467996e-09
+    - - 0.27000001072883606
+      - -0.024999991059303284
+      - -0.04999995231628418
+    - - -7.860603723486292e-09
+      - 0.4891831576824188
+      - -1.7975549937432334e-08
+    - - 4.367697314933139e-09
+      - 0.6466067433357239
+      - -8.663329609248649e-09
+    - - -1.5772092520904835e-09
+      - 0.844097375869751
+      - 2.45041142932223e-08
+    - - -0.27000001072883606
+      - 0.03500000387430191
+      - -0.04999995231628418
+    - - 1.6179699358076505e-08
+      - 0.5006997585296631
+      - 2.7330426810578956e-10
+    - - -1.87994886324816e-09
+      - 0.7163100838661194
+      - -1.0549202400511604e-08
+    - - -7.000203194884591e-10
+      - 0.7942923903465271
+      - 2.575326973897063e-08
+    local_rot_ref_mat:
+    - - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+    - - - 1.0
+        - 6.161737786669619e-15
+        - 6.006850128414953e-08
+      - - -1.715540154378914e-09
+        - -0.9995920658111572
+        - 0.028559831902384758
+      - - 6.004400177062053e-08
+        - -0.028559831902384758
+        - -0.9995920658111572
+    - - - 1.0
+        - 8.057725153776119e-09
+        - 3.267450665589422e-06
+      - - -4.4628853856920614e-07
+        - 0.9909620881080627
+        - 0.13414236903190613
+      - - -3.2368388929171488e-06
+        - -0.13414236903190613
+        - 0.9909620881080627
+    - - - 1.0
+        - -1.5116671647774638e-07
+        - -3.12238626065664e-06
+      - - 9.13976805350103e-09
+        - 0.9989672303199768
+        - -0.04543666914105415
+      - - 3.126030151179293e-06
+        - 0.04543666914105415
+        - 0.9989672303199768
+    - - - 1.0
+        - 3.0437927733828474e-08
+        - 1.3916230727772927e-06
+      - - -2.406632404472475e-07
+        - 0.9884853363037109
+        - 0.15131668746471405
+      - - -1.3709932318306528e-06
+        - -0.15131668746471405
+        - 0.9884853363037109
+    - - - 1.0
+        - -3.1544655030302238e-06
+        - 1.2595220368893933e-06
+      - - 3.705224571604049e-08
+        - -0.3606630563735962
+        - -0.9326961636543274
+      - - 3.396421107026981e-06
+        - 0.9326961636543274
+        - -0.3606630563735962
+    - - - 0.9987967014312744
+        - -0.04904203116893768
+        - -1.955777406692505e-08
+      - - 0.03958847373723984
+        - 0.8062640428543091
+        - 0.5902296304702759
+      - - -0.02894604578614235
+        - -0.5895193815231323
+        - 0.8072353601455688
+    - - - 0.9996423125267029
+        - 0.022616557776927948
+        - -0.014272961765527725
+      - - -0.025790244340896606
+        - 0.9564712643623352
+        - -0.29068464040756226
+      - - 0.007077392190694809
+        - 0.290948748588562
+        - 0.9567124843597412
+    - - - 0.9997042417526245
+        - 0.012792057357728481
+        - 0.020681820809841156
+      - - -0.024318192154169083
+        - 0.5258762836456299
+        - 0.850213348865509
+      - - -1.0151416063308716e-07
+        - -0.8504648804664612
+        - 0.5260318517684937
+    - - - 0.9997481107711792
+        - -0.02244270034134388
+        - -1.722946620930088e-07
+      - - 0.0011614867253229022
+        - 0.05174821615219116
+        - -0.9986593723297119
+      - - 0.022412626072764397
+        - 0.9984078407287598
+        - 0.0517612099647522
+    - - - 0.9997482299804688
+        - 0.0206490196287632
+        - 0.008783243596553802
+      - - -0.022439416497945786
+        - 0.9199815988540649
+        - 0.3913186490535736
+      - - -7.683411240577698e-08
+        - -0.3914172351360321
+        - 0.9202133417129517
+    - - - 1.0
+        - -2.2277019340322113e-08
+        - 1.058178327184578e-07
+      - - 4.734739178502423e-08
+        - 0.9699653387069702
+        - -0.24324308335781097
+      - - -9.722090510422277e-08
+        - 0.24324308335781097
+        - 0.9699653387069702
+    - - - 1.0
+        - 1.31978154627177e-07
+        - 5.3917073472575794e-08
+      - - -1.3197812620546756e-07
+        - 0.7139469981193542
+        - 0.7001997828483582
+      - - 5.391713742142201e-08
+        - -0.7001997828483582
+        - 0.7139469981193542
+    - - - 1.0
+        - 1.493274532076306e-14
+        - -7.421624756811032e-14
+      - - 1.983426748850773e-14
+        - 0.8944271206855774
+        - 0.44721370935440063
+      - - 7.305915990457948e-14
+        - -0.44721370935440063
+        - 0.8944271206855774
+    - - - 1.0
+        - -7.592818585780599e-15
+        - 3.4751725558638744e-14
+      - - 1.776357474674961e-15
+        - 0.986393928527832
+        - 0.16439910233020782
+      - - -3.55271401761368e-14
+        - -0.16439910233020782
+        - 0.986393928527832
+    - - - 1.0
+        - 3.703097367014889e-21
+        - -6.402639666276125e-21
+      - - -1.5880179472463214e-21
+        - 0.9529486298561096
+        - 0.3031317889690399
+      - - 7.223913692267641e-21
+        - -0.3031317889690399
+        - 0.9529486298561096
+    - - - 1.0
+        - -0.0
+        - 0.0
+      - - 0.0
+        - 0.9963493943214417
+        - 0.08536915481090546
+      - - -0.0
+        - -0.08536915481090546
+        - 0.9963493943214417
+    - - - 1.0
+        - 8.881784197001252e-16
+        - 5.9604641222676946e-08
+      - - 5.937639713238241e-09
+        - 0.9950258731842041
+        - -0.09961707890033722
+      - - -5.930816016075369e-08
+        - 0.09961707890033722
+        - 0.9950258731842041
+    - - - 1.0
+        - -3.2251662673843384e-08
+        - -2.032298951348821e-08
+      - - 1.6125818902423816e-08
+        - 0.8409627079963684
+        - -0.541093111038208
+      - - 3.454202968100617e-08
+        - 0.541093111038208
+        - 0.8409627079963684
+    - - - 0.9897088408470154
+        - 0.14309567213058472
+        - -6.705522537231445e-08
+      - - 0.08866845816373825
+        - -0.6132673025131226
+        - 0.7848828434944153
+      - - 0.11231330037117004
+        - -0.7768054604530334
+        - -0.6196441650390625
+    - - - 0.9897088408470154
+        - -0.0026511328760534525
+        - 0.1430712193250656
+      - - 0.14309577643871307
+        - 0.018336772918701172
+        - -0.9895390272140503
+      - - -6.705523247774181e-08
+        - 0.9998284578323364
+        - 0.018527448177337646
+    - - - 0.9999298453330994
+        - -0.011846874840557575
+        - 1.210719347000122e-08
+      - - 0.0006251567974686623
+        - 0.05276709794998169
+        - 0.9986066818237305
+      - - -0.011830369010567665
+        - -0.9985365867614746
+        - 0.052770793437957764
+    - - - 0.9999298453330994
+        - 0.010731513611972332
+        - 0.005018940195441246
+      - - -0.011847157962620258
+        - 0.9057811498641968
+        - 0.4235801696777344
+      - - -4.0512531995773315e-07
+        - -0.4236099123954773
+        - 0.9058446884155273
+    - - - 0.995001494884491
+        - -0.09986023604869843
+        - 7.450580596923828e-09
+      - - -0.01803990826010704
+        - -0.17974853515625
+        - 0.9835472106933594
+      - - -0.09821724891662598
+        - -0.9786309003829956
+        - -0.18065154552459717
+    - - - 0.9937648177146912
+        - 0.050346627831459045
+        - -0.09948209673166275
+      - - -0.10339577496051788
+        - 0.08225154876708984
+        - -0.9912335276603699
+      - - -0.04172270745038986
+        - 0.9953390955924988
+        - 0.08694428205490112
+    - - - 0.9989818930625916
+        - 0.018165752291679382
+        - -0.0412931963801384
+      - - 0.03766684606671333
+        - 0.16785025596618652
+        - 0.9850926399230957
+      - - 0.02482602559030056
+        - -0.9856451749801636
+        - 0.166995108127594
+    - - - 0.9996829628944397
+        - -0.01383711863309145
+        - -0.021036550402641296
+      - - 0.025179404765367508
+        - 0.5493621230125427
+        - 0.8352049589157104
+      - - -1.4435499906539917e-07
+        - -0.8354698419570923
+        - 0.5495363473892212
+    hinge_axes_map:
+      1:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      2:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      3:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      4:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      5:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      6:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      7:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      8:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      9:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      10:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      11:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      12:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      13:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      14:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      15:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      16:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      17:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      18:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      19:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      20:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      21:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      22:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      23:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      24:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      25:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+      26:
+      - - 1.0
+        - 0.0
+        - 0.0
+      - - 0.0
+        - 1.0
+        - 0.0
+      - - 0.0
+        - 0.0
+        - 1.0
+    nq: '85'
+    nv: '84'
+    num_bodies: '27'
+    num_dofs: '78'
+    dof_limits_lower:
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    dof_limits_upper:
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+  number_of_actions: '78'
+  anchor_body_index: '0'
+  simulation_params:
+    isaacgym:
+      fps: '60'
+      decimation: '4'
+      substeps: '2'
+      physx:
+        num_threads: '4'
+        solver_type: '1'
+        num_position_iterations: '4'
+        num_velocity_iterations: '0'
+        contact_offset: '0.02'
+        rest_offset: '0.0'
+        bounce_threshold_velocity: '0.2'
+        max_depenetration_velocity: '10.0'
+        default_buffer_size_multiplier: '10.0'
+      flex:
+        num_inner_iterations: '10'
+        warm_start: '0.25'
+    isaaclab:
+      fps: '120'
+      decimation: '4'
+      physx:
+        num_threads: '4'
+        solver_type: '1'
+        num_position_iterations: '4'
+        num_velocity_iterations: '0'
+        contact_offset: '0.02'
+        rest_offset: '0.0'
+        bounce_threshold_velocity: '0.2'
+        max_depenetration_velocity: '10.0'
+        default_buffer_size_multiplier: '10.0'
+        gpu_found_lost_pairs_capacity: '2097152'
+        gpu_max_rigid_contact_count: '8388608'
+        gpu_found_lost_aggregate_pairs_capacity: '33554432'
+        gpu_max_rigid_patch_count: '163840'
+    genesis:
+      fps: '60'
+      decimation: '4'
+      substeps: '2'
+    newton:
+      fps: '60'
+      decimation: '4'
+      solver: newton
+      integrator: implicitfast
+      iterations: '100'
+      ls_iterations: '50'
+      ls_parallel: 'True'
+      impratio: '10.0'
+      njmax: '450'
+      nconmax: '300'
+      cone: pyramidal
+      ccd_iterations: '200'
+    mujoco:
+      fps: '1000'
+      decimation: '20'
+simulator:
+  _target_: protomotions.simulator.isaaclab.simulator.IsaacLabSimulator
+  w_last: 'True'
+  default_robot_friction: '1.0'
+  headless: 'True'
+  num_envs: '1024'
+  num_characters: '1'
+  character_spawn_radius: '1.0'
+  opponent_contact_probes: 'False'
+  sim:
+    fps: '120'
+    decimation: '4'
+    physx:
+      num_threads: '4'
+      solver_type: '1'
+      num_position_iterations: '4'
+      num_velocity_iterations: '0'
+      contact_offset: '0.02'
+      rest_offset: '0.0'
+      bounce_threshold_velocity: '0.2'
+      max_depenetration_velocity: '10.0'
+      default_buffer_size_multiplier: '10.0'
+      gpu_found_lost_pairs_capacity: '2097152'
+      gpu_max_rigid_contact_count: '8388608'
+      gpu_found_lost_aggregate_pairs_capacity: '33554432'
+      gpu_max_rigid_patch_count: '163840'
+  experiment_name: spineback
+  camera: None
+  record_viewer: 'False'
+  viewer_record_dir: output/recordings/viewer
+  domain_randomization: None
+  projectile:
+    num_projectiles: '1'
+    cube_half_size_range: (0.05, 0.15)
+    density: '500.0'
+    speed_range: (30.0, 40.0)
+    spawn_distance_range: (4.0, 5.0)
+    spawn_height_range: (-0.65, 1.1)
+    direction_noise_std: '0.1'
+    hide_delay: '2.0'
+    hide_z: '-2.0'
+    hide_spacing: '4.0'
+    shapes: ('box',)
+    sphere_radius_range: None
+    capsule_radius_range: None
+    capsule_length_range: None
+    auto_throw_enabled: 'False'
+    auto_throw_prob: '0.0'
+  pd_target_max_accel: None
+terrain:
+  _target_: protomotions.components.terrains.terrain.Terrain
+  map_length: '20.0'
+  map_width: '20.0'
+  border_size: '40.0'
+  num_levels: '10'
+  num_terrains: '10'
+  terrain_proportions:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+  slope_threshold: '0.9'
+  terrain_obs_enabled: 'True'
+  num_samples_per_axis: '16'
+  sample_width: '1.0'
+  terrain_obs_num_samples: '256'
+  horizontal_scale: '0.1'
+  vertical_scale: '0.005'
+  spacing_between_scenes: '10.0'
+  minimal_humanoid_spacing: '1.0'
+  terrain_path: None
+  load_terrain: 'False'
+  save_terrain: 'False'
+  sim_config:
+    static_friction: '1.0'
+    dynamic_friction: '1.0'
+    restitution: '0.0'
+    height_offset: '0.0'
+    combine_mode: average
+scene_lib:
+  _target_: protomotions.components.scene_lib.SceneLib
+  scene_file: None
+  asset_root: None
+  subset_method: first
+  replicate_method: weighted
+  pointcloud_samples_per_object: None
+  num_objects_per_env: None
+  mesh_collision_approximation: None
+  mesh_collision_max_convex_hulls: None
+  mesh_collision_hull_vertex_limit: None
+  mesh_collision_voxel_resolution: None
+  scene_indices: None
+  inline_scenes: None
+motion_lib:
+  _target_: protomotions.components.motion_lib.MotionLib
+  motion_file: motions/library.yaml
+  motion_file_shard_indices: None
+  motion_file_switch_mode: fixed
+  get_motion_state_use_blend: 'True'
+  max_seconds: None
+  clip_delta: '3.0'
+  clip_seed: '42'
+env:
+  max_episode_length: '1000'
+  reset_grace_period: '5'
+  num_state_history_steps: '2'
+  _target_: quadruped.environment.SpinebackEnv
+  scene_obs:
+    enabled: 'False'
+    obs_object_index: None
+  motion_manager:
+    _target_: protomotions.envs.motion_manager.mimic_motion_manager.MimicMotionManager
+    init_start_prob: '0.15'
+    sample_time_truncate_s: None
+    subset_method: None
+    exclude_motion_ids: None
+    exclude_motions_file: None
+    realign_motion_with_humanoid_on_each_step: 'False'
+    resample_on_reset: 'True'
+    smooth_realign_enabled: 'False'
+    realign_alpha_min: '0.0'
+    realign_alpha_max: '0.4'
+    realign_vel_err_low: '0.3'
+    realign_vel_err_high: '1.5'
+    realign_max_xy_speed: '2.0'
+  captured_reset_manifest: None
+  ref_respawn_offset: '0.01'
+  ref_object_respawn_offset: '0.0'
+  ref_contact_smooth_window: '7'
+  recovery_reset:
+    recovery_prob: '0.0'
+    fall_sim_steps: '150'
+  skip_correct_terrain_height_on_flat: 'True'
+  show_terrain_markers: 'False'
+  max_collision_primitives: '16'
+  collision_selection_range: '8.0'
+  collision_distance_weight: '1.0'
+  collision_closing_speed_weight: '1.0'
+  collision_mass_weight: '0.25'
+  collision_distance_scale: '2.0'
+  collision_speed_scale: '10.0'
+  collision_mass_scale: '10.0'
+  static_collider_effective_mass: '100.0'
+  ground_primitive_damage: '0.0'
+  projectile_baseline_damage: '0.1'
+  projectile_damage_range: (0.3, 1.0)
+  projectile_dangerous_fraction_range: (0.0, 1.0)
+  randomize_body_stamina: 'False'
+  body_stamina_range: (0.75, 1.0)
+  body_stamina_probability: '1.0'
+  character_fixed_reference_offsets: 'False'
+  character_spawn_radius: '1.0'
+  character_interaction_lookahead: '1.0'
+  character_spawn_radius_variance: '0.2'
+  character_interaction_target_radius: '0.2'
+  character_min_spawn_separation: '0.4'
+  opponent_key_body_names:
+  - Head
+  - Pelvis
+  - .*_Shoulder
+  - .*_Elbow
+  - .*_Knee
+  - .*_Ankle
+  opponent_body_radius: '0.12'
+  striking_body_names:
+  - .*_Hand
+  - .*_Ankle
+  - .*_Toe
+  opponent_strike_radius: '0.3'
+  sanitize_non_finite_state: 'False'
+  save_dir: ''
+  reward_components:
+    action_smoothness:
+      compute_func: compute_action_smoothness
+      dynamic_vars:
+        current_processed_action: current_processed_action
+        previous_processed_action: previous_processed_action
+      compile: 'True'
+      weight: '-0.02'
+    gt_rew:
+      compute_func: compute_gt_rew
+      dynamic_vars:
+        current_rigid_body_pos: current.rigid_body_pos
+        ref_rigid_body_pos: mimic.ref_state.rigid_body_pos
+      compile: 'True'
+      weight: '0.5'
+      coefficient: '-25.0'
+      mean_before_exp: 'True'
+    gr_rew:
+      compute_func: compute_gr_rew
+      dynamic_vars:
+        current_rigid_body_rot: current.rigid_body_rot
+        ref_rigid_body_rot: mimic.ref_state.rigid_body_rot
+      compile: 'True'
+      weight: '0.3'
+      coefficient: '-5.0'
+      mean_before_exp: 'True'
+    gv_rew:
+      compute_func: compute_gv_rew
+      dynamic_vars:
+        current_rigid_body_vel: current.rigid_body_vel
+        ref_rigid_body_vel: mimic.ref_state.rigid_body_vel
+      compile: 'True'
+      weight: '0.1'
+      coefficient: '-0.5'
+    gav_rew:
+      compute_func: compute_gav_rew
+      dynamic_vars:
+        current_rigid_body_ang_vel: current.rigid_body_ang_vel
+        ref_rigid_body_ang_vel: mimic.ref_state.rigid_body_ang_vel
+      compile: 'True'
+      weight: '0.2'
+      coefficient: '-0.1'
+    rh_rew:
+      compute_func: compute_rh_rew
+      dynamic_vars:
+        current_root_height: current.root_height
+        ref_rigid_body_pos: mimic.ref_state.rigid_body_pos
+      compile: 'True'
+      weight: '0.2'
+      coefficient: '-100.0'
+    pow_rew:
+      compute_func: compute_pow_rew
+      dynamic_vars:
+        dof_forces: current.dof_forces
+        dof_vel: current.dof_vel
+      compile: 'True'
+      weight: -2e-07
+      use_torque_squared: 'False'
+      min_value: '-0.15'
+    contact_match_rew:
+      compute_func: compute_contact_match_rew
+      dynamic_vars:
+        sim_contacts: current.rigid_body_contacts
+        ref_contacts: mimic.ref_state.rigid_body_contacts
+        contact_body_ids: contact_body_ids
+      compile: 'True'
+      weight: '-0.1'
+      zero_during_grace_period: 'True'
+  control_components:
+    mimic:
+      _target_: protomotions.envs.control.mimic_control.MimicControl
+      bootstrap_on_episode_end: 'True'
+      future_steps: '1'
+  termination_components:
+    tracking_error:
+      compute_func: compute_tracking_error
+      dynamic_vars:
+        current_rigid_body_pos: current.rigid_body_pos
+        ref_rigid_body_pos: mimic.ref_state.rigid_body_pos
+      compile: 'True'
+      threshold: '1.0'
+  observation_components:
+    max_coords_obs:
+      compute_func: compute_humanoid_max_coords_observations
+      dynamic_vars:
+        body_pos: current.rigid_body_pos
+        body_rot: current.rigid_body_rot
+        body_vel: current.rigid_body_vel
+        body_ang_vel: current.rigid_body_ang_vel
+        ground_height: ground_heights
+        body_contacts: body_contacts
+        anchor_body_index: current.anchor_idx
+      compile: 'True'
+      local_obs: 'True'
+      root_height_obs: 'True'
+      observe_contacts: 'False'
+      w_last: 'True'
+    previous_actions:
+      compute_func: compute_historical_actions_from_state
+      dynamic_vars:
+        historical_actions: historical.actions
+      compile: 'True'
+      history_steps: '1'
+    mimic_target_poses:
+      compute_func: build_max_coords_target_poses
+      dynamic_vars:
+        current_state_body_pos: current.rigid_body_pos
+        current_state_body_rot: current.rigid_body_rot
+        current_state_body_vel: current.rigid_body_vel
+        current_state_body_ang_vel: current.rigid_body_ang_vel
+        mimic_ref_pos: mimic.future_pos
+        mimic_ref_rot: mimic.future_rot
+        mimic_ref_vel: mimic.future_vel
+        mimic_ref_ang_vel: mimic.future_ang_vel
+        anchor_body_index: mimic.anchor_idx
+      compile: 'True'
+      with_velocities: 'True'
+      with_relative: 'True'
+      w_last: 'True'
+  action_config:
+    lower:
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.2217304706573486
+    - -0.48869219422340393
+    - -0.6632251143455505
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    - -1.9547687768936157
+    - -0.6108652353286743
+    - -0.7853981852531433
+    upper:
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.2217304706573486
+    - 0.48869219422340393
+    - 0.6632251143455505
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+    - 1.9547687768936157
+    - 0.6108652353286743
+    - 0.7853981852531433
+  odom_scale_range: (1.0, 1.0)
+  odom_yaw_range_deg: '0.0'
+  odom_log_noise_std: '0.0'
+  odom_soft_threshold: '0.15'
+agent:
+  batch_size: '4096'
+  training_max_steps: '10000000000000'
+  training_max_iterations: '160'
+  _target_: protomotions.agents.ppo.agent.PPO
+  model:
+    _target_: protomotions.agents.ppo.model.PPOModel
+    in_keys:
+    - max_coords_obs
+    - mimic_target_poses
+    - previous_actions
+    out_keys:
+    - action
+    - mean_action
+    - neglogp
+    - value
+    actor:
+      mu_key: actor_trunk_out
+      in_keys:
+      - max_coords_obs
+      - mimic_target_poses
+      - previous_actions
+      out_keys:
+      - action
+      - mean_action
+      - neglogp
+      _target_: protomotions.agents.ppo.model.PPOActor
+      mu_model:
+        normalize_obs: 'True'
+        norm_clamp_value: '5'
+        norm_ema_decay: '0.999'
+        num_out: '78'
+        layers:
+        - units: '256'
+          activation: elu
+          use_layer_norm: 'False'
+        - units: '256'
+          activation: elu
+          use_layer_norm: 'False'
+        - units: '256'
+          activation: elu
+          use_layer_norm: 'False'
+        _target_: protomotions.agents.common.mlp.MLPWithConcat
+        in_keys:
+        - max_coords_obs
+        - mimic_target_poses
+        - previous_actions
+        out_keys:
+        - actor_trunk_out
+        output_activation: None
+        module_operations:
+        - {}
+      num_out: '78'
+      actor_logstd: '-1.6'
+      learnable_std: 'False'
+    critic:
+      normalize_obs: 'True'
+      norm_clamp_value: '5'
+      norm_ema_decay: '0.999'
+      num_out: '1'
+      layers:
+      - units: '256'
+        activation: elu
+        use_layer_norm: 'False'
+      - units: '256'
+        activation: elu
+        use_layer_norm: 'False'
+      - units: '256'
+        activation: elu
+        use_layer_norm: 'False'
+      _target_: protomotions.agents.common.mlp.MLPWithConcat
+      in_keys:
+      - max_coords_obs
+      - mimic_target_poses
+      - previous_actions
+      out_keys:
+      - value
+      output_activation: None
+      module_operations:
+      - {}
+    actor_optimizer:
+      _target_: torch.optim.Adam
+      lr: '0.0001'
+      weight_decay: '0.0'
+      eps: 1e-08
+      betas: (0.9, 0.999)
+    critic_optimizer:
+      _target_: torch.optim.Adam
+      lr: '0.0004'
+      weight_decay: '0.0'
+      eps: 1e-08
+      betas: (0.9, 0.999)
+  num_steps: '32'
+  gradient_clip_val: '50.0'
+  fail_on_bad_grads: 'False'
+  check_grad_mag: 'True'
+  gamma: '0.99'
+  bounds_loss_coef: '0.0'
+  task_reward_w: '1.0'
+  num_mini_epochs: '3'
+  training_early_termination: None
+  save_epoch_checkpoint_every: '1000'
+  save_last_checkpoint_every: '5'
+  save_inference_checkpoint: 'False'
+  max_episode_length_manager: None
+  evaluator:
+    _target_: quadruped.evaluate.ActionEvaluator
+    evaluation_components:
+      gt_error:
+        compute_func: mean_body_pos_error
+        dynamic_vars:
+          current_rigid_body_pos: current.rigid_body_pos
+          ref_rigid_body_pos: mimic.ref_state.rigid_body_pos
+        compile: 'True'
+        threshold: '0.5'
+      gr_error:
+        compute_func: mean_body_rot_error
+        dynamic_vars:
+          current_rigid_body_rot: current.rigid_body_rot
+          ref_rigid_body_rot: mimic.ref_state.rigid_body_rot
+        compile: 'True'
+      max_joint_error:
+        compute_func: max_body_pos_error
+        dynamic_vars:
+          current_rigid_body_pos: current.rigid_body_pos
+          ref_rigid_body_pos: mimic.ref_state.rigid_body_pos
+        compile: 'True'
+    max_eval_steps: '600'
+    eval_metrics_every: None
+    save_predicted_motion_lib_every: '3'
+    motion_weights_rules:
+      motion_weights_update_success_discount: '0.999'
+      motion_weights_update_failure_discount: '0'
+      min_motion_weight: 1/num_motions
+    eval_action_ema_alpha: None
+  normalize_rewards: 'True'
+  normalized_reward_clamp_value: '5.0'
+  reward_norm_ema_decay: None
+  tau: '0.95'
+  e_clip: '0.2'
+  clip_critic_loss: 'True'
+  actor_clip_frac_threshold: '0.6'
+  entropy_coef: '0.005'
+  l2c2:
+    enabled: 'False'
+    lambda_l2c2: '0.1'
+    obs_pairs: {}
+  adaptive_lr:
+    enabled: 'False'
+    desired_kl: '0.01'
+    min_lr: 1e-05
+    max_lr: '0.01'
+  advantage_normalization:
+    enabled: 'True'
+    shift_mean: 'True'
+    use_ema: 'True'
+    ema_alpha: '0.05'
+    min_std: '0.02'
+    clamp_range: '4.0'

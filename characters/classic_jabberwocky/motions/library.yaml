@@ -1,0 +1,9 @@
+motions:
+- file: walk.motion
+  weight: 2.2
+- file: look_around.motion
+  weight: 1.0
+- file: tail_whip.motion
+  weight: 1.0
+- file: jump_attack.motion
+  weight: 2.2

@@ -1,0 +1,5 @@
+motions:
+  - file: walk.motion
+  - file: run.motion
+  - file: display.motion
+  - file: stand.motion

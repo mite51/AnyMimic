@@ -1,0 +1,9 @@
+motions:
+- file: walk.motion
+  weight: 1.0
+- file: run.motion
+  weight: 1.8
+- file: stalk.motion
+  weight: 1.0
+- file: jump.motion
+  weight: 1.8

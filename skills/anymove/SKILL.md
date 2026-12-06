@@ -1,8 +1,9 @@
 ---
 name: anymove
-description: Motion capture for any creature from one AI video, with the anymove repo. A video model films a rigged 3D creature from two cameras in one frame, a DINOv2 joint reader trained on that creature finds every joint in both views, and the rig is fitted to them and exported as a GLB. Use when someone wants to animate a non-human creature (dragon, spider, wolf, monster) from a text prompt or an AI video, asks how anymove works, or needs to know which step comes next; it routes to anymove-rig, anymove-film, anymove-reader, anymove-capture, anymove-pack and anymove-lora.
+description: Motion capture for any creature from one AI video, with the anymove repo. A video model films a rigged 3D creature from two cameras in one frame, a DINOv2 joint reader trained on that creature finds every joint in both views, and the rig is fitted to them and exported as a GLB. Use when someone wants to design a new character from an approved visual concept, animate a non-human creature from a text prompt or an AI video, asks how anymove works, or needs the next step from captured animation to a physically driven ProtoMotions character.
 license: Apache-2.0
-compatibility: Needs an NVIDIA GPU with CUDA (12 GB to train a reader, 24 GB is safer), Blender 5.x, Python 3.11, and a fal.ai key for video generation. Runs on Linux and on Windows in Git Bash.
+metadata:
+  compatibility: Needs an NVIDIA GPU with CUDA (12 GB to train a reader, 24 GB is safer), Blender 5.x, Python 3.11, and a fal.ai key for video generation. Runs on Linux and on Windows in Git Bash.
 ---
 
 # anymove
@@ -16,7 +17,8 @@ height, and together they pin the joint in 3D. The method is @CanItCode's; the L
 
 | step | once per | what happens | skill |
 |---|---|---|---|
-| 1. mesh | creature | a textured 3D model (Tripo H3.1 from one image, or your own GLB), facing -Y, real size | anymove-rig |
+| 0. concept approval | new design | review the exact image in a morphology-appropriate neutral rest pose, supplied or generated with GPT Image or Nano Banana. Wait for user approval | anymove-rig |
+| 1. mesh | approved design | send the approved image to Meshy image-to-3D, inspect the textured model against the concept, then scale and orient it | anymove-rig |
 | 2. skeleton | creature | joints placed in `assets/<c>/rig.json`, rig built and skinned in Blender | anymove-rig |
 | 3. limb colours | creature | each limb painted its own colour so left and right never swap | anymove-rig |
 | 4. two cameras | move | the painted reference frame plus a strict prompt go to MiniMax H3 Max on fal | anymove-film |
@@ -29,11 +31,15 @@ height, and together they pin the joint in 3D. The method is @CanItCode's; the L
 
 ## Before anything
 
+For a new character, including a request to take one through physics training, start with [concept review](../anymove-rig/SKILL.md#1-approve-the-concept-and-generate-the-mesh). A request to start over returns to this step. A previous prototype or a general request to build the character does not establish approval of a new image. A user-selected existing GLB can enter at mesh preparation.
+
+For **AnyMimic**, take the AnyMove rig and clips through `anymove-physics-rig`, `anymove-motion-library` and [`anymove-physics-train`](../anymove-physics-train/SKILL.md). New controllers default to Mini-Brain v5 with live local loads. The training skill includes the ProtoMotions fork and installation branch.
+
 0. **Check it's the right tool.** If the person only wants a creature, look in Patch's Assets first: nine are ready.
    anymove suits big single gestures, and doesn't do eight-legged walking, lying down, bird wings or tail swipes (see the
-   README). Check there's an NVIDIA card before anything else; without one, stop and say so.
-1. Work in an anymove checkout. If the working directory has no `tools/capture.sh`, clone it:
-   `git clone https://github.com/Patch-gg/anymove && cd anymove`.
+   README). Check for an NVIDIA card before local reader training. Concept review can run independently.
+1. Work in the AnyMimic checkout for physics training. For the original capture-only workflow, an AnyMove checkout also works. To get this extension:
+   `git clone https://github.com/mite51/AnyMimic.git && cd AnyMimic`.
 2. Set up once: `python3.11 -m venv .venv`, then
    `.venv/bin/pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128` and
    `.venv/bin/pip install -r requirements.txt`. Blender 5.x must be on PATH, or set `BLENDER=/path/to/blender`.
@@ -47,8 +53,8 @@ height, and together they pin the joint in 3D. The method is @CanItCode's; the L
 
 ## Which step next
 
-- No `assets/<c>/model.glb`: make or fetch the mesh. Examples: `tools/fetch_examples.sh <c>` (wolf, dragon, spider,
-  demon). New creature: anymove-rig.
+- New design without a selected concept: show the concept image and wait for the user’s approval.
+- Approved concept with mesh generation in scope: run Meshy image-to-3D as described in `anymove-rig`. For a requested existing example, use `tools/fetch_examples.sh <c>` (wolf, dragon, spider, demon).
 - No `assets/<c>/rigged/rigged.blend` or `runs/<c>/ref/ref.png`: `tools/prep.sh <c>` then `tools/rig.sh <c>`
   (anymove-rig).
 - No `runs/<c>/reader.pt`: anymove-reader (about 45 min on one RTX 4090), or `tools/fetch_examples.sh <c> --readers`.
@@ -76,7 +82,7 @@ It prints the paw agreement (about 0.93) and the reprojection error per view; `m
 for a new creature with about 5 moves (about $11 of AI services on the person's own card). A move took about 7 clips on
 average ($1.80), and 58% of captured clips passed the checks.
 
-- Tripo H3.1 mesh with HD texture: $0.40. MiniMax H3 Max clip: about $0.26 for 5 s (H3: $0.30).
+- Historical example meshes used Tripo H3.1 with HD texture ($0.40). Check the Meshy credit cost for new characters. MiniMax H3 Max clip: about $0.26 for 5 s (H3: $0.30).
 - Dataset and reader training: about 75 min on one RTX 4090. Reading a clip: about 12 s. Fitting: about 45 s. GLB and
   renders: about 3 min.
 - A LoRA: $0.01 a training step, so 1,200 steps cost about $12 and take about 2 h on fal.

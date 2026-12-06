@@ -1,0 +1,548 @@
+{
+  "spine_x": {
+    "stiffness": 224111.06871066042,
+    "damping": 22411.106871066044,
+    "effort_limit": 14535.656517245821,
+    "velocity_limit": 18.0,
+    "armature": 8.300409952246682
+  },
+  "spine_y": {
+    "stiffness": 78553.77463027697,
+    "damping": 7855.377463027696,
+    "effort_limit": 7303.532894813507,
+    "velocity_limit": 18.0,
+    "armature": 2.9093990603806286
+  },
+  "spine_z": {
+    "stiffness": 160346.46849792992,
+    "damping": 16034.64684979299,
+    "effort_limit": 12446.30325965422,
+    "velocity_limit": 18.0,
+    "armature": 5.938758092515923
+  },
+  "chest_x": {
+    "stiffness": 133049.67245169508,
+    "damping": 13304.967245169508,
+    "effort_limit": 10093.781864204313,
+    "velocity_limit": 18.0,
+    "armature": 4.927765646359076
+  },
+  "chest_y": {
+    "stiffness": 85372.04178504074,
+    "damping": 8537.204178504075,
+    "effort_limit": 7161.075805577912,
+    "velocity_limit": 18.0,
+    "armature": 3.161927473520027
+  },
+  "chest_z": {
+    "stiffness": 61915.76743783236,
+    "damping": 6191.5767437832355,
+    "effort_limit": 7111.912520945219,
+    "velocity_limit": 18.0,
+    "armature": 2.2931765717715686
+  },
+  "neck_x": {
+    "stiffness": 10264.16775992058,
+    "damping": 1026.416775992058,
+    "effort_limit": 1272.3948046736173,
+    "velocity_limit": 18.0,
+    "armature": 0.38015436147854
+  },
+  "neck_y": {
+    "stiffness": 4860.186301467787,
+    "damping": 486.0186301467787,
+    "effort_limit": 694.610352402034,
+    "velocity_limit": 18.0,
+    "armature": 0.18000690005436248
+  },
+  "neck_z": {
+    "stiffness": 6150.7833366191635,
+    "damping": 615.0783336619163,
+    "effort_limit": 981.5787011976026,
+    "velocity_limit": 18.0,
+    "armature": 0.2278067902451542
+  },
+  "head_x": {
+    "stiffness": 1172.259710045134,
+    "damping": 114.5791373589841,
+    "effort_limit": 266.4226613738941,
+    "velocity_limit": 18.0,
+    "armature": 0.04147854307757982
+  },
+  "head_y": {
+    "stiffness": 597.4403956663367,
+    "damping": 39.70731993979583,
+    "effort_limit": 135.7819081059856,
+    "velocity_limit": 18.0,
+    "armature": 0.03
+  },
+  "head_z": {
+    "stiffness": 1177.9127085636594,
+    "damping": 114.88954846909748,
+    "effort_limit": 267.707433764468,
+    "velocity_limit": 18.0,
+    "armature": 0.04150344755464891
+  },
+  "tail1_x": {
+    "stiffness": 85840.45274649675,
+    "damping": 8584.045274649674,
+    "effort_limit": 4591.396947534517,
+    "velocity_limit": 18.0,
+    "armature": 3.179276027648028
+  },
+  "tail1_y": {
+    "stiffness": 6889.735753207464,
+    "damping": 688.9735753207464,
+    "effort_limit": 1276.7790027555734,
+    "velocity_limit": 18.0,
+    "armature": 0.25517539826694313
+  },
+  "tail1_z": {
+    "stiffness": 79744.90479796138,
+    "damping": 7974.490479796138,
+    "effort_limit": 4409.954081177681,
+    "velocity_limit": 18.0,
+    "armature": 2.9535149925170883
+  },
+  "tail2_x": {
+    "stiffness": 48512.49685640006,
+    "damping": 4851.249685640006,
+    "effort_limit": 2969.065396956246,
+    "velocity_limit": 18.0,
+    "armature": 1.7967591428296317
+  },
+  "tail2_y": {
+    "stiffness": 3031.905982785921,
+    "damping": 284.88007106028823,
+    "effort_limit": 689.0695415422547,
+    "velocity_limit": 18.0,
+    "armature": 0.09913902508617958
+  },
+  "tail2_z": {
+    "stiffness": 46193.39239865726,
+    "damping": 4619.339239865726,
+    "effort_limit": 2882.343667710612,
+    "velocity_limit": 18.0,
+    "armature": 1.710866385135454
+  },
+  "tail3_x": {
+    "stiffness": 23212.489101241445,
+    "damping": 2321.2489101241445,
+    "effort_limit": 1750.1283250625486,
+    "velocity_limit": 18.0,
+    "armature": 0.8597218185644979
+  },
+  "tail3_y": {
+    "stiffness": 1511.802584429649,
+    "damping": 124.80118745836933,
+    "effort_limit": 343.59149646128384,
+    "velocity_limit": 18.0,
+    "armature": 0.03815738355786143
+  },
+  "tail3_z": {
+    "stiffness": 22410.41105833122,
+    "damping": 2241.0411058331224,
+    "effort_limit": 1692.9607322625404,
+    "velocity_limit": 18.0,
+    "armature": 0.8300152243826379
+  },
+  "tail4_x": {
+    "stiffness": 8703.356143683986,
+    "damping": 870.3356143683986,
+    "effort_limit": 864.2618215433254,
+    "velocity_limit": 18.0,
+    "armature": 0.32234652384014767
+  },
+  "tail4_y": {
+    "stiffness": 997.9906958014643,
+    "damping": 85.26374081944915,
+    "effort_limit": 226.81606722760552,
+    "velocity_limit": 18.0,
+    "armature": 0.03
+  },
+  "tail4_z": {
+    "stiffness": 8100.066062556533,
+    "damping": 810.0066062556534,
+    "effort_limit": 818.3387925853406,
+    "velocity_limit": 18.0,
+    "armature": 0.3000024467613531
+  },
+  "tail5_x": {
+    "stiffness": 2265.478738124463,
+    "damping": 226.54787381244628,
+    "effort_limit": 325.3787264859653,
+    "velocity_limit": 18.0,
+    "armature": 0.08390661993053565
+  },
+  "tail5_y": {
+    "stiffness": 453.930921247142,
+    "damping": 35.40696698737595,
+    "effort_limit": 103.16611846525954,
+    "velocity_limit": 18.0,
+    "armature": 0.03
+  },
+  "tail5_z": {
+    "stiffness": 2040.2823278114154,
+    "damping": 204.02823278114155,
+    "effort_limit": 306.0267883280012,
+    "velocity_limit": 18.0,
+    "armature": 0.07556601214116353
+  },
+  "tail6_x": {
+    "stiffness": 316.29812181110447,
+    "damping": 30.131533165462827,
+    "effort_limit": 71.88593677525101,
+    "velocity_limit": 18.0,
+    "armature": 0.03
+  },
+  "tail6_y": {
+    "stiffness": 126.47974451813724,
+    "damping": 8.588538117920747,
+    "effort_limit": 28.745396481394824,
+    "velocity_limit": 18.0,
+    "armature": 0.03
+  },
+  "tail6_z": {
+    "stiffness": 290.47764466508204,
+    "damping": 27.229120813284084,
+    "effort_limit": 66.01764651479137,
+    "velocity_limit": 18.0,
+    "armature": 0.03
+  },
+  "upperarm_L_x": {
+    "stiffness": 108067.38492211206,
+    "damping": 10118.151226484759,
+    "effort_limit": 24560.769300480013,
+    "velocity_limit": 18.0,
+    "armature": 3.508681328640002
+  },
+  "upperarm_L_y": {
+    "stiffness": 108067.38492211206,
+    "damping": 10118.151226484759,
+    "effort_limit": 24560.769300480013,
+    "velocity_limit": 18.0,
+    "armature": 3.508681328640002
+  },
+  "upperarm_L_z": {
+    "stiffness": 108067.38492211206,
+    "damping": 10118.151226484759,
+    "effort_limit": 24560.769300480013,
+    "velocity_limit": 18.0,
+    "armature": 3.508681328640002
+  },
+  "upperarm_R_x": {
+    "stiffness": 108067.38492211206,
+    "damping": 10118.151226484759,
+    "effort_limit": 24560.769300480013,
+    "velocity_limit": 18.0,
+    "armature": 3.508681328640002
+  },
+  "upperarm_R_y": {
+    "stiffness": 108067.38492211206,
+    "damping": 10118.151226484759,
+    "effort_limit": 24560.769300480013,
+    "velocity_limit": 18.0,
+    "armature": 3.508681328640002
+  },
+  "upperarm_R_z": {
+    "stiffness": 108067.38492211206,
+    "damping": 10118.151226484759,
+    "effort_limit": 24560.769300480013,
+    "velocity_limit": 18.0,
+    "armature": 3.508681328640002
+  },
+  "forearm_L_x": {
+    "stiffness": 76998.01175700482,
+    "damping": 7209.1827488703875,
+    "effort_limit": 17499.548126592003,
+    "velocity_limit": 18.0,
+    "armature": 2.499935446656001
+  },
+  "forearm_L_y": {
+    "stiffness": 76998.01175700482,
+    "damping": 7209.1827488703875,
+    "effort_limit": 17499.548126592003,
+    "velocity_limit": 18.0,
+    "armature": 2.499935446656001
+  },
+  "forearm_L_z": {
+    "stiffness": 76998.01175700482,
+    "damping": 7209.1827488703875,
+    "effort_limit": 17499.548126592003,
+    "velocity_limit": 18.0,
+    "armature": 2.499935446656001
+  },
+  "forearm_R_x": {
+    "stiffness": 76998.01175700482,
+    "damping": 7209.1827488703875,
+    "effort_limit": 17499.548126592003,
+    "velocity_limit": 18.0,
+    "armature": 2.499935446656001
+  },
+  "forearm_R_y": {
+    "stiffness": 76998.01175700482,
+    "damping": 7209.1827488703875,
+    "effort_limit": 17499.548126592003,
+    "velocity_limit": 18.0,
+    "armature": 2.499935446656001
+  },
+  "forearm_R_z": {
+    "stiffness": 76998.01175700482,
+    "damping": 7209.1827488703875,
+    "effort_limit": 17499.548126592003,
+    "velocity_limit": 18.0,
+    "armature": 2.499935446656001
+  },
+  "pastern_L_x": {
+    "stiffness": 51332.00783800322,
+    "damping": 4806.121832580259,
+    "effort_limit": 11666.365417728004,
+    "velocity_limit": 18.0,
+    "armature": 1.6666236311040006
+  },
+  "pastern_L_y": {
+    "stiffness": 51332.00783800322,
+    "damping": 4806.121832580259,
+    "effort_limit": 11666.365417728004,
+    "velocity_limit": 18.0,
+    "armature": 1.6666236311040006
+  },
+  "pastern_L_z": {
+    "stiffness": 51332.00783800322,
+    "damping": 4806.121832580259,
+    "effort_limit": 11666.365417728004,
+    "velocity_limit": 18.0,
+    "armature": 1.6666236311040006
+  },
+  "pastern_R_x": {
+    "stiffness": 51332.00783800322,
+    "damping": 4806.121832580259,
+    "effort_limit": 11666.365417728004,
+    "velocity_limit": 18.0,
+    "armature": 1.6666236311040006
+  },
+  "pastern_R_y": {
+    "stiffness": 51332.00783800322,
+    "damping": 4806.121832580259,
+    "effort_limit": 11666.365417728004,
+    "velocity_limit": 18.0,
+    "armature": 1.6666236311040006
+  },
+  "pastern_R_z": {
+    "stiffness": 51332.00783800322,
+    "damping": 4806.121832580259,
+    "effort_limit": 11666.365417728004,
+    "velocity_limit": 18.0,
+    "armature": 1.6666236311040006
+  },
+  "fpaw_L_x": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "fpaw_L_y": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "fpaw_L_z": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "fpaw_R_x": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "fpaw_R_y": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "fpaw_R_z": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "thigh_L_x": {
+    "stiffness": 114821.59647974404,
+    "damping": 10750.535678140051,
+    "effort_limit": 26095.817381760007,
+    "velocity_limit": 18.0,
+    "armature": 3.7279739116800013
+  },
+  "thigh_L_y": {
+    "stiffness": 114821.59647974404,
+    "damping": 10750.535678140051,
+    "effort_limit": 26095.817381760007,
+    "velocity_limit": 18.0,
+    "armature": 3.7279739116800013
+  },
+  "thigh_L_z": {
+    "stiffness": 114821.59647974404,
+    "damping": 10750.535678140051,
+    "effort_limit": 26095.817381760007,
+    "velocity_limit": 18.0,
+    "armature": 3.7279739116800013
+  },
+  "thigh_R_x": {
+    "stiffness": 114821.59647974404,
+    "damping": 10750.535678140051,
+    "effort_limit": 26095.817381760007,
+    "velocity_limit": 18.0,
+    "armature": 3.7279739116800013
+  },
+  "thigh_R_y": {
+    "stiffness": 114821.59647974404,
+    "damping": 10750.535678140051,
+    "effort_limit": 26095.817381760007,
+    "velocity_limit": 18.0,
+    "armature": 3.7279739116800013
+  },
+  "thigh_R_z": {
+    "stiffness": 114821.59647974404,
+    "damping": 10750.535678140051,
+    "effort_limit": 26095.817381760007,
+    "velocity_limit": 18.0,
+    "armature": 3.7279739116800013
+  },
+  "shin_L_x": {
+    "stiffness": 82401.38100311042,
+    "damping": 7715.090310194627,
+    "effort_limit": 18727.586591616004,
+    "velocity_limit": 18.0,
+    "armature": 2.675369513088001
+  },
+  "shin_L_y": {
+    "stiffness": 82401.38100311042,
+    "damping": 7715.090310194627,
+    "effort_limit": 18727.586591616004,
+    "velocity_limit": 18.0,
+    "armature": 2.675369513088001
+  },
+  "shin_L_z": {
+    "stiffness": 82401.38100311042,
+    "damping": 7715.090310194627,
+    "effort_limit": 18727.586591616004,
+    "velocity_limit": 18.0,
+    "armature": 2.675369513088001
+  },
+  "shin_R_x": {
+    "stiffness": 82401.38100311042,
+    "damping": 7715.090310194627,
+    "effort_limit": 18727.586591616004,
+    "velocity_limit": 18.0,
+    "armature": 2.675369513088001
+  },
+  "shin_R_y": {
+    "stiffness": 82401.38100311042,
+    "damping": 7715.090310194627,
+    "effort_limit": 18727.586591616004,
+    "velocity_limit": 18.0,
+    "armature": 2.675369513088001
+  },
+  "shin_R_z": {
+    "stiffness": 82401.38100311042,
+    "damping": 7715.090310194627,
+    "effort_limit": 18727.586591616004,
+    "velocity_limit": 18.0,
+    "armature": 2.675369513088001
+  },
+  "hock_L_x": {
+    "stiffness": 62138.746330214424,
+    "damping": 5817.936955228735,
+    "effort_limit": 14122.442347776005,
+    "velocity_limit": 18.0,
+    "armature": 2.0174917639680006
+  },
+  "hock_L_y": {
+    "stiffness": 62138.746330214424,
+    "damping": 5817.936955228735,
+    "effort_limit": 14122.442347776005,
+    "velocity_limit": 18.0,
+    "armature": 2.0174917639680006
+  },
+  "hock_L_z": {
+    "stiffness": 62138.746330214424,
+    "damping": 5817.936955228735,
+    "effort_limit": 14122.442347776005,
+    "velocity_limit": 18.0,
+    "armature": 2.0174917639680006
+  },
+  "hock_R_x": {
+    "stiffness": 62138.746330214424,
+    "damping": 5817.936955228735,
+    "effort_limit": 14122.442347776005,
+    "velocity_limit": 18.0,
+    "armature": 2.0174917639680006
+  },
+  "hock_R_y": {
+    "stiffness": 62138.746330214424,
+    "damping": 5817.936955228735,
+    "effort_limit": 14122.442347776005,
+    "velocity_limit": 18.0,
+    "armature": 2.0174917639680006
+  },
+  "hock_R_z": {
+    "stiffness": 62138.746330214424,
+    "damping": 5817.936955228735,
+    "effort_limit": 14122.442347776005,
+    "velocity_limit": 18.0,
+    "armature": 2.0174917639680006
+  },
+  "hpaw_L_x": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "hpaw_L_y": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "hpaw_L_z": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "hpaw_R_x": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "hpaw_R_y": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  },
+  "hpaw_R_z": {
+    "stiffness": 24315.16160747521,
+    "damping": 2276.5840259590705,
+    "effort_limit": 5526.173092608002,
+    "velocity_limit": 18.0,
+    "armature": 0.7894532989440004
+  }
+}

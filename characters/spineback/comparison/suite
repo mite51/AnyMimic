@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Run the four matched experiments sequentially on one GPU.
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+base=reports/comparison
+mkdir -p "$base"
+python_bin=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
+for name in default-clean v5-clean default-drops v5-drops; do
+    for task in train score impacts; do
+        if [[ -e "$base/$name.$task.ok" ]]; then continue; fi
+        echo "$(date -Is) $task $name"
+        log=$base/$name.$task.log
+        if [[ $task == train ]]; then
+            comparison/job train "$name" >> "$log" 2>&1
+            "$python_bin" -c 'import sys,torch; state=torch.load(sys.argv[1],weights_only=False,map_location="cpu"); assert (state["epoch"],state["step_count"]) == (160,5242880)' "results/$name/last.ckpt"
+        else
+            for attempt in 1 2; do
+                if timeout --kill-after=10s 180s comparison/job "$task" "$name" >> "$log" 2>&1; then break; fi
+                if [[ $attempt == 2 ]]; then exit 1; fi
+                echo "$(date -Is) Retry $task $name after incomplete inference" >> "$log"
+            done
+            case "$task" in
+                score) test -s "$base/$name/clean/jump.json" ;;
+                impacts) test -s "$base/$name/impacts/jump.npz" ;;
+            esac
+        fi
+        date -Is > "$base/$name.$task.ok"
+    done
+done

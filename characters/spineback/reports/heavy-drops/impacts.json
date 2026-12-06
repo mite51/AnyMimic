@@ -1,0 +1,136 @@
+{
+  "jump": {
+    "drops": [
+      {
+        "slot": 1,
+        "mass_kg": 500.0000305175781,
+        "release_s": 0.6333333333333333,
+        "hit": true,
+        "time_s": 1.0666666666666667,
+        "near_link": "pelvis",
+        "delta_v_m_s": 4.6416498104822566,
+        "gap_m": -0.0008346312206171103
+      },
+      {
+        "slot": 2,
+        "mass_kg": 500.0000305175781,
+        "release_s": 1.8333333333333333,
+        "hit": true,
+        "time_s": 2.3,
+        "near_link": "chest",
+        "delta_v_m_s": 4.711208618248571,
+        "gap_m": -0.0003369486570979907
+      }
+    ],
+    "final_pelvis_height_m": 1.4882549047470093,
+    "min_pelvis_height_m": 1.0998064279556274
+  },
+  "run": {
+    "drops": [
+      {
+        "slot": 1,
+        "mass_kg": 500.0000305175781,
+        "release_s": 0.4,
+        "hit": true,
+        "time_s": 0.9,
+        "near_link": "pelvis",
+        "delta_v_m_s": 5.101329086720476,
+        "gap_m": -0.0003564390054558997
+      },
+      {
+        "slot": 2,
+        "mass_kg": 500.0000305175781,
+        "release_s": 1.9666666666666666,
+        "hit": true,
+        "time_s": 2.433333333333333,
+        "near_link": "pelvis",
+        "delta_v_m_s": 3.285962519221039,
+        "gap_m": 0.001376983169540491
+      },
+      {
+        "slot": 3,
+        "mass_kg": 500.0000305175781,
+        "release_s": 3.533333333333333,
+        "hit": true,
+        "time_s": 4.033333333333333,
+        "near_link": "pelvis",
+        "delta_v_m_s": 3.947484678001384,
+        "gap_m": 0.00012414387078685252
+      }
+    ],
+    "final_pelvis_height_m": 1.316254734992981,
+    "min_pelvis_height_m": 1.2061035633087158
+  },
+  "stalk": {
+    "drops": [
+      {
+        "slot": 1,
+        "mass_kg": 500.0000305175781,
+        "release_s": 0.4,
+        "hit": true,
+        "time_s": 0.8666666666666667,
+        "near_link": "spine",
+        "delta_v_m_s": 2.9677440035539715,
+        "gap_m": -0.0005281536754636051
+      },
+      {
+        "slot": 2,
+        "mass_kg": 500.0000305175781,
+        "release_s": 1.9666666666666666,
+        "hit": true,
+        "time_s": 2.433333333333333,
+        "near_link": "spine",
+        "delta_v_m_s": 3.2595412317491608,
+        "gap_m": -0.00026248125394595645
+      },
+      {
+        "slot": 3,
+        "mass_kg": 500.0000305175781,
+        "release_s": 3.533333333333333,
+        "hit": true,
+        "time_s": 4.0,
+        "near_link": "spine",
+        "delta_v_m_s": 3.4178788748627102,
+        "gap_m": -0.0002658992383562375
+      }
+    ],
+    "final_pelvis_height_m": 1.2223691940307617,
+    "min_pelvis_height_m": 1.1092766523361206
+  },
+  "walk": {
+    "drops": [
+      {
+        "slot": 1,
+        "mass_kg": 500.0000305175781,
+        "release_s": 0.4,
+        "hit": true,
+        "time_s": 0.8666666666666667,
+        "near_link": "spine",
+        "delta_v_m_s": 2.6559126391262984,
+        "gap_m": -0.0019373002644975101
+      },
+      {
+        "slot": 2,
+        "mass_kg": 500.0000305175781,
+        "release_s": 1.9666666666666666,
+        "hit": true,
+        "time_s": 2.433333333333333,
+        "near_link": "spine",
+        "delta_v_m_s": 3.1085356683508745,
+        "gap_m": -0.0004657982784462278
+      },
+      {
+        "slot": 3,
+        "mass_kg": 500.0000305175781,
+        "release_s": 3.533333333333333,
+        "hit": true,
+        "time_s": 4.0,
+        "near_link": "spine",
+        "delta_v_m_s": 0.7499022740154774,
+        "gap_m": -0.000441758889898336
+      }
+    ],
+    "final_pelvis_height_m": 1.3988983631134033,
+    "min_pelvis_height_m": 1.3853368759155273
+  }
+}

@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+export OMNI_KIT_ACCEPT_EULA=YES ACCEPT_EULA=Y PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+export PYTHONPATH="$PWD:${PROTOMOTIONS_ROOT:-$HOME/Dev/ProtoMotions}"
+export STUDY_RESULT="results/$1" STUDY_OUTPUT="reports/long-study/$1" STUDY_EPOCHS="$2"
+export STUDY_MASK_REFLEX=0
+if [[ ${3:-} == mask-reflex ]]; then
+    case "$1" in study-v5-clean-s*|study-v5-drops-s*) ;; *) exit 2 ;; esac
+    export STUDY_MASK_REFLEX=1 STUDY_OUTPUT="$STUDY_OUTPUT-mask-at-inference"
+fi
+exec "${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}" -m protomotions.inference_agent \
+  --simulator isaaclab --headless --num-envs 48 --checkpoint "$STUDY_RESULT/epoch_${2%%,*}.ckpt" \
+  --overrides agent.evaluator._target_=study.evaluator.StudyEvaluator simulator.projectile.num_projectiles=3 \
+  "simulator.projectile.shapes=('sphere',)" 'simulator.projectile.sphere_radius_range=(0.30,0.30)' \
+  simulator.projectile.density=11052.426603603846 simulator.projectile.hide_delay=60

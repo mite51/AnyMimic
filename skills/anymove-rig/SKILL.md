@@ -1,8 +1,9 @@
 ---
 name: anymove-rig
-description: Set up a new creature for anymove - get a textured mesh, scale and face it, place its skeleton in rig.json with grid views, build and skin the rig in Blender, paint each limb its own colour, choose the two-camera framing, and render the reference frame the video model starts from. Use when adding a creature to anymove, when a rig tears or deforms badly, when the creature is cut off or tiny in the two-camera frame, or when someone asks how to rig a non-humanoid for anymove.
+description: Set up a new creature for anymove - review and approve a neutral rigging concept, generate a textured mesh with Meshy, scale and face it, place its skeleton in rig.json with grid views, build and skin the rig in Blender, paint each limb its own colour, choose the two-camera framing, and render the reference frame the video model starts from. Use when adding a creature to anymove, when a rig tears or deforms badly, when the creature is cut off or tiny in the two-camera frame, or when someone asks how to rig a non-humanoid for anymove.
 license: Apache-2.0
-compatibility: Blender 5.x on PATH (or BLENDER=...), Python 3.11 venv from requirements.txt. A fal.ai key only if the mesh is generated with Tripo.
+metadata:
+  compatibility: Blender 5.x on PATH (or BLENDER=...), Python 3.11 venv from requirements.txt. Meshy access for image-to-3D generation after concept approval.
 ---
 
 # anymove-rig: one creature, ready to film
@@ -11,13 +12,18 @@ Everything for creature `<c>` lives in `assets/<c>/`: `model.glb` (the mesh), `c
 for the prompt), `rig.json` (the skeleton). Copy a close example to start: `assets/wolf` (quadruped), `assets/dragon`
 (quadruped with wings), `assets/spider` (eight legs), `assets/demon` (biped with wings and tail).
 
-## 1. The mesh
+## 1. Approve the concept and generate the mesh
 
-- Any textured GLB works. `tools/make_mesh.py` makes one on fal. anymove's examples are Tripo H3.1
-  (`tripo3d/h3.1/image-to-3d` on fal, $0.40 with HD texture) from one FLUX 3 concept image: a plain 3/4 view of the creature on a neutral background, whole body in
-  frame, limbs apart and clearly separate.
-- Prefer a design where every limb reads separately. Fire, smoke, capes, weapons and long hair hide joints from the
-  reader later; leave them to game VFX.
+1. For a new design, start with a high-quality image supplied by the user, or generate a proposal with GPT Image or Nano Banana. Use a **neutral rest pose suited to the morphology**. Define the anatomical forward axis first. Align the pelvis, torso, neck, muzzle and gaze with it. Balance the body evenly and keep paired limbs at matching angles. Preserve natural joint bends and the creature’s intended anatomical asymmetries.
+
+   Choose the equivalent of a human A- or T-pose for this body plan. A quadruped stands square on four feet. A digitigrade biped keeps both hocks naturally flexed and both feet level. Spread arms, wings, fins or radial limbs enough to reveal their roots, joints and tips. A flexible tail extends straight behind the pelvis along the centerline unless the brief specifies a different rest anatomy. Reserve turns, coils, strides and loaded attack poses for animation.
+
+   Frame the full figure on a plain background. Move the camera to separate overlapping features while keeping the creature in its neutral pose. Before showing the candidate, inspect the head direction, support contacts, appendage separation and the whole tail from base to tip. Revise a misleading pose before requesting approval. For a supplied action image, use it as design reference and offer a neutral version for mesh generation.
+2. Keep each candidate in `assets/<c>/concepts/` under its own versioned filename. Save its source and generation prompt when available. Show the actual image and ask the user to approve that version or request changes. Wait here before generating a mesh, rigging or training. A user who explicitly selects a supplied image as the final design has already made this decision. A request for concept art alone ends at review.
+3. Once the image is approved and mesh generation is in scope, record the chosen filename and approval alongside the concept. Use **Meshy image-to-3D** with that exact image to generate the textured character. Preserve the Meshy task ID and settings so an interrupted job can be resumed. If Meshy is unavailable, keep the approved input and report what is needed to continue. A hand-built visual mesh or another generator requires a separate user choice. The legacy `tools/make_mesh.py mesh` command calls Tripo.
+4. Inspect the textured GLB from the front, side and back. Compare its proportions, silhouette, limb count, face and materials with the approved image. Check the head and tail alignment and paired joint positions again on the mesh before skinning. Resolve fused limbs or a material change in the design before skinning. Put the accepted GLB at `assets/<c>/model.glb`.
+
+When the user supplies a finished mesh specifically to rig, begin at mesh preparation. Blender remains the tool for skinning, collision geometry and physics checks.
 
 ## 2. Face it, scale it, stand it on the ground
 

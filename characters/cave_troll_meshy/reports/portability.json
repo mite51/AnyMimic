@@ -1,0 +1,41 @@
+{
+  "original_bundle_absent_at_reload": true,
+  "initial_bundle": "characters/cave_troll_meshy",
+  "relocated_bundle": "runs/physics-relocation/troll",
+  "checkpoint_sha256": "998a8807b45f4e215e80c9bab7f6e42952814b31546b81fa340e0bfc4ef5e2a3",
+  "ppo_iterations": 1,
+  "num_envs": 16,
+  "rollout_steps_per_env": 32,
+  "reloaded_environments": 4,
+  "physics_control_steps_per_env": 48,
+  "independently_rebuilt_assets_match": true,
+  "reproduced_native_motion_tensors": [
+    "walk",
+    "run",
+    "stand",
+    "display"
+  ],
+  "motionlib_loaded_splits": {
+    "walk": 1,
+    "library": 4,
+    "heldout": 2
+  },
+  "relocated_walk_resume_epochs": [
+    275,
+    280
+  ],
+  "relocated_walk_resume_transitions": [
+    9011200,
+    9175040
+  ],
+  "relocated_optimizer_steps": {
+    "actor_optimizer": [
+      6600,
+      6672
+    ],
+    "critic_optimizer": [
+      6600,
+      6672
+    ]
+  }
+}

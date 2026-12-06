@@ -1,17 +1,22 @@
 {
-  "name": "anymove",
-  "description": "anymove by Patch: motion capture for any creature from one AI video.",
+  "name": "anymimic",
+  "description": "Turn an AnyMove character into a physically driven creature with collision geometry, motion references and a Mini-Brain v5 controller in Isaac Lab.",
   "owner": {
-    "name": "Patch",
-    "url": "https://patch.gg"
+    "name": "mite51",
+    "url": "https://github.com/mite51"
   },
   "plugins": [
     {
-      "name": "anymove",
+      "name": "anymimic",
       "source": "./",
-      "description": "Skills to rig a creature, film it with two cameras in one AI clip, train its joint reader, capture the move as a GLB, build a game-ready pack, and train the MiniMax H3 LoRA.",
+      "description": "Turn an AnyMove character into a physically driven creature with collision geometry, motion references and a Mini-Brain v5 controller in Isaac Lab.",
       "category": "gamedev",
-      "tags": ["animation", "motion-capture", "creature", "blender"]
+      "tags": [
+        "animation",
+        "motion-capture",
+        "creature",
+        "blender"
+      ]
     }
   ]
 }

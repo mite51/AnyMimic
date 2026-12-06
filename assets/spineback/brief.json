@@ -1,0 +1,12 @@
+{
+  "concept": "concepts/supplied.png",
+  "source": "user-supplied",
+  "status": "approved",
+  "sha256": "373df4e89081f11e73395fa0f22c51cf4490b3ec6093b11708eaf04a884c1d03",
+  "motions": [
+    "walk",
+    "run",
+    "stalk",
+    "jump"
+  ]
+}

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+export PROTO_PYTHON=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
+export PYTHONPATH="$PWD:${PROTOMOTIONS_ROOT:-$HOME/Dev/ProtoMotions}"
+export OMNI_KIT_ACCEPT_EULA=YES ACCEPT_EULA=Y PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+exec "$PROTO_PYTHON" "$@"

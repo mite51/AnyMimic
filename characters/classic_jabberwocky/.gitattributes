@@ -1,0 +1,9 @@
+*.blend binary
+*.usdz binary
+*.npz binary
+*.npy binary
+*.pt binary
+*.ckpt binary
+*.motion binary
+*.glb binary
+*.mp4 binary

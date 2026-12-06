@@ -1,0 +1,42 @@
+{
+  "jabberwocky.glb": {
+    "jump_attack": {
+      "duration_s": 4.0,
+      "channels": 108
+    },
+    "look_around": {
+      "duration_s": 5.599999904632568,
+      "channels": 108
+    },
+    "tail_whip": {
+      "duration_s": 3.4000000953674316,
+      "channels": 108
+    },
+    "walk": {
+      "duration_s": 15.199999809265137,
+      "channels": 108
+    }
+  },
+  "jabberwocky-physics.glb": {
+    "jump_attack": {
+      "duration_s": 3.799999952316284,
+      "channels": 108,
+      "worst_sampled_joint_position_error_m": 2.0320928232053692e-05
+    },
+    "look_around": {
+      "duration_s": 5.366666793823242,
+      "channels": 108,
+      "worst_sampled_joint_position_error_m": 3.688936609077779e-05
+    },
+    "tail_whip": {
+      "duration_s": 3.200000047683716,
+      "channels": 108,
+      "worst_sampled_joint_position_error_m": 3.0343062677140422e-05
+    },
+    "walk": {
+      "duration_s": 12.966666221618652,
+      "channels": 108,
+      "worst_sampled_joint_position_error_m": 4.5446166628225796e-05
+    }
+  }
+}

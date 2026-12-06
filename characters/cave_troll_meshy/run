@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+proto=${PROTOMOTIONS_ROOT:-"$HOME/Dev/ProtoMotions"}
+python_bin=${PROTO_PYTHON:-python}
+if [[ -z ${PROTO_PYTHON:-} && -z ${VIRTUAL_ENV:-} && ${CONDA_DEFAULT_ENV:-base} == base &&
+      -x "$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python" ]]; then
+    python_bin="$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python"
+fi
+export PYTHONPATH="$PWD:$proto${PYTHONPATH:+:$PYTHONPATH}"
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-2}
+export OPENBLAS_NUM_THREADS=1
+command=${1:-help}
+if (( $# )); then shift; fi
+case "$command" in
+    build) exec "$python_bin" build.py "$@" ;;
+    check) exec "$python_bin" check_rig.py "$@" ;;
+    train|resume)
+        if [[ $command == resume && ! -f results/walk/last.ckpt ]]; then
+            echo "Missing results/walk/last.ckpt for resume" >&2
+            exit 1
+        fi
+        exec "$python_bin" -m protomotions.train_agent --robot-name troll_character.robot:build \
+            --simulator isaaclab --experiment-path troll_character/experiment.py \
+            --motion-file motions/walk.yaml --headless --experiment-name walk \
+            --num-envs 1024 --batch-size 4096 "$@" ;;
+    play) export TROLL_LIVE_SKIN=${TROLL_LIVE_SKIN:-1}
+        exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab \
+            --checkpoint results/walk/validated_100.ckpt "$@" ;;
+    score)
+        export TROLL_ROLLOUT=${TROLL_ROLLOUT:-reports/walk}
+        export TROLL_STEPS=${TROLL_STEPS:-476}
+        export TROLL_CONTROLS=${TROLL_CONTROLS:-1}
+        exec "$python_bin" -m protomotions.inference_agent --simulator isaaclab \
+            --headless --num-envs 13 --checkpoint results/walk/validated_100.ckpt "$@" ;;
+    render) exec "${BLENDER:-blender}" --factory-startup -b source/rigged.blend \
+            --python-exit-code 1 -P render_walk.py -- "$@" ;;
+    *) echo "Usage: ./run {build|check|train|resume|play|score|render} [options]" >&2; exit 2 ;;
+esac

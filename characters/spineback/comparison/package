@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Archive the relocatable training/evaluation setup. Encoded per-action intermediates
+# are reproducible from the bundled trajectories, so keep only the final reels.
+set -euo pipefail
+cd -- "$(dirname -- "$0")/../.."
+dest=spineback/reports/comparison/spineback-comparison.tar.gz
+archive=$(mktemp)
+trap 'rm -f "$archive"' EXIT
+tar --exclude='__pycache__' --exclude='*.pyc' --exclude='*.tar.gz' --exclude='*.tar.gz.tmp' \
+    --exclude='spineback/output' --exclude='spineback/reports/comparison/*/clean/*.mp4' \
+    --exclude='spineback/reports/comparison/*/impacts/*.mp4' -cf - spineback | pigz -3 > "$archive"
+gzip -t "$archive"
+mv "$archive" "$dest"

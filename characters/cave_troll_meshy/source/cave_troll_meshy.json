@@ -1,0 +1,22 @@
+{
+  "Walk": {
+    "take": "walk_s31_cycle",
+    "loop": true,
+    "skip": 0,
+    "cycle": [
+      38,
+      38
+    ],
+    "locomotion": true
+  },
+  "AngryRun": {
+    "take": "angry_run_s47_cycle",
+    "loop": true,
+    "skip": 0,
+    "cycle": [
+      22,
+      22
+    ],
+    "locomotion": true
+  }
+}

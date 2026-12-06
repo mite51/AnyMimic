@@ -1,0 +1,11 @@
+{
+  "compiled_mass_kg": 2949.0742400000004,
+  "driven_dofs": 105,
+  "free_root": true,
+  "drop_after_one_second_m": 0.8118777919979474,
+  "stance_root_z_at_half_second_m": 1.0381531930260284,
+  "explicit_pd_timestep_s": 0.0010416666666666667,
+  "elbow_target_rad": -0.3,
+  "elbow_at_half_second_rad": -0.26510171843042285,
+  "maximum_actuator_force_to_limit": 1.0000000032244238
+}

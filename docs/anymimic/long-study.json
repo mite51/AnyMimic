@@ -1,0 +1,5478 @@
+{
+  "anymove-clean": {
+    "0": {
+      "160": {
+        "error_m": 0.09433278068900108,
+        "clean_pass": 64,
+        "jump_m": 0.5519564479114715,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08155687591639482,
+        "clean_strike_f1": 0.37027812370278124,
+        "fixed_upright": 44,
+        "fixed_slip_m_s": 0.14965380869085823,
+        "fixed_strike_f1": 0.304006968641115,
+        "fixed_hits": 162,
+        "fixed_eligible": 134,
+        "fixed_recovered": 104,
+        "fixed_recovery_s": 0.08333333333333334,
+        "heldout_upright": 48,
+        "heldout_slip_m_s": 0.14046951526073925,
+        "heldout_strike_f1": 0.3331913080528334,
+        "heldout_hits": 166,
+        "heldout_eligible": 126,
+        "heldout_recovered": 81,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 6.015956449508667,
+        "median_update_seconds": 2.02664852142334,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0864231325685978,
+            "speed_m_s": 1.343711757659912,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 11,
+            "heldout_upright": 12
+          },
+          "run": {
+            "clean_error_m": 0.08820953220129013,
+            "speed_m_s": 3.608733867776805,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 1,
+            "heldout_upright": 4
+          },
+          "stalk": {
+            "clean_error_m": 0.10511362925171852,
+            "speed_m_s": 0.676942341068248,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09758482873439789,
+            "speed_m_s": 0.27785740541608145,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "813f5c8537f57c2fde2a973abe31e0f435110c6c50ac114b9e0b5f929ae87b92"
+      },
+      "320": {
+        "error_m": 0.10549432504922152,
+        "clean_pass": 64,
+        "jump_m": 0.5740243661745061,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11976501900081858,
+        "clean_strike_f1": 0.6028368794326241,
+        "fixed_upright": 42,
+        "fixed_slip_m_s": 0.22676282565840922,
+        "fixed_strike_f1": 0.3568202348690154,
+        "fixed_hits": 154,
+        "fixed_eligible": 124,
+        "fixed_recovered": 82,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 45,
+        "heldout_slip_m_s": 0.18092968993073727,
+        "heldout_strike_f1": 0.36975524475524474,
+        "heldout_hits": 162,
+        "heldout_eligible": 111,
+        "heldout_recovered": 82,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 11.050851253668467,
+        "median_update_seconds": 1.6722173690795898,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09465651214122772,
+            "speed_m_s": 1.352518844604492,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 9,
+            "heldout_upright": 13
+          },
+          "run": {
+            "clean_error_m": 0.10214650630950928,
+            "speed_m_s": 3.6129662086223737,
+            "clean_flight_s": 0.05,
+            "fixed_upright": 3,
+            "heldout_upright": 3
+          },
+          "stalk": {
+            "clean_error_m": 0.1084539107978344,
+            "speed_m_s": 0.6830415083336706,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 15
+          },
+          "jump": {
+            "clean_error_m": 0.11672037094831467,
+            "speed_m_s": 0.28996242566055125,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "6eec6aed0aeb12e11fd77568b6248cb359d4dfa3c1e527d8ff8732da9b718ad3"
+      },
+      "640": {
+        "error_m": 0.10340958461165428,
+        "clean_pass": 64,
+        "jump_m": 0.5980942310669131,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.18784389577405258,
+        "clean_strike_f1": 0.6683608640406608,
+        "fixed_upright": 52,
+        "fixed_slip_m_s": 0.25485314085480854,
+        "fixed_strike_f1": 0.4404709986916703,
+        "fixed_hits": 164,
+        "fixed_eligible": 126,
+        "fixed_recovered": 95,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 46,
+        "heldout_slip_m_s": 0.2231021156488024,
+        "heldout_strike_f1": 0.43878894251864853,
+        "heldout_hits": 168,
+        "heldout_eligible": 114,
+        "heldout_recovered": 78,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 20.767841386795045,
+        "median_update_seconds": 1.6963236331939697,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0996168665587902,
+            "speed_m_s": 1.353903579711914,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 11
+          },
+          "run": {
+            "clean_error_m": 0.11036026105284691,
+            "speed_m_s": 3.612582108070111,
+            "clean_flight_s": 0.016666666666666666,
+            "fixed_upright": 6,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.10461713001132011,
+            "speed_m_s": 0.6849792954835249,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.0990440808236599,
+            "speed_m_s": 0.268450104788448,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "abdfb60a419916efb90bdaf2a62e4ece93a4cd9fd6cdb09fb864f56209a16176"
+      },
+      "1280": {
+        "error_m": 0.08620680123567581,
+        "clean_pass": 64,
+        "jump_m": 0.6945717415824189,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.1339446885248579,
+        "clean_strike_f1": 0.6585471944323619,
+        "fixed_upright": 55,
+        "fixed_slip_m_s": 0.16523527568643842,
+        "fixed_strike_f1": 0.44892703862660943,
+        "fixed_hits": 171,
+        "fixed_eligible": 138,
+        "fixed_recovered": 109,
+        "fixed_recovery_s": 0.16666666666666666,
+        "heldout_upright": 49,
+        "heldout_slip_m_s": 0.17697075373581195,
+        "heldout_strike_f1": 0.4655852696185883,
+        "heldout_hits": 171,
+        "heldout_eligible": 120,
+        "heldout_recovered": 92,
+        "heldout_recovery_s": 0.11666666666666667,
+        "learner_minutes": 37.520477497577666,
+        "median_update_seconds": 1.5387629270553589,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0852091908454895,
+            "speed_m_s": 1.3524324417114257,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 11
+          },
+          "run": {
+            "clean_error_m": 0.07610082626342773,
+            "speed_m_s": 3.6160488786368536,
+            "clean_flight_s": 0.21666666666666667,
+            "fixed_upright": 8,
+            "heldout_upright": 8
+          },
+          "stalk": {
+            "clean_error_m": 0.09503229707479477,
+            "speed_m_s": 0.6833178268195435,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08848489075899124,
+            "speed_m_s": 0.2781743681832646,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "99045a236a12a4e72dc8b232c388fb86445f25906d0fd821bd40ded1e47cba4d"
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.1041078669950366,
+        "clean_pass": 64,
+        "jump_m": 0.5017890870726756,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.07687409308458823,
+        "clean_strike_f1": 0.3609215017064846,
+        "fixed_upright": 44,
+        "fixed_slip_m_s": 0.1415266177850008,
+        "fixed_strike_f1": 0.31965065502183404,
+        "fixed_hits": 165,
+        "fixed_eligible": 132,
+        "fixed_recovered": 105,
+        "fixed_recovery_s": 0.06666666666666667,
+        "heldout_upright": 50,
+        "heldout_slip_m_s": 0.13236179729196124,
+        "heldout_strike_f1": 0.3411915987998285,
+        "heldout_hits": 166,
+        "heldout_eligible": 128,
+        "heldout_recovered": 96,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 5.999178159236908,
+        "median_update_seconds": 1.9877040386199951,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08295954018831253,
+            "speed_m_s": 1.3328956604003905,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 10,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.0855240635573864,
+            "speed_m_s": 3.6143506806472256,
+            "clean_flight_s": 0.55,
+            "fixed_upright": 2,
+            "heldout_upright": 5
+          },
+          "stalk": {
+            "clean_error_m": 0.1058107540011406,
+            "speed_m_s": 0.6681375058821446,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.14213711023330688,
+            "speed_m_s": 0.28814808706219275,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "211ec017ab3aa4756705d7f5af2c4558a8a5b0120935eae72ab3099077641f68"
+      },
+      "320": {
+        "error_m": 0.09135151002556086,
+        "clean_pass": 64,
+        "jump_m": 0.577212282725028,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.13246645654952738,
+        "clean_strike_f1": 0.5788576300085252,
+        "fixed_upright": 44,
+        "fixed_slip_m_s": 0.228449934261302,
+        "fixed_strike_f1": 0.3741822939380724,
+        "fixed_hits": 170,
+        "fixed_eligible": 125,
+        "fixed_recovered": 87,
+        "fixed_recovery_s": 0.16666666666666666,
+        "heldout_upright": 51,
+        "heldout_slip_m_s": 0.22592127222872663,
+        "heldout_strike_f1": 0.363479758828596,
+        "heldout_hits": 173,
+        "heldout_eligible": 128,
+        "heldout_recovered": 98,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 11.17911434173584,
+        "median_update_seconds": 1.9260663986206055,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08712949603796005,
+            "speed_m_s": 1.3474960327148438,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 10,
+            "heldout_upright": 13
+          },
+          "run": {
+            "clean_error_m": 0.09216655790805817,
+            "speed_m_s": 3.6080636649296203,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 3,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.11864887550473213,
+            "speed_m_s": 0.6828173701627267,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.06746111065149307,
+            "speed_m_s": 0.24634886323735955,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "bd69d082dbba1e9554722080c355187d027100562782ad4d6921290b7b4914e6"
+      },
+      "640": {
+        "error_m": 0.09180657379329205,
+        "clean_pass": 64,
+        "jump_m": 0.5960127277091033,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.16315580257020734,
+        "clean_strike_f1": 0.7001763668430335,
+        "fixed_upright": 45,
+        "fixed_slip_m_s": 0.2500428148521009,
+        "fixed_strike_f1": 0.44640494044993384,
+        "fixed_hits": 167,
+        "fixed_eligible": 125,
+        "fixed_recovered": 91,
+        "fixed_recovery_s": 0.16666666666666666,
+        "heldout_upright": 53,
+        "heldout_slip_m_s": 0.21445469136019388,
+        "heldout_strike_f1": 0.5073498530029399,
+        "heldout_hits": 170,
+        "heldout_eligible": 117,
+        "heldout_recovered": 93,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 20.994801410039265,
+        "median_update_seconds": 1.81283438205719,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.090119618922472,
+            "speed_m_s": 1.3515151977539062,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 11,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.09650866314768791,
+            "speed_m_s": 3.6118801708879142,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 8,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.09776409342885017,
+            "speed_m_s": 0.6857110058087759,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.0828339196741581,
+            "speed_m_s": 0.2651769659492407,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 10,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "3ac96437de872e0cc99b80f6e6649c6f8ad1e3fab31f297bbf10434b82b9e7fb"
+      },
+      "1280": {
+        "error_m": 0.087782914750278,
+        "clean_pass": 64,
+        "jump_m": 0.6275774952364211,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.12339171517551421,
+        "clean_strike_f1": 0.5973154362416108,
+        "fixed_upright": 46,
+        "fixed_slip_m_s": 0.19069243724854876,
+        "fixed_strike_f1": 0.445970695970696,
+        "fixed_hits": 164,
+        "fixed_eligible": 125,
+        "fixed_recovered": 93,
+        "fixed_recovery_s": 0.13333333333333333,
+        "heldout_upright": 52,
+        "heldout_slip_m_s": 0.17568377768089308,
+        "heldout_strike_f1": 0.458494623655914,
+        "heldout_hits": 165,
+        "heldout_eligible": 122,
+        "heldout_recovered": 89,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 37.10694831212361,
+        "median_update_seconds": 1.4976353645324707,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08017564564943314,
+            "speed_m_s": 1.351028823852539,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 10,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.08814278244972229,
+            "speed_m_s": 3.6108030121901944,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 4,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.09418778866529465,
+            "speed_m_s": 0.6816409412443329,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08862544223666191,
+            "speed_m_s": 0.27473149674662045,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "c41013c7c0ce40445046ae7812d83931dc051cef19b08f1d1da36d1ee03a0ede"
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.09954587463289499,
+        "clean_pass": 64,
+        "jump_m": 0.5992781479644218,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.113430433537931,
+        "clean_strike_f1": 0.4905050505050505,
+        "fixed_upright": 47,
+        "fixed_slip_m_s": 0.18163231899656673,
+        "fixed_strike_f1": 0.30618602581219406,
+        "fixed_hits": 158,
+        "fixed_eligible": 124,
+        "fixed_recovered": 90,
+        "fixed_recovery_s": 0.23333333333333334,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.15859223768895894,
+        "heldout_strike_f1": 0.3416490486257928,
+        "heldout_hits": 165,
+        "heldout_eligible": 126,
+        "heldout_recovered": 96,
+        "heldout_recovery_s": 0.2,
+        "learner_minutes": 5.033393104871114,
+        "median_update_seconds": 1.8571590185165405,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08300646021962166,
+            "speed_m_s": 1.3453605651855467,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 13,
+            "heldout_upright": 13
+          },
+          "run": {
+            "clean_error_m": 0.09668292850255966,
+            "speed_m_s": 3.618731005438443,
+            "clean_flight_s": 0.2833333333333333,
+            "fixed_upright": 2,
+            "heldout_upright": 9
+          },
+          "stalk": {
+            "clean_error_m": 0.11146064847707748,
+            "speed_m_s": 0.6813124424435313,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10703346133232117,
+            "speed_m_s": 0.29499654019816535,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "1855b1b151a0af6d3a477fcbd868cc92fbcef4b2deea11f75a55057df331370a"
+      },
+      "320": {
+        "error_m": 0.10659367870539427,
+        "clean_pass": 64,
+        "jump_m": 0.5912050506728712,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.14011704035687614,
+        "clean_strike_f1": 0.5870940531421341,
+        "fixed_upright": 48,
+        "fixed_slip_m_s": 0.23679812970274816,
+        "fixed_strike_f1": 0.32252485948984005,
+        "fixed_hits": 163,
+        "fixed_eligible": 118,
+        "fixed_recovered": 84,
+        "fixed_recovery_s": 0.13333333333333333,
+        "heldout_upright": 49,
+        "heldout_slip_m_s": 0.20930239229226272,
+        "heldout_strike_f1": 0.35154595510376957,
+        "heldout_hits": 164,
+        "heldout_eligible": 117,
+        "heldout_recovered": 84,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 9.87958410580953,
+        "median_update_seconds": 1.8038439750671387,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10487768054008484,
+            "speed_m_s": 1.3577974319458006,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 11,
+            "heldout_upright": 12
+          },
+          "run": {
+            "clean_error_m": 0.10113323479890823,
+            "speed_m_s": 3.6127642927498655,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 5,
+            "heldout_upright": 5
+          },
+          "stalk": {
+            "clean_error_m": 0.11888989061117172,
+            "speed_m_s": 0.6886805400947216,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10147390887141228,
+            "speed_m_s": 0.28525748949372365,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "7d96aed28dc3c900fde3145ecd8028814e1fab93cfebb1b76371f0e91236b9fc"
+      },
+      "640": {
+        "error_m": 0.08571629226207733,
+        "clean_pass": 64,
+        "jump_m": 0.6281596080652283,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.18404589549250433,
+        "clean_strike_f1": 0.6239793725827245,
+        "fixed_upright": 52,
+        "fixed_slip_m_s": 0.21907004659694804,
+        "fixed_strike_f1": 0.41275312365359756,
+        "fixed_hits": 172,
+        "fixed_eligible": 146,
+        "fixed_recovered": 99,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 45,
+        "heldout_slip_m_s": 0.20457628842679898,
+        "heldout_strike_f1": 0.4301651048639,
+        "heldout_hits": 168,
+        "heldout_eligible": 123,
+        "heldout_recovered": 82,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 19.495256809393563,
+        "median_update_seconds": 1.8042031526565552,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08012724295258522,
+            "speed_m_s": 1.349099349975586,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 11,
+            "heldout_upright": 9
+          },
+          "run": {
+            "clean_error_m": 0.08899981155991554,
+            "speed_m_s": 3.6126610328411237,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 9,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.08563291281461716,
+            "speed_m_s": 0.6837607665383136,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "jump": {
+            "clean_error_m": 0.0881052017211914,
+            "speed_m_s": 0.2657215246993504,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "c3004cc3b3fbaac3510c6eb59c33a93aec19b8b5c0294b8a1f56d6d381bd99be"
+      },
+      "1280": {
+        "error_m": 0.09239028953015804,
+        "clean_pass": 64,
+        "jump_m": 0.6445393491621868,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.13532674341922463,
+        "clean_strike_f1": 0.6251632564214192,
+        "fixed_upright": 55,
+        "fixed_slip_m_s": 0.2043858889133705,
+        "fixed_strike_f1": 0.446167097329888,
+        "fixed_hits": 164,
+        "fixed_eligible": 138,
+        "fixed_recovered": 105,
+        "fixed_recovery_s": 0.13333333333333333,
+        "heldout_upright": 50,
+        "heldout_slip_m_s": 0.20024238956761875,
+        "heldout_strike_f1": 0.4525862068965517,
+        "heldout_hits": 166,
+        "heldout_eligible": 117,
+        "heldout_recovered": 89,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 35.93746642669042,
+        "median_update_seconds": 1.5302417278289795,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08990224823355675,
+            "speed_m_s": 1.354372215270996,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          },
+          "run": {
+            "clean_error_m": 0.09112291038036346,
+            "speed_m_s": 3.6091085960125104,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 7,
+            "heldout_upright": 8
+          },
+          "stalk": {
+            "clean_error_m": 0.09136562049388885,
+            "speed_m_s": 0.6854210492860469,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.0971703790128231,
+            "speed_m_s": 0.2906252828876624,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "7c8c6e7b2be3a70b5c9d66af5df5e433bdc23b79e2a6bbd95e0be57c6fea2193"
+      }
+    }
+  },
+  "anymove-drops": {
+    "0": {
+      "160": {
+        "error_m": 0.12537856306880713,
+        "clean_pass": 64,
+        "jump_m": 0.5007116589908669,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.061245679440818754,
+        "clean_strike_f1": 0.42594142259414225,
+        "fixed_upright": 52,
+        "fixed_slip_m_s": 0.09574988186719874,
+        "fixed_strike_f1": 0.3842905405405405,
+        "fixed_hits": 171,
+        "fixed_eligible": 146,
+        "fixed_recovered": 136,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 50,
+        "heldout_slip_m_s": 0.09827565271451662,
+        "heldout_strike_f1": 0.3779863481228669,
+        "heldout_hits": 167,
+        "heldout_eligible": 142,
+        "heldout_recovered": 111,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 13.282403353850047,
+        "median_update_seconds": 4.8442933559417725,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10298163443803787,
+            "speed_m_s": 1.3314388275146483,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.17586500197649002,
+            "speed_m_s": 3.6437514732623923,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 5,
+            "heldout_upright": 5
+          },
+          "stalk": {
+            "clean_error_m": 0.13166333734989166,
+            "speed_m_s": 0.6780061079430457,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09100427851080894,
+            "speed_m_s": 0.26257375652870435,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "1ac2ad5dd3d317bcc8afdb9af1af889c6593733372a6a1a2336a628006284943"
+      },
+      "320": {
+        "error_m": 0.10096632037311792,
+        "clean_pass": 64,
+        "jump_m": 0.5634951050952303,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11799321120303592,
+        "clean_strike_f1": 0.629045643153527,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.14697770461118523,
+        "fixed_strike_f1": 0.5409967845659164,
+        "fixed_hits": 176,
+        "fixed_eligible": 172,
+        "fixed_recovered": 168,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 58,
+        "heldout_slip_m_s": 0.14448081279426406,
+        "heldout_strike_f1": 0.47431781701444625,
+        "heldout_hits": 173,
+        "heldout_eligible": 155,
+        "heldout_recovered": 137,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 24.17922143538793,
+        "median_update_seconds": 2.416626453399658,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0869392566382885,
+            "speed_m_s": 1.3483268737792968,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10261242091655731,
+            "speed_m_s": 3.616936782310749,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.11653418466448784,
+            "speed_m_s": 0.6800850191264571,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09777941927313805,
+            "speed_m_s": 0.26440095365717164,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "5b29037bff0d25820369dd3dfde7d1923672ebb8b9be8eaa77325b99bf354411"
+      },
+      "640": {
+        "error_m": 0.10395610984414816,
+        "clean_pass": 64,
+        "jump_m": 0.5277595446573584,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11302998979529394,
+        "clean_strike_f1": 0.6255283178360102,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.13572000243129967,
+        "fixed_strike_f1": 0.5733598409542744,
+        "fixed_hits": 176,
+        "fixed_eligible": 170,
+        "fixed_recovered": 167,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 60,
+        "heldout_slip_m_s": 0.14639624978808985,
+        "heldout_strike_f1": 0.5367027677496992,
+        "heldout_hits": 174,
+        "heldout_eligible": 153,
+        "heldout_recovered": 145,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 38.51680152416229,
+        "median_update_seconds": 2.4347773790359497,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09805988520383835,
+            "speed_m_s": 1.3466245651245117,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.11040661484003067,
+            "speed_m_s": 3.6136811355064657,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.10761439800262451,
+            "speed_m_s": 0.6807360871468182,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.0997435413300991,
+            "speed_m_s": 0.2617456671896945,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "968003c7f3778984e0d6ea43c674b70920b0a4e83b7adcba8771b474ca51230d"
+      },
+      "1280": {
+        "error_m": 0.10084572061896324,
+        "clean_pass": 64,
+        "jump_m": 0.46557604081650705,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.09834089734753815,
+        "clean_strike_f1": 0.714164546225615,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.1347184841690237,
+        "fixed_strike_f1": 0.6518757563533683,
+        "fixed_hits": 176,
+        "fixed_eligible": 163,
+        "fixed_recovered": 161,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 64,
+        "heldout_slip_m_s": 0.14113222424331115,
+        "heldout_strike_f1": 0.6244963738920226,
+        "heldout_hits": 176,
+        "heldout_eligible": 159,
+        "heldout_recovered": 152,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 57.77852516174316,
+        "median_update_seconds": 1.8028604984283447,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09483944997191429,
+            "speed_m_s": 1.3427352905273438,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.09843764826655388,
+            "speed_m_s": 3.6127037837587554,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.0977536141872406,
+            "speed_m_s": 0.6767668254634878,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.1123521700501442,
+            "speed_m_s": 0.2606526921304424,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "76654a6588bb4b48270d34ddb6c4a00312866b5f2df801bc221ab0417357bf01"
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.12975934986025095,
+        "clean_pass": 64,
+        "jump_m": 0.4585768683511027,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.071322233909853,
+        "clean_strike_f1": 0.5140226035998325,
+        "fixed_upright": 53,
+        "fixed_slip_m_s": 0.10215304870759882,
+        "fixed_strike_f1": 0.3816793893129771,
+        "fixed_hits": 167,
+        "fixed_eligible": 143,
+        "fixed_recovered": 127,
+        "fixed_recovery_s": 0.03333333333333333,
+        "heldout_upright": 56,
+        "heldout_slip_m_s": 0.1103103944248722,
+        "heldout_strike_f1": 0.385790995456423,
+        "heldout_hits": 172,
+        "heldout_eligible": 144,
+        "heldout_recovered": 121,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 7.194100574652354,
+        "median_update_seconds": 2.3287218809127808,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10663216933608055,
+            "speed_m_s": 1.334187126159668,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.15517953038215637,
+            "speed_m_s": 3.6356850328116583,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 5,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.12593360990285873,
+            "speed_m_s": 0.6782729390989313,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.13129208981990814,
+            "speed_m_s": 0.27475592795382725,
+            "clean_flight_s": 0.4666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "1ceefdf07469a664e1cddb85d41fe1c301b81742404b8a490e88fc0a356ea9aa"
+      },
+      "320": {
+        "error_m": 0.11263000220060349,
+        "clean_pass": 64,
+        "jump_m": 0.5622362045798208,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11828135826758385,
+        "clean_strike_f1": 0.5447219983883964,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.14665498569686836,
+        "fixed_strike_f1": 0.49643705463182897,
+        "fixed_hits": 176,
+        "fixed_eligible": 143,
+        "fixed_recovered": 143,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.1419967701107529,
+        "heldout_strike_f1": 0.46062524732884846,
+        "heldout_hits": 173,
+        "heldout_eligible": 137,
+        "heldout_recovered": 121,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 13.29424585501353,
+        "median_update_seconds": 2.2597988843917847,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0993894413113594,
+            "speed_m_s": 1.340390110015869,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10812032222747803,
+            "speed_m_s": 3.6143288119085906,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.11992817372083664,
+            "speed_m_s": 0.6769043917482999,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.12308207154273987,
+            "speed_m_s": 0.270359596509612,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "99818ee2b2b879440fb52ff98f94ba39c9cc4773732ce0d7be0b3b596390de16"
+      },
+      "640": {
+        "error_m": 0.11539961211383343,
+        "clean_pass": 64,
+        "jump_m": 0.5778534313325172,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.10981928650247463,
+        "clean_strike_f1": 0.6430135786246167,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.1367863353363689,
+        "fixed_strike_f1": 0.5663430420711975,
+        "fixed_hits": 176,
+        "fixed_eligible": 167,
+        "fixed_recovered": 164,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.13646444445892697,
+        "heldout_strike_f1": 0.5519454472523064,
+        "heldout_hits": 175,
+        "heldout_eligible": 150,
+        "heldout_recovered": 141,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 25.362050890922546,
+        "median_update_seconds": 2.2612364292144775,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10962817445397377,
+            "speed_m_s": 1.3459702491760255,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.11347305029630661,
+            "speed_m_s": 3.6162619755185883,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.13332784175872803,
+            "speed_m_s": 0.6786678492096421,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.1051693819463253,
+            "speed_m_s": 0.2513707621713702,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "48d9a5a0fcf9b908c9fb57f496243b10a2f85fb371738df5fb701fd198ef9e8a"
+      },
+      "1280": {
+        "error_m": 0.10940288659185171,
+        "clean_pass": 64,
+        "jump_m": 0.5943019345141837,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11963502966407288,
+        "clean_strike_f1": 0.7320490367775832,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.15935020274321415,
+        "fixed_strike_f1": 0.6622843056696796,
+        "fixed_hits": 176,
+        "fixed_eligible": 167,
+        "fixed_recovered": 166,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 61,
+        "heldout_slip_m_s": 0.14785277863975504,
+        "heldout_strike_f1": 0.6406124093473006,
+        "heldout_hits": 176,
+        "heldout_eligible": 149,
+        "heldout_recovered": 138,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 45.04749747912089,
+        "median_update_seconds": 1.8340400457382202,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10183532536029816,
+            "speed_m_s": 1.3479801177978517,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10879960283637047,
+            "speed_m_s": 3.6140205120218214,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.11923208460211754,
+            "speed_m_s": 0.6754528302602818,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10774453356862068,
+            "speed_m_s": 0.2611265289649535,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "1e2cfc8ff13fa56e391c8aaecadc8086b427225f2e600e16a1b9f59de884016a"
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.13260282948613167,
+        "clean_pass": 64,
+        "jump_m": 0.564735207590525,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05360911625192301,
+        "clean_strike_f1": 0.39006211180124223,
+        "fixed_upright": 53,
+        "fixed_slip_m_s": 0.09050235349686969,
+        "fixed_strike_f1": 0.36583333333333334,
+        "fixed_hits": 173,
+        "fixed_eligible": 149,
+        "fixed_recovered": 134,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 55,
+        "heldout_slip_m_s": 0.10353962722651543,
+        "heldout_strike_f1": 0.3623721881390593,
+        "heldout_hits": 171,
+        "heldout_eligible": 147,
+        "heldout_recovered": 119,
+        "heldout_recovery_s": 0.23333333333333334,
+        "learner_minutes": 7.178391973177592,
+        "median_update_seconds": 2.2928667068481445,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10187074169516563,
+            "speed_m_s": 1.3530132293701171,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.1846965178847313,
+            "speed_m_s": 3.6439632547312772,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 5,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.14016325771808624,
+            "speed_m_s": 0.6920532859051165,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.1036808006465435,
+            "speed_m_s": 0.2890674719649754,
+            "clean_flight_s": 0.6,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "12ed1b6af00765d3630a59f69747acb2edabde6b798ea7113fa799dba83528cf"
+      },
+      "320": {
+        "error_m": 0.11551198270171881,
+        "clean_pass": 64,
+        "jump_m": 0.6309169342601557,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.1041613853514825,
+        "clean_strike_f1": 0.6658141517476556,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.12497287442967386,
+        "fixed_strike_f1": 0.5548281505728314,
+        "fixed_hits": 176,
+        "fixed_eligible": 166,
+        "fixed_recovered": 160,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 60,
+        "heldout_slip_m_s": 0.13631621384194198,
+        "heldout_strike_f1": 0.5275459098497496,
+        "heldout_hits": 173,
+        "heldout_eligible": 143,
+        "heldout_recovered": 124,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 13.20163562297821,
+        "median_update_seconds": 2.2335950136184692,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.11454549804329872,
+            "speed_m_s": 1.339899730682373,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.11767075955867767,
+            "speed_m_s": 3.6258411407470703,
+            "clean_flight_s": 0.016666666666666666,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.11739396676421165,
+            "speed_m_s": 0.6764822055638763,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.11243770644068718,
+            "speed_m_s": 0.27515068482816885,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "072c63491090c0cf00d04eaf76f22cc5bbcf9f8a919d0411583ba833ee380348"
+      },
+      "640": {
+        "error_m": 0.1024979529902339,
+        "clean_pass": 64,
+        "jump_m": 0.5968173631301381,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.15591621866596733,
+        "clean_strike_f1": 0.7655379339905701,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.16373256770701392,
+        "fixed_strike_f1": 0.6728370221327968,
+        "fixed_hits": 176,
+        "fixed_eligible": 166,
+        "fixed_recovered": 165,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.16104189663673624,
+        "heldout_strike_f1": 0.6294256490952006,
+        "heldout_hits": 176,
+        "heldout_eligible": 161,
+        "heldout_recovered": 145,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 25.092475175857544,
+        "median_update_seconds": 2.2251975536346436,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09882693737745285,
+            "speed_m_s": 1.346506690979004,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10816879943013191,
+            "speed_m_s": 3.619837267645474,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.10281272977590561,
+            "speed_m_s": 0.6785640815379088,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10018334537744522,
+            "speed_m_s": 0.24770158060481037,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "ad89b3bf1fcfb6c663008045e5cb5d7f6803b951da4758f68f7207bf8699dccf"
+      },
+      "1280": {
+        "error_m": 0.10527469869703054,
+        "clean_pass": 64,
+        "jump_m": 0.6376270045693034,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11116138451194932,
+        "clean_strike_f1": 0.7194066749072929,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.13682271081173278,
+        "fixed_strike_f1": 0.653831343858298,
+        "fixed_hits": 176,
+        "fixed_eligible": 166,
+        "fixed_recovered": 166,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 58,
+        "heldout_slip_m_s": 0.1369022885751421,
+        "heldout_strike_f1": 0.6233166602539438,
+        "heldout_hits": 175,
+        "heldout_eligible": 152,
+        "heldout_recovered": 139,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 44.32780637741089,
+        "median_update_seconds": 1.7881181240081787,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.1002391166985035,
+            "speed_m_s": 1.343818187713623,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10221485048532486,
+            "speed_m_s": 3.6142040121144263,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.11654683202505112,
+            "speed_m_s": 0.6784543842849335,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.1020979955792427,
+            "speed_m_s": 0.258078414402651,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "95cafd81d41ed1108e3ad380b4ac8fa94b7187f1f7cbc52f4b0a73b9e26df7ee"
+      }
+    }
+  },
+  "default-clean": {
+    "0": {
+      "160": {
+        "error_m": 1.7863760143518448,
+        "clean_pass": 0,
+        "jump_m": 0.0037629847684994416,
+        "clean_upright": 32,
+        "clean_slip_m_s": 0.2155996077523325,
+        "clean_strike_f1": 0.3686274509803922,
+        "fixed_upright": 16,
+        "fixed_slip_m_s": 0.25846633329792396,
+        "fixed_strike_f1": 0.16448152562574495,
+        "fixed_hits": 143,
+        "fixed_eligible": 45,
+        "fixed_recovered": 10,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 8,
+        "heldout_slip_m_s": 0.29833149056833574,
+        "heldout_strike_f1": 0.2284749577940349,
+        "heldout_hits": 150,
+        "heldout_eligible": 46,
+        "heldout_recovered": 15,
+        "heldout_recovery_s": 0.2,
+        "learner_minutes": 5.162205676237742,
+        "median_update_seconds": 1.918216586112976,
+        "actions": {
+          "walk": {
+            "clean_error_m": 4.064880132675171,
+            "speed_m_s": 0.12209730148315429,
+            "clean_flight_s": 1.9,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "run": {
+            "clean_error_m": 0.5089655220508575,
+            "speed_m_s": 3.705065497036638,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 2
+          },
+          "stalk": {
+            "clean_error_m": 2.0696303844451904,
+            "speed_m_s": 0.03986665004275623,
+            "clean_flight_s": 1.7833333333333332,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "jump": {
+            "clean_error_m": 0.5020280182361603,
+            "speed_m_s": -0.027342378423455056,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 6
+          }
+        },
+        "checkpoint_sha256": "19379d1c14318f3db1f8f27087aacfbab8f1b50f325458d06da58f7769cef388"
+      },
+      "320": {
+        "error_m": 0.20749091170728207,
+        "clean_pass": 48,
+        "jump_m": 0.0007942467590930924,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.14971715607815797,
+        "clean_strike_f1": 0.4146639511201629,
+        "fixed_upright": 48,
+        "fixed_slip_m_s": 0.2883747048384552,
+        "fixed_strike_f1": 0.334289225727161,
+        "fixed_hits": 164,
+        "fixed_eligible": 133,
+        "fixed_recovered": 97,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 44,
+        "heldout_slip_m_s": 0.2691237107249681,
+        "heldout_strike_f1": 0.4,
+        "heldout_hits": 173,
+        "heldout_eligible": 130,
+        "heldout_recovered": 95,
+        "heldout_recovery_s": 0.23333333333333334,
+        "learner_minutes": 10.769728664557139,
+        "median_update_seconds": 1.5831997394561768,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.13857896625995636,
+            "speed_m_s": 1.3625421524047852,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 12
+          },
+          "run": {
+            "clean_error_m": 0.18729989230632782,
+            "speed_m_s": 3.6428793545426994,
+            "clean_flight_s": 0.55,
+            "fixed_upright": 6,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.1456468477845192,
+            "speed_m_s": 0.6888439000579359,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 12,
+            "heldout_upright": 10
+          },
+          "jump": {
+            "clean_error_m": 0.3584379404783249,
+            "speed_m_s": 0.08333227607641328,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 7
+          }
+        },
+        "checkpoint_sha256": "f8624716e6df5d09e3626f114d63042ff1303e22b20eb0169ef008bc3d04ebd2"
+      },
+      "640": {
+        "error_m": 0.14613105356693268,
+        "clean_pass": 48,
+        "jump_m": 0.004629429856097905,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.15128605429029363,
+        "clean_strike_f1": 0.5997770345596433,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.21904387650355198,
+        "fixed_strike_f1": 0.43315315315315317,
+        "fixed_hits": 176,
+        "fixed_eligible": 148,
+        "fixed_recovered": 119,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 53,
+        "heldout_slip_m_s": 0.22140469228708637,
+        "heldout_strike_f1": 0.46236175526221907,
+        "heldout_hits": 174,
+        "heldout_eligible": 151,
+        "heldout_recovered": 123,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 19.404543109734853,
+        "median_update_seconds": 1.570499062538147,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09710286185145378,
+            "speed_m_s": 1.3519638061523436,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.11336622014641762,
+            "speed_m_s": 3.6228643614670326,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.12686289846897125,
+            "speed_m_s": 0.6878634437995871,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.24719223380088806,
+            "speed_m_s": 0.15730354223358495,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 8
+          }
+        },
+        "checkpoint_sha256": "c2a566aeaa838f8f2aee6e0adff36aba27a4a43d8f48e5e5c3717f4826dfad73"
+      },
+      "1280": {
+        "error_m": 0.08465786091983318,
+        "clean_pass": 64,
+        "jump_m": 0.5771882263524025,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.10719811924094326,
+        "clean_strike_f1": 0.5525436316375789,
+        "fixed_upright": 63,
+        "fixed_slip_m_s": 0.20698654392356544,
+        "fixed_strike_f1": 0.43121597096188746,
+        "fixed_hits": 176,
+        "fixed_eligible": 147,
+        "fixed_recovered": 127,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 55,
+        "heldout_slip_m_s": 0.2053185486564243,
+        "heldout_strike_f1": 0.442214790040877,
+        "heldout_hits": 172,
+        "heldout_eligible": 139,
+        "heldout_recovered": 114,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 35.63022616306941,
+        "median_update_seconds": 1.4674969911575317,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.06912291049957275,
+            "speed_m_s": 1.34683198928833,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 13
+          },
+          "run": {
+            "clean_error_m": 0.08948242664337158,
+            "speed_m_s": 3.6200125464077653,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.08001793175935745,
+            "speed_m_s": 0.6778673557419851,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10000817477703094,
+            "speed_m_s": 0.2819747067569347,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "3b424cf8625f8fb287b491baf81df808c2b34541570cfe6137c87931b124aa15"
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.9434503465890884,
+        "clean_pass": 0,
+        "jump_m": 0.005411923341779992,
+        "clean_upright": 32,
+        "clean_slip_m_s": 0.22049031211328246,
+        "clean_strike_f1": 0.4562043795620438,
+        "fixed_upright": 16,
+        "fixed_slip_m_s": 0.25988887456730436,
+        "fixed_strike_f1": 0.18632788868723532,
+        "fixed_hits": 140,
+        "fixed_eligible": 53,
+        "fixed_recovered": 5,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 4,
+        "heldout_slip_m_s": 0.2663776701030425,
+        "heldout_strike_f1": 0.24725274725274726,
+        "heldout_hits": 146,
+        "heldout_eligible": 53,
+        "heldout_recovered": 19,
+        "heldout_recovery_s": 0.26666666666666666,
+        "learner_minutes": 5.826381007830302,
+        "median_update_seconds": 1.8038121461868286,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.8531107604503632,
+            "speed_m_s": 0.8849452972412108,
+            "clean_flight_s": 0.8833333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 1
+          },
+          "run": {
+            "clean_error_m": 0.5029895603656769,
+            "speed_m_s": 3.6908317434376685,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 0,
+            "heldout_upright": 1
+          },
+          "stalk": {
+            "clean_error_m": 1.9644420742988586,
+            "speed_m_s": 0.10448574402171712,
+            "clean_flight_s": 1.45,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "jump": {
+            "clean_error_m": 0.4532589912414551,
+            "speed_m_s": 0.011325793319873595,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 2
+          }
+        },
+        "checkpoint_sha256": "0c5a2f3144359844c083254c9851267cdf34e77ab05987387304e0435c21fa37"
+      },
+      "320": {
+        "error_m": 0.18746530637145042,
+        "clean_pass": 48,
+        "jump_m": 0.0007355714946726127,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.14639804208983564,
+        "clean_strike_f1": 0.3655577299412916,
+        "fixed_upright": 40,
+        "fixed_slip_m_s": 0.3032793877209773,
+        "fixed_strike_f1": 0.3145973154362416,
+        "fixed_hits": 169,
+        "fixed_eligible": 122,
+        "fixed_recovered": 83,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 37,
+        "heldout_slip_m_s": 0.2739555900713925,
+        "heldout_strike_f1": 0.34653043848446147,
+        "heldout_hits": 169,
+        "heldout_eligible": 120,
+        "heldout_recovered": 80,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 10.794865334033966,
+        "median_update_seconds": 1.8041549921035767,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.1463620811700821,
+            "speed_m_s": 1.3603614807128905,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 8,
+            "heldout_upright": 6
+          },
+          "run": {
+            "clean_error_m": 0.15399428457021713,
+            "speed_m_s": 3.632401269057701,
+            "clean_flight_s": 0.48333333333333334,
+            "fixed_upright": 6,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.14566219598054886,
+            "speed_m_s": 0.6857071515809687,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 12,
+            "heldout_upright": 10
+          },
+          "jump": {
+            "clean_error_m": 0.3038426637649536,
+            "speed_m_s": 0.13429834601584445,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 8
+          }
+        },
+        "checkpoint_sha256": "c10efc64af74cde36b9193b34f4ebf376c697aae3f95780d539d8dc615462af5"
+      },
+      "640": {
+        "error_m": 0.16059192549437284,
+        "clean_pass": 48,
+        "jump_m": 0.002854997439075857,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.15848674322761874,
+        "clean_strike_f1": 0.5463552724699221,
+        "fixed_upright": 50,
+        "fixed_slip_m_s": 0.23858388554809515,
+        "fixed_strike_f1": 0.37383177570093457,
+        "fixed_hits": 168,
+        "fixed_eligible": 152,
+        "fixed_recovered": 119,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.21271280186331415,
+        "heldout_strike_f1": 0.4331998543866036,
+        "heldout_hits": 172,
+        "heldout_eligible": 144,
+        "heldout_recovered": 117,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 21.149633196989694,
+        "median_update_seconds": 1.9134416580200195,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08332978561520576,
+            "speed_m_s": 1.3487726211547852,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 13,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.09851324185729027,
+            "speed_m_s": 3.617253796807651,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 7,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.10534226521849632,
+            "speed_m_s": 0.6805792497229699,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.355182409286499,
+            "speed_m_s": 0.11326822002282302,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "f3eb57776f9c0058e01fcc07701623462940ec801dd22e7ad896bf7cb17bfbd2"
+      },
+      "1280": {
+        "error_m": 0.09321013186126947,
+        "clean_pass": 64,
+        "jump_m": 0.574494448280891,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.16654606931611168,
+        "clean_strike_f1": 0.6218293620292084,
+        "fixed_upright": 54,
+        "fixed_slip_m_s": 0.24507359284260155,
+        "fixed_strike_f1": 0.4144916244643553,
+        "fixed_hits": 169,
+        "fixed_eligible": 140,
+        "fixed_recovered": 98,
+        "fixed_recovery_s": 0.2,
+        "heldout_upright": 56,
+        "heldout_slip_m_s": 0.21822980693364818,
+        "heldout_strike_f1": 0.44813278008298757,
+        "heldout_hits": 167,
+        "heldout_eligible": 144,
+        "heldout_recovered": 114,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 37.81393055915832,
+        "median_update_seconds": 1.5152010917663574,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07680446654558182,
+            "speed_m_s": 1.3494049072265626,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.0842755027115345,
+            "speed_m_s": 3.617364949193494,
+            "clean_flight_s": 0.016666666666666666,
+            "fixed_upright": 7,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.09128406271338463,
+            "speed_m_s": 0.6788658972231217,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.12047649547457695,
+            "speed_m_s": 0.28918962800100945,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "9b961e4e4084b4b2bf46ee87a085ffb35a441652f9187bcdc4af28e6581d17b2"
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.764984205365181,
+        "clean_pass": 0,
+        "jump_m": 0.004759025166062789,
+        "clean_upright": 43,
+        "clean_slip_m_s": 0.1742937625468437,
+        "clean_strike_f1": 0.3887959866220736,
+        "fixed_upright": 16,
+        "fixed_slip_m_s": 0.2615973619391093,
+        "fixed_strike_f1": 0.19809069212410502,
+        "fixed_hits": 150,
+        "fixed_eligible": 62,
+        "fixed_recovered": 22,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 11,
+        "heldout_slip_m_s": 0.24154964341301038,
+        "heldout_strike_f1": 0.24890829694323144,
+        "heldout_hits": 143,
+        "heldout_eligible": 62,
+        "heldout_recovered": 18,
+        "heldout_recovery_s": 0.25,
+        "learner_minutes": 4.876617387930552,
+        "median_update_seconds": 1.8100965023040771,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.9804414808750153,
+            "speed_m_s": 0.8205991744995117,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "run": {
+            "clean_error_m": 0.5408995449542999,
+            "speed_m_s": 3.545117213808257,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 0,
+            "heldout_upright": 2
+          },
+          "stalk": {
+            "clean_error_m": 1.0889667868614197,
+            "speed_m_s": 0.4328036925953287,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 1
+          },
+          "jump": {
+            "clean_error_m": 0.449629008769989,
+            "speed_m_s": 0.02574213435140888,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 8
+          }
+        },
+        "checkpoint_sha256": "44a1d1516cf3468ddaf4670eff68c2ff3bb01efa08fb81eba64ad3ff585e3f24"
+      },
+      "320": {
+        "error_m": 0.2059776410460472,
+        "clean_pass": 48,
+        "jump_m": 0.00386108710827697,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.13681474810524022,
+        "clean_strike_f1": 0.46324655436447165,
+        "fixed_upright": 52,
+        "fixed_slip_m_s": 0.2619267449935714,
+        "fixed_strike_f1": 0.3695479777954005,
+        "fixed_hits": 167,
+        "fixed_eligible": 139,
+        "fixed_recovered": 116,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 51,
+        "heldout_slip_m_s": 0.2640515482444794,
+        "heldout_strike_f1": 0.42342698852394145,
+        "heldout_hits": 172,
+        "heldout_eligible": 133,
+        "heldout_recovered": 88,
+        "heldout_recovery_s": 0.18333333333333335,
+        "learner_minutes": 10.813134642442067,
+        "median_update_seconds": 1.7990615367889404,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.1265030801296234,
+            "speed_m_s": 1.36010799407959,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 10,
+            "heldout_upright": 13
+          },
+          "run": {
+            "clean_error_m": 0.1568540558218956,
+            "speed_m_s": 3.636139179098195,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 10,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.13319981843233109,
+            "speed_m_s": 0.6802107262487855,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "jump": {
+            "clean_error_m": 0.40735360980033875,
+            "speed_m_s": 0.03877746924925386,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 10
+          }
+        },
+        "checkpoint_sha256": "e7a4cb10299561d9d50a2843c6cadf743615b34e029408e51318a7c8562bd4da"
+      },
+      "640": {
+        "error_m": 0.17366284132003784,
+        "clean_pass": 48,
+        "jump_m": 0.0023189889239425,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.13399953379675467,
+        "clean_strike_f1": 0.507410021171489,
+        "fixed_upright": 62,
+        "fixed_slip_m_s": 0.235222845447719,
+        "fixed_strike_f1": 0.4076755973931933,
+        "fixed_hits": 173,
+        "fixed_eligible": 157,
+        "fixed_recovered": 135,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 61,
+        "heldout_slip_m_s": 0.1932509962067024,
+        "heldout_strike_f1": 0.42887624466571833,
+        "heldout_hits": 174,
+        "heldout_eligible": 147,
+        "heldout_recovered": 123,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 20.683001796404522,
+        "median_update_seconds": 1.7906428575515747,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09905373305082321,
+            "speed_m_s": 1.349813175201416,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.11077633500099182,
+            "speed_m_s": 3.62347306876347,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 14
+          },
+          "stalk": {
+            "clean_error_m": 0.11464155465364456,
+            "speed_m_s": 0.6812122325205432,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.3701797425746918,
+            "speed_m_s": 0.11541816625702248,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "54b61f5a42604c8b294ff1018097fcf8fb470639de7a4ed57007dda412811d5b"
+      },
+      "1280": {
+        "error_m": 0.09766182769089937,
+        "clean_pass": 64,
+        "jump_m": 0.5030505735310431,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.1557991593199488,
+        "clean_strike_f1": 0.5865565152084116,
+        "fixed_upright": 60,
+        "fixed_slip_m_s": 0.2175412434420682,
+        "fixed_strike_f1": 0.3856988082340195,
+        "fixed_hits": 174,
+        "fixed_eligible": 157,
+        "fixed_recovered": 136,
+        "fixed_recovery_s": 0.2,
+        "heldout_upright": 58,
+        "heldout_slip_m_s": 0.21900072577736207,
+        "heldout_strike_f1": 0.41530054644808745,
+        "heldout_hits": 170,
+        "heldout_eligible": 144,
+        "heldout_recovered": 115,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 37.24930762847264,
+        "median_update_seconds": 1.5059480667114258,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08064667135477066,
+            "speed_m_s": 1.3428983688354492,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.09769387915730476,
+            "speed_m_s": 3.6203805331526135,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 12
+          },
+          "stalk": {
+            "clean_error_m": 0.08589020371437073,
+            "speed_m_s": 0.6759470608567943,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.12641655653715134,
+            "speed_m_s": 0.24751898947726475,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 14,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "23baf552adeba854f5add72d6e14018429481731e14630f43c18d8c09c421117"
+      }
+    }
+  },
+  "default-drops": {
+    "0": {
+      "160": {
+        "error_m": 1.459965541958809,
+        "clean_pass": 0,
+        "jump_m": 0.0038331431160362056,
+        "clean_upright": 27,
+        "clean_slip_m_s": 0.18362099097970286,
+        "clean_strike_f1": 0.3813859382903389,
+        "fixed_upright": 16,
+        "fixed_slip_m_s": 0.2332228076099674,
+        "fixed_strike_f1": 0.2161547212741752,
+        "fixed_hits": 151,
+        "fixed_eligible": 50,
+        "fixed_recovered": 19,
+        "fixed_recovery_s": 0.06666666666666667,
+        "heldout_upright": 7,
+        "heldout_slip_m_s": 0.22191233467625193,
+        "heldout_strike_f1": 0.20631341600901917,
+        "heldout_hits": 142,
+        "heldout_eligible": 41,
+        "heldout_recovered": 9,
+        "heldout_recovery_s": 0.23333333333333334,
+        "learner_minutes": 6.082951839764913,
+        "median_update_seconds": 2.264840245246887,
+        "actions": {
+          "walk": {
+            "clean_error_m": 3.380546808242798,
+            "speed_m_s": 0.2871368408203125,
+            "clean_flight_s": 2.55,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "run": {
+            "clean_error_m": 0.4580930769443512,
+            "speed_m_s": 3.635607752306708,
+            "clean_flight_s": 0.23333333333333334,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "stalk": {
+            "clean_error_m": 1.52225261926651,
+            "speed_m_s": 0.18290979256901715,
+            "clean_flight_s": 1.25,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "jump": {
+            "clean_error_m": 0.47896966338157654,
+            "speed_m_s": -0.0062396017353186445,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 7
+          }
+        },
+        "checkpoint_sha256": "8b3a6bdac63c267015f676b52db38ca7e788f2e5eaf87eeb19b987718a73b2b2"
+      },
+      "320": {
+        "error_m": 0.21866911370307207,
+        "clean_pass": 32,
+        "jump_m": 0.001955993010927054,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.12749227278001413,
+        "clean_strike_f1": 0.45756139595002154,
+        "fixed_upright": 53,
+        "fixed_slip_m_s": 0.19889133642945056,
+        "fixed_strike_f1": 0.3503709810387469,
+        "fixed_hits": 166,
+        "fixed_eligible": 142,
+        "fixed_recovered": 120,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 42,
+        "heldout_slip_m_s": 0.19713627515090573,
+        "heldout_strike_f1": 0.37040242319342276,
+        "heldout_hits": 164,
+        "heldout_eligible": 130,
+        "heldout_recovered": 84,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 12.486766024430592,
+        "median_update_seconds": 1.8436592817306519,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.12444758415222168,
+            "speed_m_s": 1.358261775970459,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 8
+          },
+          "run": {
+            "clean_error_m": 0.2772298753261566,
+            "speed_m_s": 3.666882350527007,
+            "clean_flight_s": 0.6499999999999999,
+            "fixed_upright": 5,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.11598116531968117,
+            "speed_m_s": 0.6746819846988341,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          },
+          "jump": {
+            "clean_error_m": 0.3570178300142288,
+            "speed_m_s": 0.0904597593157479,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 9
+          }
+        },
+        "checkpoint_sha256": "cb27bb631ce87643036778565e169604bb3632b94eb837d78102307cfa12b015"
+      },
+      "640": {
+        "error_m": 0.15667759254574776,
+        "clean_pass": 48,
+        "jump_m": 0.012027257942795577,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.12254091571229533,
+        "clean_strike_f1": 0.5205278592375366,
+        "fixed_upright": 51,
+        "fixed_slip_m_s": 0.15923554779148916,
+        "fixed_strike_f1": 0.47988505747126436,
+        "fixed_hits": 176,
+        "fixed_eligible": 156,
+        "fixed_recovered": 151,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 59,
+        "heldout_slip_m_s": 0.15022073215195275,
+        "heldout_strike_f1": 0.4868804664723032,
+        "heldout_hits": 175,
+        "heldout_eligible": 162,
+        "heldout_recovered": 152,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 22.92203940153122,
+        "median_update_seconds": 1.9513895511627197,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0983641929924488,
+            "speed_m_s": 1.348806381225586,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.12204644083976746,
+            "speed_m_s": 3.6251318043675917,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.11345865949988365,
+            "speed_m_s": 0.6792024009585997,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.2928410768508911,
+            "speed_m_s": 0.13256630201018257,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 3,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "f6fcb8d25fb7b1bb172480e51473142290c16c60f27229a8a3bb7c5290e9a5a1"
+      },
+      "1280": {
+        "error_m": 0.10168654937297106,
+        "clean_pass": 64,
+        "jump_m": 0.5284098632274026,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.13656606359439946,
+        "clean_strike_f1": 0.6198439241917503,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.16585390696779098,
+        "fixed_strike_f1": 0.541871921182266,
+        "fixed_hits": 176,
+        "fixed_eligible": 170,
+        "fixed_recovered": 164,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.15352929420743752,
+        "heldout_strike_f1": 0.5611251352326001,
+        "heldout_hits": 175,
+        "heldout_eligible": 166,
+        "heldout_recovered": 161,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 42.62501047849655,
+        "median_update_seconds": 1.8277517557144165,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0865120030939579,
+            "speed_m_s": 1.3473855972290039,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10291434079408646,
+            "speed_m_s": 3.6215183652680496,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.10000686720013618,
+            "speed_m_s": 0.6741323125177097,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.11731298640370369,
+            "speed_m_s": 0.30325300238105685,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "4a8f9b3fcb09f1b68f8b2e80e4fd2f0a9776de9c16ec3e415e6391597b4b3966"
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.98242973908782,
+        "clean_pass": 0,
+        "jump_m": 0.004390895724624713,
+        "clean_upright": 31,
+        "clean_slip_m_s": 0.22335370858064735,
+        "clean_strike_f1": 0.4184365115228197,
+        "fixed_upright": 18,
+        "fixed_slip_m_s": 0.20153900035162178,
+        "fixed_strike_f1": 0.2069767441860465,
+        "fixed_hits": 133,
+        "fixed_eligible": 54,
+        "fixed_recovered": 6,
+        "fixed_recovery_s": 0.11666666666666667,
+        "heldout_upright": 12,
+        "heldout_slip_m_s": 0.22374640964730969,
+        "heldout_strike_f1": 0.23548562126966902,
+        "heldout_hits": 141,
+        "heldout_eligible": 56,
+        "heldout_recovered": 15,
+        "heldout_recovery_s": 0.0,
+        "learner_minutes": 7.350334664185842,
+        "median_update_seconds": 2.350353479385376,
+        "actions": {
+          "walk": {
+            "clean_error_m": 2.0348124504089355,
+            "speed_m_s": 0.5511909484863281,
+            "clean_flight_s": 2.216666666666667,
+            "fixed_upright": 2,
+            "heldout_upright": 1
+          },
+          "run": {
+            "clean_error_m": 0.5302492380142212,
+            "speed_m_s": 3.596766241665544,
+            "clean_flight_s": 0.2833333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 1
+          },
+          "stalk": {
+            "clean_error_m": 0.9093849062919617,
+            "speed_m_s": 0.4655859754493199,
+            "clean_flight_s": 0.35,
+            "fixed_upright": 0,
+            "heldout_upright": 0
+          },
+          "jump": {
+            "clean_error_m": 0.4552723616361618,
+            "speed_m_s": 0.011534101507636937,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 10
+          }
+        },
+        "checkpoint_sha256": "c0d1258ac4024b1b840bcd5c23f991f43dd01c06baf0a9ddf0754ce7f14003df"
+      },
+      "320": {
+        "error_m": 0.19691797904670238,
+        "clean_pass": 48,
+        "jump_m": 0.0007905897791262856,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11674744563299753,
+        "clean_strike_f1": 0.41089108910891087,
+        "fixed_upright": 48,
+        "fixed_slip_m_s": 0.20489474946052136,
+        "fixed_strike_f1": 0.31914046955829684,
+        "fixed_hits": 161,
+        "fixed_eligible": 141,
+        "fixed_recovered": 120,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 33,
+        "heldout_slip_m_s": 0.24016326383385153,
+        "heldout_strike_f1": 0.35856905158069885,
+        "heldout_hits": 164,
+        "heldout_eligible": 116,
+        "heldout_recovered": 78,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 13.685191480318705,
+        "median_update_seconds": 2.29449200630188,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.11120841652154922,
+            "speed_m_s": 1.352951431274414,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 14,
+            "heldout_upright": 6
+          },
+          "run": {
+            "clean_error_m": 0.2028404325246811,
+            "speed_m_s": 3.646323105384564,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 2,
+            "heldout_upright": 6
+          },
+          "stalk": {
+            "clean_error_m": 0.134259432554245,
+            "speed_m_s": 0.6784395603318288,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "jump": {
+            "clean_error_m": 0.33936363458633423,
+            "speed_m_s": 0.09415915842806355,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 8
+          }
+        },
+        "checkpoint_sha256": "9f4fef3a124235972a1bf170564a75cca0a4970d5a84b19aa50934884fed64af"
+      },
+      "640": {
+        "error_m": 0.1544287959113717,
+        "clean_pass": 48,
+        "jump_m": 0.07827947225380362,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.10309571782222701,
+        "clean_strike_f1": 0.5489443378119002,
+        "fixed_upright": 63,
+        "fixed_slip_m_s": 0.14958431573804923,
+        "fixed_strike_f1": 0.4868469803630974,
+        "fixed_hits": 176,
+        "fixed_eligible": 160,
+        "fixed_recovered": 156,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 64,
+        "heldout_slip_m_s": 0.1331231667464448,
+        "heldout_strike_f1": 0.4860952380952381,
+        "heldout_hits": 176,
+        "heldout_eligible": 161,
+        "heldout_recovered": 150,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 26.040651202201843,
+        "median_update_seconds": 2.2218621969223022,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09876502677798271,
+            "speed_m_s": 1.3511884689331053,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.11261405423283577,
+            "speed_m_s": 3.622327837450751,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.10891132429242134,
+            "speed_m_s": 0.6660283538343993,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.297424778342247,
+            "speed_m_s": 0.13677361306179775,
+            "clean_flight_s": 0.21666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "5ba4cab9ac1b27864dfc54ec743330202d0c0cbd6d8ec3eb1b6f9a6c3b42a8fe"
+      },
+      "1280": {
+        "error_m": 0.08888200391083956,
+        "clean_pass": 64,
+        "jump_m": 0.5690325900988036,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.14607605878368257,
+        "clean_strike_f1": 0.633122028526149,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.16149717812817288,
+        "fixed_strike_f1": 0.5709143268538517,
+        "fixed_hits": 176,
+        "fixed_eligible": 171,
+        "fixed_recovered": 171,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.16467344867684108,
+        "heldout_strike_f1": 0.5805482538490424,
+        "heldout_hits": 175,
+        "heldout_eligible": 162,
+        "heldout_recovered": 160,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 46.015555663903555,
+        "median_update_seconds": 1.8175833225250244,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0848320834338665,
+            "speed_m_s": 1.3437340736389158,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.09265376254916191,
+            "speed_m_s": 3.6197611381267683,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.09153356030583382,
+            "speed_m_s": 0.674382540846118,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.086508609354496,
+            "speed_m_s": 0.261125886038448,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "92dba50ef447a7decfb665657031690cd8ecee5721bf8f2b21c91cc24a990538"
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.8611375316977501,
+        "clean_pass": 0,
+        "jump_m": 0.00887850165605071,
+        "clean_upright": 45,
+        "clean_slip_m_s": 0.18935374967853874,
+        "clean_strike_f1": 0.45724572457245727,
+        "fixed_upright": 18,
+        "fixed_slip_m_s": 0.19400067795296594,
+        "fixed_strike_f1": 0.2245014245014245,
+        "fixed_hits": 141,
+        "fixed_eligible": 48,
+        "fixed_recovered": 23,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 15,
+        "heldout_slip_m_s": 0.18925985154787808,
+        "heldout_strike_f1": 0.2609164420485175,
+        "heldout_hits": 142,
+        "heldout_eligible": 49,
+        "heldout_recovered": 11,
+        "heldout_recovery_s": 0.0,
+        "learner_minutes": 6.866860647996266,
+        "median_update_seconds": 2.193827986717224,
+        "actions": {
+          "walk": {
+            "clean_error_m": 1.6927422881126404,
+            "speed_m_s": 0.5829008102416993,
+            "clean_flight_s": 1.2333333333333334,
+            "fixed_upright": 1,
+            "heldout_upright": 1
+          },
+          "run": {
+            "clean_error_m": 0.6118936538696289,
+            "speed_m_s": 3.5858364762931036,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 2
+          },
+          "stalk": {
+            "clean_error_m": 0.6763241291046143,
+            "speed_m_s": 0.4690269114439969,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 1,
+            "heldout_upright": 3
+          },
+          "jump": {
+            "clean_error_m": 0.4635900557041168,
+            "speed_m_s": 0.004143661327576369,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 9
+          }
+        },
+        "checkpoint_sha256": "45e760fd64961a55ef24f62ec4f8af683b8d3d7d58b9935ce9986822d0edd424"
+      },
+      "320": {
+        "error_m": 0.20543425530195236,
+        "clean_pass": 32,
+        "jump_m": 0.0064326361203993765,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.10892990539306409,
+        "clean_strike_f1": 0.3657937806873977,
+        "fixed_upright": 42,
+        "fixed_slip_m_s": 0.19666663139551155,
+        "fixed_strike_f1": 0.29210526315789476,
+        "fixed_hits": 158,
+        "fixed_eligible": 128,
+        "fixed_recovered": 102,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 38,
+        "heldout_slip_m_s": 0.18937880069574436,
+        "heldout_strike_f1": 0.3435374149659864,
+        "heldout_hits": 164,
+        "heldout_eligible": 119,
+        "heldout_recovered": 78,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 12.897858281930288,
+        "median_update_seconds": 2.1964386701583862,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10338253527879715,
+            "speed_m_s": 1.3505475997924803,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 9,
+            "heldout_upright": 9
+          },
+          "run": {
+            "clean_error_m": 0.24240926653146744,
+            "speed_m_s": 3.652291133485991,
+            "clean_flight_s": 0.7666666666666666,
+            "fixed_upright": 1,
+            "heldout_upright": 5
+          },
+          "stalk": {
+            "clean_error_m": 0.11835725605487823,
+            "speed_m_s": 0.6785184237623462,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "jump": {
+            "clean_error_m": 0.3575879633426666,
+            "speed_m_s": 0.07110059931037131,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 9
+          }
+        },
+        "checkpoint_sha256": "d094f1ee7fb145316143edab3e5a7215d40b860b57fff1f876df539d6400a5dd"
+      },
+      "640": {
+        "error_m": 0.15344827622175217,
+        "clean_pass": 48,
+        "jump_m": 0.01713574041828049,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.1040586229403486,
+        "clean_strike_f1": 0.5660801198053164,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.1498105670262459,
+        "fixed_strike_f1": 0.5204192265992049,
+        "fixed_hits": 176,
+        "fixed_eligible": 173,
+        "fixed_recovered": 170,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 64,
+        "heldout_slip_m_s": 0.12299094142739916,
+        "heldout_strike_f1": 0.5059084194977843,
+        "heldout_hits": 176,
+        "heldout_eligible": 166,
+        "heldout_recovered": 156,
+        "heldout_recovery_s": 0.08333333333333334,
+        "learner_minutes": 24.948733456929524,
+        "median_update_seconds": 2.194776177406311,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.10552915930747986,
+            "speed_m_s": 1.3523574829101563,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.14253387600183487,
+            "speed_m_s": 3.631085362927667,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.11329109221696854,
+            "speed_m_s": 0.6800779036289669,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.2524389773607254,
+            "speed_m_s": 0.14840286769224015,
+            "clean_flight_s": 0.06666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "2ede91c4c40d69256defe8083d20e50ad34453e3d825562e831b1a2bf343f0a5"
+      },
+      "1280": {
+        "error_m": 0.09570413362234831,
+        "clean_pass": 64,
+        "jump_m": 0.3869289053625947,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.14166985947488273,
+        "clean_strike_f1": 0.5753228120516499,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.1820271380347998,
+        "fixed_strike_f1": 0.5260647359454855,
+        "fixed_hits": 176,
+        "fixed_eligible": 173,
+        "fixed_recovered": 158,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 56,
+        "heldout_slip_m_s": 0.16988066131467955,
+        "heldout_strike_f1": 0.5326774420238932,
+        "heldout_hits": 176,
+        "heldout_eligible": 160,
+        "heldout_recovered": 154,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 44.399520524342854,
+        "median_update_seconds": 1.7721441984176636,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08569205179810524,
+            "speed_m_s": 1.3504068374633789,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10596358776092529,
+            "speed_m_s": 3.6245283587225554,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.0863349661231041,
+            "speed_m_s": 0.6751284821663496,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.1048259288072586,
+            "speed_m_s": 0.24183809087517555,
+            "clean_flight_s": 0.43333333333333335,
+            "fixed_upright": 11,
+            "heldout_upright": 8
+          }
+        },
+        "checkpoint_sha256": "fcc552cf5008a423592daacaa66127ebf0cc41452289aaad0105f2a8800fc588"
+      }
+    }
+  },
+  "v5-clean": {
+    "0": {
+      "160": {
+        "error_m": 0.2258775308728218,
+        "clean_pass": 32,
+        "jump_m": 0.18790286074736512,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05744874989411695,
+        "clean_strike_f1": 0.6799057556378324,
+        "fixed_upright": 13,
+        "fixed_slip_m_s": 0.14939429849841374,
+        "fixed_strike_f1": 0.3566651805617477,
+        "fixed_hits": 149,
+        "fixed_eligible": 97,
+        "fixed_recovered": 53,
+        "fixed_recovery_s": 0.23333333333333334,
+        "heldout_upright": 27,
+        "heldout_slip_m_s": 0.16336515173299615,
+        "heldout_strike_f1": 0.39334209373631185,
+        "heldout_hits": 158,
+        "heldout_eligible": 99,
+        "heldout_recovered": 42,
+        "heldout_recovery_s": 0.26666666666666666,
+        "learner_minutes": 5.74535794655482,
+        "median_update_seconds": 2.093017578125,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.21514402329921722,
+            "speed_m_s": 1.3917205810546873,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 9,
+            "heldout_upright": 2
+          },
+          "run": {
+            "clean_error_m": 0.1340223327279091,
+            "speed_m_s": 3.634104893125337,
+            "clean_flight_s": 0.5833333333333333,
+            "fixed_upright": 2,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.1966526135802269,
+            "speed_m_s": 0.7095511836709136,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 2,
+            "heldout_upright": 7
+          },
+          "jump": {
+            "clean_error_m": 0.357691153883934,
+            "speed_m_s": 0.06389917952291081,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 0,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "5a111aeb8e35fb26addeeee97e601a4c4c4d6c04abc8d08379691660e55ede2f"
+      },
+      "320": {
+        "error_m": 0.1206726348027587,
+        "clean_pass": 48,
+        "jump_m": 0.24200918711278674,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06580277878731447,
+        "clean_strike_f1": 0.7015706806282722,
+        "fixed_upright": 53,
+        "fixed_slip_m_s": 0.10820412386497047,
+        "fixed_strike_f1": 0.4035020936429387,
+        "fixed_hits": 171,
+        "fixed_eligible": 121,
+        "fixed_recovered": 91,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 49,
+        "heldout_slip_m_s": 0.10481326273253064,
+        "heldout_strike_f1": 0.4331161364507474,
+        "heldout_hits": 167,
+        "heldout_eligible": 117,
+        "heldout_recovered": 77,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 11.9333757797877,
+        "median_update_seconds": 1.8089767694473267,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07580525428056717,
+            "speed_m_s": 1.3393924713134764,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 10
+          },
+          "run": {
+            "clean_error_m": 0.08871104568243027,
+            "speed_m_s": 3.6139376410122575,
+            "clean_flight_s": 0.35,
+            "fixed_upright": 8,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.09050669148564339,
+            "speed_m_s": 0.6762592533091807,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.22766754776239395,
+            "speed_m_s": 0.1606158995896243,
+            "clean_flight_s": 0.36666666666666664,
+            "fixed_upright": 14,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "488e4409e75e9792e47d0b489c5a9e79e708fe14b7548befbcbcd4d2c0e1eb29"
+      },
+      "640": {
+        "error_m": 0.09228639025241137,
+        "clean_pass": 64,
+        "jump_m": 0.5497091558232889,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05981176872593791,
+        "clean_strike_f1": 0.5290178571428571,
+        "fixed_upright": 55,
+        "fixed_slip_m_s": 0.11617783189448774,
+        "fixed_strike_f1": 0.4096556620518282,
+        "fixed_hits": 172,
+        "fixed_eligible": 139,
+        "fixed_recovered": 127,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.10204204148229049,
+        "heldout_strike_f1": 0.42978252856616295,
+        "heldout_hits": 172,
+        "heldout_eligible": 134,
+        "heldout_recovered": 111,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 21.49050151904424,
+        "median_update_seconds": 1.7031124830245972,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0849015861749649,
+            "speed_m_s": 1.3385244369506837,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.08730388432741165,
+            "speed_m_s": 3.605107274548761,
+            "clean_flight_s": 0.5166666666666666,
+            "fixed_upright": 7,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.07510441169142723,
+            "speed_m_s": 0.674488680350348,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.12183567881584167,
+            "speed_m_s": 0.2950981225860253,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "b485a95bc647cc3e0f38ba644504bed1f810b99dd8bff85ffa2b252a9ed8033c"
+      },
+      "1280": {
+        "error_m": 0.07513647712767124,
+        "clean_pass": 64,
+        "jump_m": 0.6284588917019678,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.055856355246896,
+        "clean_strike_f1": 0.6213038831492697,
+        "fixed_upright": 60,
+        "fixed_slip_m_s": 0.10285648159637324,
+        "fixed_strike_f1": 0.46827586206896554,
+        "fixed_hits": 174,
+        "fixed_eligible": 142,
+        "fixed_recovered": 128,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 51,
+        "heldout_slip_m_s": 0.10232713903733204,
+        "heldout_strike_f1": 0.4745644599303136,
+        "heldout_hits": 173,
+        "heldout_eligible": 139,
+        "heldout_recovered": 113,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 41.3348335703214,
+        "median_update_seconds": 1.7820273637771606,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07801677286624908,
+            "speed_m_s": 1.3403114318847655,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.07717530056834221,
+            "speed_m_s": 3.6079590896080282,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 12,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.06659049540758133,
+            "speed_m_s": 0.6699961331224195,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.07876333966851234,
+            "speed_m_s": 0.26269205500570575,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 9
+          }
+        },
+        "checkpoint_sha256": "34f2f7a4356c84bbeed478729cb9e7ca746ddd7f07fb93b47fe48160765557a3",
+        "same_checkpoint_masked": {
+          "error_m": 0.08137663919478655,
+          "clean_pass": 64,
+          "jump_m": 0.5636525309155191,
+          "clean_upright": 64,
+          "clean_slip_m_s": 0.09985397049937389,
+          "clean_strike_f1": 0.7489555639954425,
+          "fixed_upright": 61,
+          "fixed_slip_m_s": 0.15037619185168802,
+          "fixed_strike_f1": 0.5307001795332137,
+          "fixed_hits": 174,
+          "fixed_eligible": 140,
+          "fixed_recovered": 127,
+          "fixed_recovery_s": 0.0,
+          "heldout_upright": 57,
+          "heldout_slip_m_s": 0.14863357361572532,
+          "heldout_strike_f1": 0.5342565597667639,
+          "heldout_hits": 175,
+          "heldout_eligible": 145,
+          "heldout_recovered": 117,
+          "heldout_recovery_s": 0.1
+        }
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.1982074435800314,
+        "clean_pass": 38,
+        "jump_m": 0.2070547881700997,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06046634721172245,
+        "clean_strike_f1": 0.6593639575971731,
+        "fixed_upright": 17,
+        "fixed_slip_m_s": 0.19255508088646314,
+        "fixed_strike_f1": 0.3429355281207133,
+        "fixed_hits": 156,
+        "fixed_eligible": 91,
+        "fixed_recovered": 51,
+        "fixed_recovery_s": 0.2,
+        "heldout_upright": 31,
+        "heldout_slip_m_s": 0.15020117256502205,
+        "heldout_strike_f1": 0.3652467313369886,
+        "heldout_hits": 160,
+        "heldout_eligible": 106,
+        "heldout_recovered": 53,
+        "heldout_recovery_s": 0.26666666666666666,
+        "learner_minutes": 6.368134395281474,
+        "median_update_seconds": 1.9957761764526367,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.1844705045223236,
+            "speed_m_s": 1.372049903869629,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 4,
+            "heldout_upright": 4
+          },
+          "run": {
+            "clean_error_m": 0.1378088742494583,
+            "speed_m_s": 3.6362577306813204,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 4,
+            "heldout_upright": 8
+          },
+          "stalk": {
+            "clean_error_m": 0.13612958043813705,
+            "speed_m_s": 0.6801609177663537,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 7,
+            "heldout_upright": 8
+          },
+          "jump": {
+            "clean_error_m": 0.3344208151102066,
+            "speed_m_s": 0.08568152952729985,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 2,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "266936e85535f66e53b1d976beac1a7e0ddc6f3333315d717edcdf3c4f2bdd41"
+      },
+      "320": {
+        "error_m": 0.09659514017403126,
+        "clean_pass": 48,
+        "jump_m": 0.2810752063391696,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05777965369360726,
+        "clean_strike_f1": 0.6024268379728765,
+        "fixed_upright": 56,
+        "fixed_slip_m_s": 0.08908992203544983,
+        "fixed_strike_f1": 0.3840186190845617,
+        "fixed_hits": 174,
+        "fixed_eligible": 141,
+        "fixed_recovered": 120,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.0928693574845206,
+        "heldout_strike_f1": 0.4370221327967807,
+        "heldout_hits": 171,
+        "heldout_eligible": 125,
+        "heldout_recovered": 93,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 11.845468044281006,
+        "median_update_seconds": 1.9878783226013184,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0686766728758812,
+            "speed_m_s": 1.342895221710205,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          },
+          "run": {
+            "clean_error_m": 0.08139319717884064,
+            "speed_m_s": 3.617394545982624,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 8,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.08016357570886612,
+            "speed_m_s": 0.6764887281032423,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.15614711493253708,
+            "speed_m_s": 0.2217530668451545,
+            "clean_flight_s": 0.4166666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "55df04b2187a0a4428889f8ec7be87f2faed82bd1f0b6337d7e31f7084f491d5"
+      },
+      "640": {
+        "error_m": 0.0828612195327878,
+        "clean_pass": 64,
+        "jump_m": 0.649438761422775,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08179170785356635,
+        "clean_strike_f1": 0.5521978021978022,
+        "fixed_upright": 60,
+        "fixed_slip_m_s": 0.12339797762778415,
+        "fixed_strike_f1": 0.3822923816060398,
+        "fixed_hits": 175,
+        "fixed_eligible": 148,
+        "fixed_recovered": 129,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 52,
+        "heldout_slip_m_s": 0.12932024270551884,
+        "heldout_strike_f1": 0.38390966831333806,
+        "heldout_hits": 171,
+        "heldout_eligible": 129,
+        "heldout_recovered": 96,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 22.779913047949474,
+        "median_update_seconds": 1.9856860637664795,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07127442210912704,
+            "speed_m_s": 1.344228744506836,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.08122478052973747,
+            "speed_m_s": 3.6098740018647293,
+            "clean_flight_s": 0.2833333333333333,
+            "fixed_upright": 12,
+            "heldout_upright": 6
+          },
+          "stalk": {
+            "clean_error_m": 0.07991715520620346,
+            "speed_m_s": 0.6803233882923818,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09902852028608322,
+            "speed_m_s": 0.27740478515625,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "b227246f462dd61ccd618127480de52ea736e947b10d5c2a52816fd0ed84e91e"
+      },
+      "1280": {
+        "error_m": 0.07904303818941116,
+        "clean_pass": 64,
+        "jump_m": 0.5969955930124968,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.055520053411141176,
+        "clean_strike_f1": 0.6674826601387189,
+        "fixed_upright": 56,
+        "fixed_slip_m_s": 0.12131417538628275,
+        "fixed_strike_f1": 0.4533431300514328,
+        "fixed_hits": 173,
+        "fixed_eligible": 151,
+        "fixed_recovered": 138,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.10466081770851422,
+        "heldout_strike_f1": 0.4470680834317198,
+        "heldout_hits": 172,
+        "heldout_eligible": 141,
+        "heldout_recovered": 113,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 41.06132612228394,
+        "median_update_seconds": 1.6584347486495972,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07579651474952698,
+            "speed_m_s": 1.339375877380371,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.0780184157192707,
+            "speed_m_s": 3.610174244847791,
+            "clean_flight_s": 0.23333333333333334,
+            "fixed_upright": 9,
+            "heldout_upright": 9
+          },
+          "stalk": {
+            "clean_error_m": 0.07646620273590088,
+            "speed_m_s": 0.6768949044183128,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08589101955294609,
+            "speed_m_s": 0.2618819676088483,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "0521c96ce080e8054f93fc2d4439abf3d78e0362aff4b035acdc432cbd1a7166",
+        "same_checkpoint_masked": {
+          "error_m": 0.08049225527793169,
+          "clean_pass": 64,
+          "jump_m": 0.5364656545689086,
+          "clean_upright": 64,
+          "clean_slip_m_s": 0.08480952734068682,
+          "clean_strike_f1": 0.6779661016949152,
+          "fixed_upright": 58,
+          "fixed_slip_m_s": 0.1403832254375057,
+          "fixed_strike_f1": 0.4971793907484017,
+          "fixed_hits": 170,
+          "fixed_eligible": 155,
+          "fixed_recovered": 142,
+          "fixed_recovery_s": 0.0,
+          "heldout_upright": 53,
+          "heldout_slip_m_s": 0.13637455012566202,
+          "heldout_strike_f1": 0.49859268194611983,
+          "heldout_hits": 170,
+          "heldout_eligible": 137,
+          "heldout_recovered": 114,
+          "heldout_recovery_s": 0.1
+        }
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.2014516331255436,
+        "clean_pass": 45,
+        "jump_m": 0.19272286236840908,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.061686287875672915,
+        "clean_strike_f1": 0.637603993344426,
+        "fixed_upright": 6,
+        "fixed_slip_m_s": 0.1817607578123962,
+        "fixed_strike_f1": 0.3293441838200096,
+        "fixed_hits": 147,
+        "fixed_eligible": 83,
+        "fixed_recovered": 42,
+        "fixed_recovery_s": 0.25,
+        "heldout_upright": 27,
+        "heldout_slip_m_s": 0.1839224464156549,
+        "heldout_strike_f1": 0.35278514588859416,
+        "heldout_hits": 158,
+        "heldout_eligible": 93,
+        "heldout_recovered": 44,
+        "heldout_recovery_s": 0.26666666666666666,
+        "learner_minutes": 6.326405974229177,
+        "median_update_seconds": 1.9880847930908203,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.15384399890899658,
+            "speed_m_s": 1.3707561492919922,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 4,
+            "heldout_upright": 2
+          },
+          "run": {
+            "clean_error_m": 0.10057858377695084,
+            "speed_m_s": 3.6245924850990034,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 2,
+            "heldout_upright": 9
+          },
+          "stalk": {
+            "clean_error_m": 0.16189856082201004,
+            "speed_m_s": 0.7002094249033557,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 0,
+            "heldout_upright": 6
+          },
+          "jump": {
+            "clean_error_m": 0.3894853889942169,
+            "speed_m_s": 0.035297951001799506,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 10
+          }
+        },
+        "checkpoint_sha256": "3705441ddbc7d1c60521b75f5287d65363d4cf72e2ab2a541a7c6c8923672f1a"
+      },
+      "320": {
+        "error_m": 0.1012389026582241,
+        "clean_pass": 48,
+        "jump_m": 0.24510898971838488,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06587956416842462,
+        "clean_strike_f1": 0.6569094622191968,
+        "fixed_upright": 57,
+        "fixed_slip_m_s": 0.08961556360958567,
+        "fixed_strike_f1": 0.40875370919881304,
+        "fixed_hits": 171,
+        "fixed_eligible": 131,
+        "fixed_recovered": 113,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.09341115337845114,
+        "heldout_strike_f1": 0.4168245547555892,
+        "heldout_hits": 170,
+        "heldout_eligible": 127,
+        "heldout_recovered": 87,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 11.803921989599864,
+        "median_update_seconds": 1.9921265840530396,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.06698138639330864,
+            "speed_m_s": 1.3442899703979492,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 12
+          },
+          "run": {
+            "clean_error_m": 0.09142082557082176,
+            "speed_m_s": 3.6177747002963363,
+            "clean_flight_s": 0.2833333333333333,
+            "fixed_upright": 10,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.08134377747774124,
+            "speed_m_s": 0.6793544947174546,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.16520962119102478,
+            "speed_m_s": 0.20947059888518257,
+            "clean_flight_s": 0.35,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "958b67c5a25ecdc443eea94e68675660c06bb03e44f92869320fe25853fc15c5"
+      },
+      "640": {
+        "error_m": 0.07768408581614494,
+        "clean_pass": 64,
+        "jump_m": 0.520977564728295,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.0747392635698085,
+        "clean_strike_f1": 0.5598443074927019,
+        "fixed_upright": 56,
+        "fixed_slip_m_s": 0.11757693984725678,
+        "fixed_strike_f1": 0.37029831387808043,
+        "fixed_hits": 172,
+        "fixed_eligible": 126,
+        "fixed_recovered": 106,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.10685516550691765,
+        "heldout_strike_f1": 0.3774856757667678,
+        "heldout_hits": 169,
+        "heldout_eligible": 131,
+        "heldout_recovered": 99,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 22.772942197322845,
+        "median_update_seconds": 1.997674584388733,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07146651297807693,
+            "speed_m_s": 1.3450816154479979,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.07433938980102539,
+            "speed_m_s": 3.6118408729290143,
+            "clean_flight_s": 0.25,
+            "fixed_upright": 8,
+            "heldout_upright": 11
+          },
+          "stalk": {
+            "clean_error_m": 0.07589343562722206,
+            "speed_m_s": 0.6775566456849094,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08903700485825539,
+            "speed_m_s": 0.2592433972305126,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "3a90a4334daaf467a577f079af0db8f78aa74b4d6d876fa5ac4027971c1feb37"
+      },
+      "1280": {
+        "error_m": 0.06811090465635061,
+        "clean_pass": 64,
+        "jump_m": 0.6238656127526524,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.07201574409555861,
+        "clean_strike_f1": 0.5686994856722998,
+        "fixed_upright": 55,
+        "fixed_slip_m_s": 0.1496942790783305,
+        "fixed_strike_f1": 0.4248295658414065,
+        "fixed_hits": 173,
+        "fixed_eligible": 140,
+        "fixed_recovered": 121,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 56,
+        "heldout_slip_m_s": 0.1150527368681672,
+        "heldout_strike_f1": 0.42990654205607476,
+        "heldout_hits": 171,
+        "heldout_eligible": 136,
+        "heldout_recovered": 108,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 41.12679883241653,
+        "median_update_seconds": 1.6641205549240112,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.06965072453022003,
+            "speed_m_s": 1.3398977279663087,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.07303370535373688,
+            "speed_m_s": 3.6063871712520204,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 8,
+            "heldout_upright": 12
+          },
+          "stalk": {
+            "clean_error_m": 0.06466183811426163,
+            "speed_m_s": 0.6764976224751051,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.06509735062718391,
+            "speed_m_s": 0.25946199224236305,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "c6664d3235f47a7b497e238095001fdfde3888c523bce692b84e3e0e65289a38",
+        "same_checkpoint_masked": {
+          "error_m": 0.07705722097307444,
+          "clean_pass": 64,
+          "jump_m": 0.5670326200023037,
+          "clean_upright": 64,
+          "clean_slip_m_s": 0.08925768767848104,
+          "clean_strike_f1": 0.6727707006369427,
+          "fixed_upright": 59,
+          "fixed_slip_m_s": 0.1673943654895946,
+          "fixed_strike_f1": 0.45938798639969775,
+          "fixed_hits": 171,
+          "fixed_eligible": 145,
+          "fixed_recovered": 127,
+          "fixed_recovery_s": 0.0,
+          "heldout_upright": 53,
+          "heldout_slip_m_s": 0.14405003757570978,
+          "heldout_strike_f1": 0.4660564454614798,
+          "heldout_hits": 170,
+          "heldout_eligible": 139,
+          "heldout_recovered": 114,
+          "heldout_recovery_s": 0.16666666666666666
+        }
+      }
+    }
+  },
+  "v5-drops": {
+    "0": {
+      "160": {
+        "error_m": 0.2393071074038744,
+        "clean_pass": 20,
+        "jump_m": 0.21729498673852193,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.0461513913315117,
+        "clean_strike_f1": 0.6776386404293381,
+        "fixed_upright": 39,
+        "fixed_slip_m_s": 0.10927828620136082,
+        "fixed_strike_f1": 0.40962800875273525,
+        "fixed_hits": 160,
+        "fixed_eligible": 102,
+        "fixed_recovered": 63,
+        "fixed_recovery_s": 0.06666666666666667,
+        "heldout_upright": 27,
+        "heldout_slip_m_s": 0.15614434941819028,
+        "heldout_strike_f1": 0.39118942731277534,
+        "heldout_hits": 160,
+        "heldout_eligible": 96,
+        "heldout_recovered": 52,
+        "heldout_recovery_s": 0.2,
+        "learner_minutes": 7.317631570498149,
+        "median_update_seconds": 2.6283451318740845,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.2466144785284996,
+            "speed_m_s": 1.3718173027038574,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 10,
+            "heldout_upright": 4
+          },
+          "run": {
+            "clean_error_m": 0.2136063501238823,
+            "speed_m_s": 3.6635444904195853,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 3,
+            "heldout_upright": 4
+          },
+          "stalk": {
+            "clean_error_m": 0.11372818797826767,
+            "speed_m_s": 0.660839377289609,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 10,
+            "heldout_upright": 8
+          },
+          "jump": {
+            "clean_error_m": 0.383279412984848,
+            "speed_m_s": 0.04759327749188026,
+            "clean_flight_s": 0.35,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "e2c2065c26febf90564cc16384fc120663c94064a7839b763b721d6393b58a89"
+      },
+      "320": {
+        "error_m": 0.10490794852375984,
+        "clean_pass": 64,
+        "jump_m": 0.49684169472389633,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.04439911189516595,
+        "clean_strike_f1": 0.588645071403692,
+        "fixed_upright": 62,
+        "fixed_slip_m_s": 0.07308189393438158,
+        "fixed_strike_f1": 0.4895871392035075,
+        "fixed_hits": 172,
+        "fixed_eligible": 149,
+        "fixed_recovered": 141,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 52,
+        "heldout_slip_m_s": 0.06800355416085019,
+        "heldout_strike_f1": 0.4532912889239259,
+        "heldout_hits": 170,
+        "heldout_eligible": 134,
+        "heldout_recovered": 103,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 13.775188728173573,
+        "median_update_seconds": 2.0211304426193237,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08481809496879578,
+            "speed_m_s": 1.353999137878418,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.12009788304567337,
+            "speed_m_s": 3.6286303092693464,
+            "clean_flight_s": 0.13333333333333333,
+            "fixed_upright": 14,
+            "heldout_upright": 9
+          },
+          "stalk": {
+            "clean_error_m": 0.0793512612581253,
+            "speed_m_s": 0.6791505171227331,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.13536455482244492,
+            "speed_m_s": 0.28918319873595505,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "f5586c4a2246ee56d204be0fc479471565439bb633cae005e311517e0bda5fc1"
+      },
+      "640": {
+        "error_m": 0.10234506893903017,
+        "clean_pass": 64,
+        "jump_m": 0.5587808501253799,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08376244174453575,
+        "clean_strike_f1": 0.5566280566280566,
+        "fixed_upright": 52,
+        "fixed_slip_m_s": 0.10742063339552414,
+        "fixed_strike_f1": 0.5434192672998643,
+        "fixed_hits": 173,
+        "fixed_eligible": 156,
+        "fixed_recovered": 150,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 59,
+        "heldout_slip_m_s": 0.10389592839558766,
+        "heldout_strike_f1": 0.4912880081995217,
+        "heldout_hits": 174,
+        "heldout_eligible": 151,
+        "heldout_recovered": 136,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 24.855747429529824,
+        "median_update_seconds": 2.0178054571151733,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09115415811538696,
+            "speed_m_s": 1.3448060989379882,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.1080206148326397,
+            "speed_m_s": 3.620570281456257,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          },
+          "stalk": {
+            "clean_error_m": 0.0978250578045845,
+            "speed_m_s": 0.6775163245324644,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.11238044500350952,
+            "speed_m_s": 0.28339300262794065,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 4,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "a4f97a3e2aea8b873d7740ff3b5a6a1ec51923692db687e91859be3fab3634c4"
+      },
+      "1280": {
+        "error_m": 0.08985015004873276,
+        "clean_pass": 64,
+        "jump_m": 0.5152226446621035,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.0866165707653341,
+        "clean_strike_f1": 0.6383301707779886,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.10282663513572084,
+        "fixed_strike_f1": 0.5756167322130854,
+        "fixed_hits": 176,
+        "fixed_eligible": 174,
+        "fixed_recovered": 174,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.10965526088642666,
+        "heldout_strike_f1": 0.5504126300681736,
+        "heldout_hits": 176,
+        "heldout_eligible": 157,
+        "heldout_recovered": 146,
+        "heldout_recovery_s": 0.0,
+        "learner_minutes": 47.30152450402578,
+        "median_update_seconds": 2.024967908859253,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08632602915167809,
+            "speed_m_s": 1.3371522903442383,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.09549156948924065,
+            "speed_m_s": 3.6181193384630927,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.07866280898451805,
+            "speed_m_s": 0.6712294860207355,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09892019256949425,
+            "speed_m_s": 0.2593565522954705,
+            "clean_flight_s": 0.4666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "12e6058b6c495c0e12f2f5a96da375f6c62d62a2eb347a788104f7a14f17bc27",
+        "same_checkpoint_masked": {
+          "error_m": 0.09536927379667759,
+          "clean_pass": 64,
+          "jump_m": 0.466804424269377,
+          "clean_upright": 64,
+          "clean_slip_m_s": 0.1194542298534332,
+          "clean_strike_f1": 0.7308480131093814,
+          "fixed_upright": 64,
+          "fixed_slip_m_s": 0.1356160554417959,
+          "fixed_strike_f1": 0.6403310759969902,
+          "fixed_hits": 176,
+          "fixed_eligible": 173,
+          "fixed_recovered": 173,
+          "fixed_recovery_s": 0.0,
+          "heldout_upright": 64,
+          "heldout_slip_m_s": 0.12254327046857104,
+          "heldout_strike_f1": 0.6299272866437046,
+          "heldout_hits": 176,
+          "heldout_eligible": 162,
+          "heldout_recovered": 153,
+          "heldout_recovery_s": 0.03333333333333333
+        }
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.26193786785006523,
+        "clean_pass": 12,
+        "jump_m": 0.13095353592548986,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.04490332854382503,
+        "clean_strike_f1": 0.7020408163265306,
+        "fixed_upright": 28,
+        "fixed_slip_m_s": 0.15443406177732708,
+        "fixed_strike_f1": 0.38170055452865065,
+        "fixed_hits": 160,
+        "fixed_eligible": 108,
+        "fixed_recovered": 59,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 26,
+        "heldout_slip_m_s": 0.140773888420399,
+        "heldout_strike_f1": 0.4187062937062937,
+        "heldout_hits": 162,
+        "heldout_eligible": 101,
+        "heldout_recovered": 51,
+        "heldout_recovery_s": 0.23333333333333334,
+        "learner_minutes": 7.44534946680069,
+        "median_update_seconds": 2.3847713470458984,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.2022847831249237,
+            "speed_m_s": 1.3485065460205077,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 6,
+            "heldout_upright": 4
+          },
+          "run": {
+            "clean_error_m": 0.20334791392087936,
+            "speed_m_s": 3.637846584977775,
+            "clean_flight_s": 0.43333333333333335,
+            "fixed_upright": 2,
+            "heldout_upright": 4
+          },
+          "stalk": {
+            "clean_error_m": 0.2089688554406166,
+            "speed_m_s": 0.6597613794198307,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 4,
+            "heldout_upright": 7
+          },
+          "jump": {
+            "clean_error_m": 0.43314991891384125,
+            "speed_m_s": 0.0007155772005574087,
+            "clean_flight_s": 0.43333333333333335,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "8e222030525017ac3739a480a2c2935255a4621531e19db0ef56282c47563e82"
+      },
+      "320": {
+        "error_m": 0.1244018254801631,
+        "clean_pass": 48,
+        "jump_m": 0.3127523658681537,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.04920253764212218,
+        "clean_strike_f1": 0.5315998555435175,
+        "fixed_upright": 62,
+        "fixed_slip_m_s": 0.06493627470100016,
+        "fixed_strike_f1": 0.4143222506393862,
+        "fixed_hits": 173,
+        "fixed_eligible": 147,
+        "fixed_recovered": 136,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 59,
+        "heldout_slip_m_s": 0.06083490351005486,
+        "heldout_strike_f1": 0.43514328808446456,
+        "heldout_hits": 171,
+        "heldout_eligible": 144,
+        "heldout_recovered": 122,
+        "heldout_recovery_s": 0.11666666666666667,
+        "learner_minutes": 14.017007021109263,
+        "median_update_seconds": 2.393797993659973,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09635583683848381,
+            "speed_m_s": 1.3530592918395996,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.14529798179864883,
+            "speed_m_s": 3.6336372638570853,
+            "clean_flight_s": 0.35,
+            "fixed_upright": 14,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.09225200116634369,
+            "speed_m_s": 0.6806257969357189,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.16370148211717606,
+            "speed_m_s": 0.2190656340524052,
+            "clean_flight_s": 0.36666666666666664,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "76bc2eb03452403e96edf94e8bda4a504ea78999ad4304bd0eb799758ac44995"
+      },
+      "640": {
+        "error_m": 0.08904527686536312,
+        "clean_pass": 64,
+        "jump_m": 0.6138290836872159,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05392770197708589,
+        "clean_strike_f1": 0.6152037617554859,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.0825849767723211,
+        "fixed_strike_f1": 0.5684981684981685,
+        "fixed_hits": 176,
+        "fixed_eligible": 170,
+        "fixed_recovered": 157,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 60,
+        "heldout_slip_m_s": 0.07773838995570306,
+        "heldout_strike_f1": 0.5485671752884258,
+        "heldout_hits": 174,
+        "heldout_eligible": 153,
+        "heldout_recovered": 136,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 27.14351444641749,
+        "median_update_seconds": 2.3958696126937866,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.080648984760046,
+            "speed_m_s": 1.3429155349731445,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10121838748455048,
+            "speed_m_s": 3.6224273155475486,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.08624270185828209,
+            "speed_m_s": 0.6765165971350793,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08807103335857391,
+            "speed_m_s": 0.2517340156469452,
+            "clean_flight_s": 0.5166666666666666,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "35a63997f1fedc61c18d552fca2505070f4dc41ccb4219fd95b683b7878423cc"
+      },
+      "1280": {
+        "error_m": 0.09456188697367907,
+        "clean_pass": 64,
+        "jump_m": 0.548318440156436,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08249425488213727,
+        "clean_strike_f1": 0.6934632561916362,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.11742889917656413,
+        "fixed_strike_f1": 0.6039009752438109,
+        "fixed_hits": 176,
+        "fixed_eligible": 169,
+        "fixed_recovered": 169,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.11349827966495885,
+        "heldout_strike_f1": 0.6037593984962406,
+        "heldout_hits": 175,
+        "heldout_eligible": 152,
+        "heldout_recovered": 144,
+        "heldout_recovery_s": 0.05,
+        "learner_minutes": 49.39068957169851,
+        "median_update_seconds": 2.027754545211792,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08520637825131416,
+            "speed_m_s": 1.3494529724121094,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.11256912723183632,
+            "speed_m_s": 3.623687481058055,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.086066834628582,
+            "speed_m_s": 0.6721666563360185,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09440520778298378,
+            "speed_m_s": 0.2727345670207163,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "0077908c0f5e9fcafe192b12153e16ee66d55350c30a702726146514fd6b2ed2",
+        "same_checkpoint_masked": {
+          "error_m": 0.09163566306233406,
+          "clean_pass": 64,
+          "jump_m": 0.4270567546467926,
+          "clean_upright": 64,
+          "clean_slip_m_s": 0.10922297229090838,
+          "clean_strike_f1": 0.6749498997995992,
+          "fixed_upright": 64,
+          "fixed_slip_m_s": 0.13713599006906657,
+          "fixed_strike_f1": 0.6191369606003753,
+          "fixed_hits": 176,
+          "fixed_eligible": 169,
+          "fixed_recovered": 168,
+          "fixed_recovery_s": 0.0,
+          "heldout_upright": 62,
+          "heldout_slip_m_s": 0.14848196043226908,
+          "heldout_strike_f1": 0.6072631973043804,
+          "heldout_hits": 175,
+          "heldout_eligible": 156,
+          "heldout_recovered": 149,
+          "heldout_recovery_s": 0.0
+        }
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.2777249524369836,
+        "clean_pass": 29,
+        "jump_m": 0.2395103485114819,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.0571312466261853,
+        "clean_strike_f1": 0.7071535022354695,
+        "fixed_upright": 25,
+        "fixed_slip_m_s": 0.16824122578241046,
+        "fixed_strike_f1": 0.3723021582733813,
+        "fixed_hits": 156,
+        "fixed_eligible": 88,
+        "fixed_recovered": 57,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 37,
+        "heldout_slip_m_s": 0.14805769841309196,
+        "heldout_strike_f1": 0.40417536534446763,
+        "heldout_hits": 162,
+        "heldout_eligible": 97,
+        "heldout_recovered": 53,
+        "heldout_recovery_s": 0.2,
+        "learner_minutes": 7.583231886227925,
+        "median_update_seconds": 2.4540077447891235,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.44722214341163635,
+            "speed_m_s": 1.309695339202881,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 4,
+            "heldout_upright": 6
+          },
+          "run": {
+            "clean_error_m": 0.1139434464275837,
+            "speed_m_s": 3.632132431556439,
+            "clean_flight_s": 0.43333333333333335,
+            "fixed_upright": 4,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.17774400115013123,
+            "speed_m_s": 0.66675294866216,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 3,
+            "heldout_upright": 13
+          },
+          "jump": {
+            "clean_error_m": 0.37199021875858307,
+            "speed_m_s": 0.054098407873946625,
+            "clean_flight_s": 0.36666666666666664,
+            "fixed_upright": 14,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "fafc3f00563e81e9f006d10ddf62960ad5cc24f11ac0d18fc418578d48eb488d"
+      },
+      "320": {
+        "error_m": 0.09964406583458185,
+        "clean_pass": 58,
+        "jump_m": 0.4808913763384061,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.04815467333127395,
+        "clean_strike_f1": 0.6106071179344034,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.07315224780005684,
+        "fixed_strike_f1": 0.4469357249626308,
+        "fixed_hits": 172,
+        "fixed_eligible": 151,
+        "fixed_recovered": 131,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 55,
+        "heldout_slip_m_s": 0.06230277232118608,
+        "heldout_strike_f1": 0.456245325355273,
+        "heldout_hits": 171,
+        "heldout_eligible": 141,
+        "heldout_recovered": 108,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 14.256893642743428,
+        "median_update_seconds": 2.4095877408981323,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07514434680342674,
+            "speed_m_s": 1.3456512451171874,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.10306411981582642,
+            "speed_m_s": 3.6230587137156522,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 12,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.08225379139184952,
+            "speed_m_s": 0.6741910153720045,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.13811400532722473,
+            "speed_m_s": 0.29993035820093045,
+            "clean_flight_s": 0.6666666666666666,
+            "fixed_upright": 15,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "c49cb2dbd0db58a065bf6005e58034b949b15661d6de51ee18dfde13c3757a23"
+      },
+      "640": {
+        "error_m": 0.09718006756156683,
+        "clean_pass": 64,
+        "jump_m": 0.5616354589739175,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06996508922082806,
+        "clean_strike_f1": 0.5526050420168067,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.09030181548202812,
+        "fixed_strike_f1": 0.49784268171257884,
+        "fixed_hits": 176,
+        "fixed_eligible": 159,
+        "fixed_recovered": 153,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 60,
+        "heldout_slip_m_s": 0.09534099458644042,
+        "heldout_strike_f1": 0.47094594594594597,
+        "heldout_hits": 175,
+        "heldout_eligible": 154,
+        "heldout_recovered": 131,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 27.45946734348933,
+        "median_update_seconds": 2.4046661853790283,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08776826411485672,
+            "speed_m_s": 1.3471126556396484,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10339193046092987,
+            "speed_m_s": 3.619585366084658,
+            "clean_flight_s": 0.23333333333333334,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.08833900094032288,
+            "speed_m_s": 0.672283765565546,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10922107473015785,
+            "speed_m_s": 0.2727345670207163,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "80c615b99affd10f55b9f54809bda8d56497c16d167ca89543940b88c2b95a91"
+      },
+      "1280": {
+        "error_m": 0.0897105410695076,
+        "clean_pass": 64,
+        "jump_m": 0.5299237684542448,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.07105854045781632,
+        "clean_strike_f1": 0.6514873301505693,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.11586690864684807,
+        "fixed_strike_f1": 0.5743660041124058,
+        "fixed_hits": 176,
+        "fixed_eligible": 163,
+        "fixed_recovered": 161,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 59,
+        "heldout_slip_m_s": 0.12240511758861752,
+        "heldout_strike_f1": 0.5380852550663872,
+        "heldout_hits": 175,
+        "heldout_eligible": 152,
+        "heldout_recovered": 142,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 49.086437431971234,
+        "median_update_seconds": 1.96891450881958,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08170339092612267,
+            "speed_m_s": 1.3442401885986328,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.09504915028810501,
+            "speed_m_s": 3.620245703335466,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.08486654236912727,
+            "speed_m_s": 0.673280231693248,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09722308069467545,
+            "speed_m_s": 0.24771315328190835,
+            "clean_flight_s": 0.4666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "1289961b71d935840638382b1482d2f00ab846129ed50fca6009e69a5e742543",
+        "same_checkpoint_masked": {
+          "error_m": 0.09039445966482162,
+          "clean_pass": 64,
+          "jump_m": 0.48833276229515504,
+          "clean_upright": 64,
+          "clean_slip_m_s": 0.12455952615960053,
+          "clean_strike_f1": 0.6494464944649446,
+          "fixed_upright": 64,
+          "fixed_slip_m_s": 0.1404715729462936,
+          "fixed_strike_f1": 0.6181427034779491,
+          "fixed_hits": 176,
+          "fixed_eligible": 165,
+          "fixed_recovered": 161,
+          "fixed_recovery_s": 0.0,
+          "heldout_upright": 62,
+          "heldout_slip_m_s": 0.15654754237324942,
+          "heldout_strike_f1": 0.5652487382840663,
+          "heldout_hits": 176,
+          "heldout_eligible": 155,
+          "heldout_recovered": 145,
+          "heldout_recovery_s": 0.06666666666666667
+        }
+      }
+    }
+  },
+  "v5-off-clean": {
+    "0": {
+      "160": {
+        "error_m": 0.24017125740647316,
+        "clean_pass": 16,
+        "jump_m": 0.20063992604053998,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08656818756809265,
+        "clean_strike_f1": 0.7056589441701481,
+        "fixed_upright": 9,
+        "fixed_slip_m_s": 0.20394559105272514,
+        "fixed_strike_f1": 0.35021707670043417,
+        "fixed_hits": 151,
+        "fixed_eligible": 92,
+        "fixed_recovered": 59,
+        "fixed_recovery_s": 0.2,
+        "heldout_upright": 27,
+        "heldout_slip_m_s": 0.1751002950044744,
+        "heldout_strike_f1": 0.4097914777878513,
+        "heldout_hits": 160,
+        "heldout_eligible": 91,
+        "heldout_recovered": 41,
+        "heldout_recovery_s": 0.3,
+        "learner_minutes": 11.0472700158755,
+        "median_update_seconds": 3.9954729080200195,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.21088825911283493,
+            "speed_m_s": 1.3933559417724608,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 3,
+            "heldout_upright": 4
+          },
+          "run": {
+            "clean_error_m": 0.2837618887424469,
+            "speed_m_s": 3.676599140824943,
+            "clean_flight_s": 0.48333333333333334,
+            "fixed_upright": 1,
+            "heldout_upright": 6
+          },
+          "stalk": {
+            "clean_error_m": 0.14862947911024094,
+            "speed_m_s": 0.6916322856369413,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 5,
+            "heldout_upright": 7
+          },
+          "jump": {
+            "clean_error_m": 0.3174054026603699,
+            "speed_m_s": 0.0834055696980337,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 0,
+            "heldout_upright": 10
+          }
+        },
+        "checkpoint_sha256": "082c3e56e5cf9ca4b7389ee0d11a5371c93b570f6b539ac0a05f58b40f71eb83"
+      },
+      "320": {
+        "error_m": 0.09824449196457863,
+        "clean_pass": 48,
+        "jump_m": 0.384471988756179,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06457930525827685,
+        "clean_strike_f1": 0.639451114922813,
+        "fixed_upright": 57,
+        "fixed_slip_m_s": 0.09399696302642051,
+        "fixed_strike_f1": 0.4031434184675835,
+        "fixed_hits": 174,
+        "fixed_eligible": 141,
+        "fixed_recovered": 117,
+        "fixed_recovery_s": 0.03333333333333333,
+        "heldout_upright": 53,
+        "heldout_slip_m_s": 0.0950654558896305,
+        "heldout_strike_f1": 0.42879872712808276,
+        "heldout_hits": 172,
+        "heldout_eligible": 120,
+        "heldout_recovered": 89,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 15.890315278371174,
+        "median_update_seconds": 1.705483317375183,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07456481084227562,
+            "speed_m_s": 1.3404922485351562,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.09297166019678116,
+            "speed_m_s": 3.606246093223835,
+            "clean_flight_s": 0.23333333333333334,
+            "fixed_upright": 10,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.09089986607432365,
+            "speed_m_s": 0.67825011021115,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.13454163074493408,
+            "speed_m_s": 0.2251502904999122,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "2e73a785a7124b1e852129fb609600ab93d0424651fcae3abf201257744b3832"
+      },
+      "640": {
+        "error_m": 0.07868261635303497,
+        "clean_pass": 64,
+        "jump_m": 0.6464191794821254,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08820383441019089,
+        "clean_strike_f1": 0.6177633944624236,
+        "fixed_upright": 54,
+        "fixed_slip_m_s": 0.15016262511188516,
+        "fixed_strike_f1": 0.4412628487518355,
+        "fixed_hits": 168,
+        "fixed_eligible": 146,
+        "fixed_recovered": 129,
+        "fixed_recovery_s": 0.06666666666666667,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.12510118109436402,
+        "heldout_strike_f1": 0.48482684755444483,
+        "heldout_hits": 173,
+        "heldout_eligible": 141,
+        "heldout_recovered": 106,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 25.25689546664556,
+        "median_update_seconds": 1.7013154029846191,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07329824939370155,
+            "speed_m_s": 1.3417482376098633,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 13,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.07926744222640991,
+            "speed_m_s": 3.6098572303508893,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 9,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.07530969753861427,
+            "speed_m_s": 0.6774143357351037,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08685507625341415,
+            "speed_m_s": 0.2570523036999649,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 10
+          }
+        },
+        "checkpoint_sha256": "44598f1b662f20bff91e25a1a5a95199e1eeb535ff6c252f7a13f4fdda7cba47"
+      },
+      "1280": {
+        "error_m": 0.07836247235536575,
+        "clean_pass": 64,
+        "jump_m": 0.5562231609517888,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08030378885386902,
+        "clean_strike_f1": 0.6543469130617388,
+        "fixed_upright": 63,
+        "fixed_slip_m_s": 0.1407654216326971,
+        "fixed_strike_f1": 0.495642288745737,
+        "fixed_hits": 176,
+        "fixed_eligible": 159,
+        "fixed_recovered": 151,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 60,
+        "heldout_slip_m_s": 0.1328641552713775,
+        "heldout_strike_f1": 0.49171483622350676,
+        "heldout_hits": 176,
+        "heldout_eligible": 143,
+        "heldout_recovered": 122,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 43.82101100285848,
+        "median_update_seconds": 1.7540284395217896,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.06815134361386299,
+            "speed_m_s": 1.3429487228393553,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.07627683132886887,
+            "speed_m_s": 3.6057268340012123,
+            "clean_flight_s": 0.03333333333333333,
+            "fixed_upright": 15,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.07122731953859329,
+            "speed_m_s": 0.6761430335168394,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09779439494013786,
+            "speed_m_s": 0.2785723396901334,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "675662ed66f30e0ab9bd9182b01e69f0f50cd33dcb6b1e1d6212246368ff6473"
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.25205697678029537,
+        "clean_pass": 32,
+        "jump_m": 0.15885424073131518,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.056212281601430276,
+        "clean_strike_f1": 0.6836308393467527,
+        "fixed_upright": 24,
+        "fixed_slip_m_s": 0.1893763451133904,
+        "fixed_strike_f1": 0.3479923518164436,
+        "fixed_hits": 162,
+        "fixed_eligible": 111,
+        "fixed_recovered": 53,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 30,
+        "heldout_slip_m_s": 0.19096637952080328,
+        "heldout_strike_f1": 0.3805147058823529,
+        "heldout_hits": 163,
+        "heldout_eligible": 103,
+        "heldout_recovered": 49,
+        "heldout_recovery_s": 0.3,
+        "learner_minutes": 6.338907063007355,
+        "median_update_seconds": 1.9707813262939453,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.2920953929424286,
+            "speed_m_s": 1.4136714935302734,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 7,
+            "heldout_upright": 4
+          },
+          "run": {
+            "clean_error_m": 0.1951979696750641,
+            "speed_m_s": 3.652805459910426,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 2,
+            "heldout_upright": 6
+          },
+          "stalk": {
+            "clean_error_m": 0.16091976314783096,
+            "speed_m_s": 0.6996075724073024,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 4,
+            "heldout_upright": 12
+          },
+          "jump": {
+            "clean_error_m": 0.36001478135585785,
+            "speed_m_s": 0.06260818309998245,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 11,
+            "heldout_upright": 8
+          }
+        },
+        "checkpoint_sha256": "f6d57c29575b68650d725a61bef71ff411903328276bc6913ff96b4e5b460e7f"
+      },
+      "320": {
+        "error_m": 0.12999894004315138,
+        "clean_pass": 48,
+        "jump_m": 0.23430879073218402,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08991870685237713,
+        "clean_strike_f1": 0.6171003717472119,
+        "fixed_upright": 58,
+        "fixed_slip_m_s": 0.10440838145889936,
+        "fixed_strike_f1": 0.4069264069264069,
+        "fixed_hits": 172,
+        "fixed_eligible": 139,
+        "fixed_recovered": 115,
+        "fixed_recovery_s": 0.03333333333333333,
+        "heldout_upright": 53,
+        "heldout_slip_m_s": 0.10839584814483974,
+        "heldout_strike_f1": 0.4448865897333864,
+        "heldout_hits": 171,
+        "heldout_eligible": 126,
+        "heldout_recovered": 92,
+        "heldout_recovery_s": 0.16666666666666666,
+        "learner_minutes": 11.769624574979145,
+        "median_update_seconds": 1.9685397148132324,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0793284922838211,
+            "speed_m_s": 1.3462380409240722,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 11
+          },
+          "run": {
+            "clean_error_m": 0.0847221314907074,
+            "speed_m_s": 3.612431493298761,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 11,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.08892172202467918,
+            "speed_m_s": 0.6795807082418333,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.2670234143733978,
+            "speed_m_s": 0.12298155366704705,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "b498e0d8649a84d7cf5ce719f06b4977e7bf7778cf09a68a402b2164626f9e83"
+      },
+      "640": {
+        "error_m": 0.08386235497891903,
+        "clean_pass": 64,
+        "jump_m": 0.6287074776717791,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08132591495516125,
+        "clean_strike_f1": 0.573632538569425,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.11222066831981525,
+        "fixed_strike_f1": 0.4152847873107426,
+        "fixed_hits": 170,
+        "fixed_eligible": 151,
+        "fixed_recovered": 139,
+        "fixed_recovery_s": 0.03333333333333333,
+        "heldout_upright": 54,
+        "heldout_slip_m_s": 0.1169216306356527,
+        "heldout_strike_f1": 0.4222222222222222,
+        "heldout_hits": 168,
+        "heldout_eligible": 138,
+        "heldout_recovered": 106,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 22.600039625167845,
+        "median_update_seconds": 1.96884024143219,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0776389092206955,
+            "speed_m_s": 1.341309356689453,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.09390765428543091,
+            "speed_m_s": 3.6051437772553543,
+            "clean_flight_s": 0.5166666666666666,
+            "fixed_upright": 11,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.07612590491771698,
+            "speed_m_s": 0.6740676800821729,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08777695149183273,
+            "speed_m_s": 0.24189081084862185,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "d4aa5ccdca34bbd7739332a9506aa1a568272752a495c93b36e427239ef0c726"
+      },
+      "1280": {
+        "error_m": 0.0801584729924798,
+        "clean_pass": 64,
+        "jump_m": 0.6001141047258398,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11655624693131078,
+        "clean_strike_f1": 0.7211538461538461,
+        "fixed_upright": 61,
+        "fixed_slip_m_s": 0.14592078435667383,
+        "fixed_strike_f1": 0.47547169811320755,
+        "fixed_hits": 174,
+        "fixed_eligible": 152,
+        "fixed_recovered": 142,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 58,
+        "heldout_slip_m_s": 0.13952463898519007,
+        "heldout_strike_f1": 0.5011269722013524,
+        "heldout_hits": 174,
+        "heldout_eligible": 135,
+        "heldout_recovered": 114,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 40.911088081200916,
+        "median_update_seconds": 1.6892764568328857,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.06735456362366676,
+            "speed_m_s": 1.3494186401367188,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.0733165293931961,
+            "speed_m_s": 3.6125880274279365,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 13,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.09488961100578308,
+            "speed_m_s": 0.6836406925181651,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08507318794727325,
+            "speed_m_s": 0.2548560667573736,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "9fd0c3ff84a346376474d232cd86fe79355d65c462e2d209ff2809079e5aba8c"
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.2182993795722723,
+        "clean_pass": 43,
+        "jump_m": 0.18163285876015234,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06654981551453223,
+        "clean_strike_f1": 0.6470806991446635,
+        "fixed_upright": 7,
+        "fixed_slip_m_s": 0.25938096085710777,
+        "fixed_strike_f1": 0.33368200836820083,
+        "fixed_hits": 158,
+        "fixed_eligible": 84,
+        "fixed_recovered": 32,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 25,
+        "heldout_slip_m_s": 0.18362696362496178,
+        "heldout_strike_f1": 0.367911479944675,
+        "heldout_hits": 160,
+        "heldout_eligible": 89,
+        "heldout_recovered": 33,
+        "heldout_recovery_s": 0.23333333333333334,
+        "learner_minutes": 6.498546059926351,
+        "median_update_seconds": 2.0322591066360474,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.18896368145942688,
+            "speed_m_s": 1.3632911682128905,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 0,
+            "heldout_upright": 3
+          },
+          "run": {
+            "clean_error_m": 0.1820182129740715,
+            "speed_m_s": 3.65335069853684,
+            "clean_flight_s": 0.48333333333333334,
+            "fixed_upright": 2,
+            "heldout_upright": 5
+          },
+          "stalk": {
+            "clean_error_m": 0.12974674999713898,
+            "speed_m_s": 0.6734000092343344,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 5,
+            "heldout_upright": 6
+          },
+          "jump": {
+            "clean_error_m": 0.37246887385845184,
+            "speed_m_s": 0.05107793915137816,
+            "clean_flight_s": 0.36666666666666664,
+            "fixed_upright": 0,
+            "heldout_upright": 11
+          }
+        },
+        "checkpoint_sha256": "90c70aad4930c3836c3233fefe29fdbff099ce92d1b00b4f6a25750af0edd46f"
+      },
+      "320": {
+        "error_m": 0.11961619183421135,
+        "clean_pass": 48,
+        "jump_m": 0.205114908556935,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05990207876570211,
+        "clean_strike_f1": 0.5897159295217548,
+        "fixed_upright": 56,
+        "fixed_slip_m_s": 0.10148025232300636,
+        "fixed_strike_f1": 0.3628691983122363,
+        "fixed_hits": 168,
+        "fixed_eligible": 125,
+        "fixed_recovered": 99,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 52,
+        "heldout_slip_m_s": 0.10791670605537404,
+        "heldout_strike_f1": 0.39739663093415006,
+        "heldout_hits": 173,
+        "heldout_eligible": 119,
+        "heldout_recovered": 85,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 12.092608924706777,
+        "median_update_seconds": 2.0305341482162476,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08660143241286278,
+            "speed_m_s": 1.3388574600219727,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.08881869167089462,
+            "speed_m_s": 3.614818638768689,
+            "clean_flight_s": 0.36666666666666664,
+            "fixed_upright": 9,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.095636535435915,
+            "speed_m_s": 0.6814440791471017,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.207408107817173,
+            "speed_m_s": 0.19007093450996312,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "87257457a7c24f2db7b2093f6b55a2e937b68414e4d39102a2f2a31635273565"
+      },
+      "640": {
+        "error_m": 0.07881172839552164,
+        "clean_pass": 64,
+        "jump_m": 0.6386570443588807,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.0649391166538009,
+        "clean_strike_f1": 0.5074626865671642,
+        "fixed_upright": 55,
+        "fixed_slip_m_s": 0.10645241163268197,
+        "fixed_strike_f1": 0.3826151560178306,
+        "fixed_hits": 168,
+        "fixed_eligible": 144,
+        "fixed_recovered": 127,
+        "fixed_recovery_s": 0.1,
+        "heldout_upright": 53,
+        "heldout_slip_m_s": 0.10593791651001791,
+        "heldout_strike_f1": 0.4010358860525342,
+        "heldout_hits": 170,
+        "heldout_eligible": 135,
+        "heldout_recovered": 107,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 23.24034815231959,
+        "median_update_seconds": 2.0288052558898926,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.06984847411513329,
+            "speed_m_s": 1.341866683959961,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.07733985409140587,
+            "speed_m_s": 3.6112611047152816,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 8,
+            "heldout_upright": 10
+          },
+          "stalk": {
+            "clean_error_m": 0.07855364680290222,
+            "speed_m_s": 0.6778934458994494,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08950493857264519,
+            "speed_m_s": 0.25502065594276685,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "995216fdb3dde5a6f1eb5f67c19a65375d6126d73669e94ded7c50143147b14b"
+      },
+      "1280": {
+        "error_m": 0.07525480445474386,
+        "clean_pass": 64,
+        "jump_m": 0.5961988070138493,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.080463074590342,
+        "clean_strike_f1": 0.6843194042201076,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.11814297146907711,
+        "fixed_strike_f1": 0.4700113164843455,
+        "fixed_hits": 174,
+        "fixed_eligible": 155,
+        "fixed_recovered": 144,
+        "fixed_recovery_s": 0.06666666666666667,
+        "heldout_upright": 61,
+        "heldout_slip_m_s": 0.10315427405046171,
+        "heldout_strike_f1": 0.5105908584169454,
+        "heldout_hits": 174,
+        "heldout_eligible": 142,
+        "heldout_recovered": 120,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 41.898570672671,
+        "median_update_seconds": 1.691458821296692,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0681317001581192,
+            "speed_m_s": 1.3437978744506835,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.077216025441885,
+            "speed_m_s": 3.614091544315733,
+            "clean_flight_s": 0.26666666666666666,
+            "fixed_upright": 11,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.07466501370072365,
+            "speed_m_s": 0.674529001502793,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.0810064785182476,
+            "speed_m_s": 0.2775642309295997,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "7f77b223d690864e293535cae2c3a0e40d5f550a85270ba8eb2859f07bd15e63"
+      }
+    }
+  },
+  "v5-off-drops": {
+    "0": {
+      "160": {
+        "error_m": 0.35603636875748634,
+        "clean_pass": 0,
+        "jump_m": 0.20544965519814354,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06971951822865871,
+        "clean_strike_f1": 0.7497995188452286,
+        "fixed_upright": 26,
+        "fixed_slip_m_s": 0.1796641436931232,
+        "fixed_strike_f1": 0.38002908385845857,
+        "fixed_hits": 162,
+        "fixed_eligible": 104,
+        "fixed_recovered": 62,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 38,
+        "heldout_slip_m_s": 0.17591535656920398,
+        "heldout_strike_f1": 0.40417801998183467,
+        "heldout_hits": 165,
+        "heldout_eligible": 110,
+        "heldout_recovered": 61,
+        "heldout_recovery_s": 0.2,
+        "learner_minutes": 12.880455819765727,
+        "median_update_seconds": 4.78744649887085,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.36625440418720245,
+            "speed_m_s": 1.4153629302978517,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 8,
+            "heldout_upright": 5
+          },
+          "run": {
+            "clean_error_m": 0.3775472044944763,
+            "speed_m_s": 3.7058258056640625,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 1,
+            "heldout_upright": 6
+          },
+          "stalk": {
+            "clean_error_m": 0.2293964922428131,
+            "speed_m_s": 0.7163358105279003,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 1,
+            "heldout_upright": 11
+          },
+          "jump": {
+            "clean_error_m": 0.4509473741054535,
+            "speed_m_s": -0.0461749816208743,
+            "clean_flight_s": 0.4666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "6b3772cb31564d66c41ca96cd437665e149dddc3d56a106b6880ce252ee1d495"
+      },
+      "320": {
+        "error_m": 0.12235322035849094,
+        "clean_pass": 48,
+        "jump_m": 0.29600642019652645,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.05710366600623257,
+        "clean_strike_f1": 0.7139689578713969,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.08441517390298939,
+        "fixed_strike_f1": 0.5080763582966226,
+        "fixed_hits": 172,
+        "fixed_eligible": 147,
+        "fixed_recovered": 134,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 57,
+        "heldout_slip_m_s": 0.08233511179848807,
+        "heldout_strike_f1": 0.5206106870229008,
+        "heldout_hits": 171,
+        "heldout_eligible": 140,
+        "heldout_recovered": 113,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 19.36387521425883,
+        "median_update_seconds": 2.0310932397842407,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.09677515551447868,
+            "speed_m_s": 1.3567977905273438,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "run": {
+            "clean_error_m": 0.12108558043837547,
+            "speed_m_s": 3.6301987746666216,
+            "clean_flight_s": 0.21666666666666667,
+            "fixed_upright": 13,
+            "heldout_upright": 14
+          },
+          "stalk": {
+            "clean_error_m": 0.09818955510854721,
+            "speed_m_s": 0.6839771962536432,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.1733625903725624,
+            "speed_m_s": 0.19016544470626318,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 14,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "804fe71c12ee437a19e56fef1931bab87a787df7f9074eb5d17b1040466a325a"
+      },
+      "640": {
+        "error_m": 0.08460020460188389,
+        "clean_pass": 64,
+        "jump_m": 0.548792427264656,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08357963745988589,
+        "clean_strike_f1": 0.5772678379347437,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.11750866895536691,
+        "fixed_strike_f1": 0.5260945709281961,
+        "fixed_hits": 176,
+        "fixed_eligible": 167,
+        "fixed_recovered": 164,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 58,
+        "heldout_slip_m_s": 0.11474162684345338,
+        "heldout_strike_f1": 0.48969258589511755,
+        "heldout_hits": 172,
+        "heldout_eligible": 143,
+        "heldout_recovered": 128,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 30.590578643480935,
+        "median_update_seconds": 2.131888747215271,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07335920631885529,
+            "speed_m_s": 1.3431035041809083,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.0913698710501194,
+            "speed_m_s": 3.6136179956896552,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.08258873969316483,
+            "speed_m_s": 0.6717924997596543,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09108300134539604,
+            "speed_m_s": 0.2524900972173455,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "32d219bbb220ed40652fdd107dff8a88a1e0d559941cc82ac4f3ea095e8bb133"
+      },
+      "1280": {
+        "error_m": 0.08177368342876434,
+        "clean_pass": 64,
+        "jump_m": 0.5881229098617651,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.1029925725673739,
+        "clean_strike_f1": 0.6747390396659708,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.1231031776034085,
+        "fixed_strike_f1": 0.5968992248062015,
+        "fixed_hits": 176,
+        "fixed_eligible": 168,
+        "fixed_recovered": 167,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.12892437374434695,
+        "heldout_strike_f1": 0.5469356089992242,
+        "heldout_hits": 176,
+        "heldout_eligible": 162,
+        "heldout_recovered": 153,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 52.75327021280925,
+        "median_update_seconds": 1.9747999906539917,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08065233007073402,
+            "speed_m_s": 1.337870407104492,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.08654464408755302,
+            "speed_m_s": 3.6176339511213635,
+            "clean_flight_s": 0.3,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.0764218121767044,
+            "speed_m_s": 0.6670328248967778,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08347594738006592,
+            "speed_m_s": 0.26335298345330055,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "6ca4d3247fb4636abfcc8e20f44882dcb402f72c16fbb1d8f3db4de2a4b65589"
+      }
+    },
+    "1": {
+      "160": {
+        "error_m": 0.29378375224769115,
+        "clean_pass": 4,
+        "jump_m": 0.19130408933806597,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.045773864316535476,
+        "clean_strike_f1": 0.6390675241157556,
+        "fixed_upright": 28,
+        "fixed_slip_m_s": 0.18320928747707693,
+        "fixed_strike_f1": 0.3605150214592275,
+        "fixed_hits": 165,
+        "fixed_eligible": 98,
+        "fixed_recovered": 54,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 33,
+        "heldout_slip_m_s": 0.1745243940634397,
+        "heldout_strike_f1": 0.3667262969588551,
+        "heldout_hits": 171,
+        "heldout_eligible": 106,
+        "heldout_recovered": 56,
+        "heldout_recovery_s": 0.2,
+        "learner_minutes": 7.957536089420318,
+        "median_update_seconds": 2.4500811100006104,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.27797435224056244,
+            "speed_m_s": 1.385368537902832,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 7,
+            "heldout_upright": 4
+          },
+          "run": {
+            "clean_error_m": 0.21616531908512115,
+            "speed_m_s": 3.659662049392174,
+            "clean_flight_s": 0.2,
+            "fixed_upright": 4,
+            "heldout_upright": 6
+          },
+          "stalk": {
+            "clean_error_m": 0.2142007276415825,
+            "speed_m_s": 0.6477545703630991,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 1,
+            "heldout_upright": 9
+          },
+          "jump": {
+            "clean_error_m": 0.46679461002349854,
+            "speed_m_s": -0.055422836475158,
+            "clean_flight_s": 0.5666666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          }
+        },
+        "checkpoint_sha256": "82f2dc09f0b4713af555664144d650f96bf540ccab9f14a790be43b4a312fd5f"
+      },
+      "320": {
+        "error_m": 0.10573946591466665,
+        "clean_pass": 64,
+        "jump_m": 0.501375020488557,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.04062191886035651,
+        "clean_strike_f1": 0.7077519379844961,
+        "fixed_upright": 61,
+        "fixed_slip_m_s": 0.07570211023199386,
+        "fixed_strike_f1": 0.4700425202937766,
+        "fixed_hits": 176,
+        "fixed_eligible": 161,
+        "fixed_recovered": 150,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 56,
+        "heldout_slip_m_s": 0.07018388632066178,
+        "heldout_strike_f1": 0.4654631083202512,
+        "heldout_hits": 172,
+        "heldout_eligible": 140,
+        "heldout_recovered": 112,
+        "heldout_recovery_s": 0.1,
+        "learner_minutes": 14.692809136708577,
+        "median_update_seconds": 2.455340027809143,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.08806099742650986,
+            "speed_m_s": 1.3540260314941406,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 14
+          },
+          "run": {
+            "clean_error_m": 0.13132376968860626,
+            "speed_m_s": 3.631882174261685,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 13,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.10045163705945015,
+            "speed_m_s": 0.6820821020887305,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.10312145948410034,
+            "speed_m_s": 0.2750413873222437,
+            "clean_flight_s": 0.6166666666666667,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "1d24ed399ba5a4fccbe80dcc10edd3e383a594d07458f8ca3f66af4ed5c2b28d"
+      },
+      "640": {
+        "error_m": 0.08974101766943932,
+        "clean_pass": 64,
+        "jump_m": 0.5944275231684256,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.09662437785835737,
+        "clean_strike_f1": 0.6977811782708493,
+        "fixed_upright": 63,
+        "fixed_slip_m_s": 0.11503334553498978,
+        "fixed_strike_f1": 0.6019918849133161,
+        "fixed_hits": 176,
+        "fixed_eligible": 168,
+        "fixed_recovered": 161,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 61,
+        "heldout_slip_m_s": 0.11553348802086756,
+        "heldout_strike_f1": 0.5792023853894894,
+        "heldout_hits": 175,
+        "heldout_eligible": 153,
+        "heldout_recovered": 134,
+        "heldout_recovery_s": 0.06666666666666667,
+        "learner_minutes": 28.402517815430958,
+        "median_update_seconds": 2.52162766456604,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07732715085148811,
+            "speed_m_s": 1.3459156036376951,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.0976913534104824,
+            "speed_m_s": 3.6207896265490302,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 13
+          },
+          "stalk": {
+            "clean_error_m": 0.08866456151008606,
+            "speed_m_s": 0.6735263093147871,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09528100490570068,
+            "speed_m_s": 0.2588962169175737,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          }
+        },
+        "checkpoint_sha256": "37de67646b7e680943e8ca2613e959608edc0050bdd364d23b0db4a55db1aa82"
+      },
+      "1280": {
+        "error_m": 0.08327193465083838,
+        "clean_pass": 64,
+        "jump_m": 0.5829621361529985,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.08164227805818254,
+        "clean_strike_f1": 0.6841257050765511,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.11612276998652976,
+        "fixed_strike_f1": 0.5838323353293413,
+        "fixed_hits": 176,
+        "fixed_eligible": 170,
+        "fixed_recovered": 167,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 63,
+        "heldout_slip_m_s": 0.11765213948852984,
+        "heldout_strike_f1": 0.5822975517890772,
+        "heldout_hits": 176,
+        "heldout_eligible": 160,
+        "heldout_recovered": 148,
+        "heldout_recovery_s": 0.03333333333333333,
+        "learner_minutes": 50.71146941979726,
+        "median_update_seconds": 2.035589098930359,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0822819136083126,
+            "speed_m_s": 1.3382798194885255,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.08211983740329742,
+            "speed_m_s": 3.615133351293103,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "stalk": {
+            "clean_error_m": 0.0773807168006897,
+            "speed_m_s": 0.6677301436508257,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09130527079105377,
+            "speed_m_s": 0.25752035419592695,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "2859221f7a3f490aff5e6c0ce1338b7c1ffac8562c39b01119682b416dd948ef"
+      }
+    },
+    "2": {
+      "160": {
+        "error_m": 0.26196469366550446,
+        "clean_pass": 16,
+        "jump_m": 0.17952312726701436,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.047368981024431475,
+        "clean_strike_f1": 0.8755760368663594,
+        "fixed_upright": 26,
+        "fixed_slip_m_s": 0.150754132996338,
+        "fixed_strike_f1": 0.3806359753203607,
+        "fixed_hits": 155,
+        "fixed_eligible": 103,
+        "fixed_recovered": 57,
+        "fixed_recovery_s": 0.13333333333333333,
+        "heldout_upright": 36,
+        "heldout_slip_m_s": 0.1648638821162321,
+        "heldout_strike_f1": 0.42257336343115126,
+        "heldout_hits": 161,
+        "heldout_eligible": 115,
+        "heldout_recovered": 58,
+        "heldout_recovery_s": 0.21666666666666667,
+        "learner_minutes": 7.480481747786204,
+        "median_update_seconds": 2.4035052061080933,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.23337050527334213,
+            "speed_m_s": 1.405077266693115,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 5,
+            "heldout_upright": 6
+          },
+          "run": {
+            "clean_error_m": 0.17880012094974518,
+            "speed_m_s": 3.6451116101495153,
+            "clean_flight_s": 0.3333333333333333,
+            "fixed_upright": 5,
+            "heldout_upright": 7
+          },
+          "stalk": {
+            "clean_error_m": 0.20920518785715103,
+            "speed_m_s": 0.7100768410480084,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 9,
+            "heldout_upright": 11
+          },
+          "jump": {
+            "clean_error_m": 0.4264829605817795,
+            "speed_m_s": -0.002715721558988764,
+            "clean_flight_s": 0.36666666666666664,
+            "fixed_upright": 7,
+            "heldout_upright": 12
+          }
+        },
+        "checkpoint_sha256": "2a7a9971a042c34d8d7206d23ee61a1e07ac7ffaa0e401d6396c511ca587f946"
+      },
+      "320": {
+        "error_m": 0.1070359218865633,
+        "clean_pass": 64,
+        "jump_m": 0.46292004922950886,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.06278504365666204,
+        "clean_strike_f1": 0.674565560821485,
+        "fixed_upright": 59,
+        "fixed_slip_m_s": 0.08430225773715977,
+        "fixed_strike_f1": 0.5142170604725671,
+        "fixed_hits": 173,
+        "fixed_eligible": 157,
+        "fixed_recovered": 147,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 53,
+        "heldout_slip_m_s": 0.10455513734201456,
+        "heldout_strike_f1": 0.5150421179302046,
+        "heldout_hits": 173,
+        "heldout_eligible": 137,
+        "heldout_recovered": 104,
+        "heldout_recovery_s": 0.13333333333333333,
+        "learner_minutes": 14.097106206417084,
+        "median_update_seconds": 2.41373872756958,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0795418843626976,
+            "speed_m_s": 1.3474685668945312,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.13913125544786453,
+            "speed_m_s": 3.6318979592158875,
+            "clean_flight_s": 0.1,
+            "fixed_upright": 11,
+            "heldout_upright": 12
+          },
+          "stalk": {
+            "clean_error_m": 0.09524053707718849,
+            "speed_m_s": 0.6806661180881639,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.11423001065850258,
+            "speed_m_s": 0.27853376409980685,
+            "clean_flight_s": 0.6666666666666666,
+            "fixed_upright": 16,
+            "heldout_upright": 9
+          }
+        },
+        "checkpoint_sha256": "b6902faa919a6833737bbda0fe60b8a50161c5f4b07df5278e23bb281a209a5b"
+      },
+      "640": {
+        "error_m": 0.08535697497427464,
+        "clean_pass": 64,
+        "jump_m": 0.5271521722880341,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.11071110623855068,
+        "clean_strike_f1": 0.6297397769516728,
+        "fixed_upright": 63,
+        "fixed_slip_m_s": 0.11735024988727605,
+        "fixed_strike_f1": 0.5747544561658785,
+        "fixed_hits": 176,
+        "fixed_eligible": 171,
+        "fixed_recovered": 169,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 59,
+        "heldout_slip_m_s": 0.11635586319055691,
+        "heldout_strike_f1": 0.5293255131964809,
+        "heldout_hits": 175,
+        "heldout_eligible": 151,
+        "heldout_recovered": 130,
+        "heldout_recovery_s": 0.05,
+        "learner_minutes": 27.36047208706538,
+        "median_update_seconds": 2.412818431854248,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.07548921927809715,
+            "speed_m_s": 1.3447989463806151,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10157440602779388,
+            "speed_m_s": 3.619755712048761,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 15,
+            "heldout_upright": 14
+          },
+          "stalk": {
+            "clean_error_m": 0.07797002792358398,
+            "speed_m_s": 0.6762764490947821,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.08639424666762352,
+            "speed_m_s": 0.2631909659739291,
+            "clean_flight_s": 0.5333333333333333,
+            "fixed_upright": 16,
+            "heldout_upright": 13
+          }
+        },
+        "checkpoint_sha256": "f3f8a693c6b4bc48ff8e2104a59a6f31709531a3dd32c21386b6f8fa5aa7758e"
+      },
+      "1280": {
+        "error_m": 0.08897035103291273,
+        "clean_pass": 64,
+        "jump_m": 0.6500299029913847,
+        "clean_upright": 64,
+        "clean_slip_m_s": 0.12028139823106257,
+        "clean_strike_f1": 0.6329211746522411,
+        "fixed_upright": 64,
+        "fixed_slip_m_s": 0.14155277005630998,
+        "fixed_strike_f1": 0.5938767982294356,
+        "fixed_hits": 176,
+        "fixed_eligible": 168,
+        "fixed_recovered": 168,
+        "fixed_recovery_s": 0.0,
+        "heldout_upright": 62,
+        "heldout_slip_m_s": 0.15449072204626157,
+        "heldout_strike_f1": 0.5934475055845123,
+        "heldout_hits": 176,
+        "heldout_eligible": 155,
+        "heldout_recovered": 150,
+        "heldout_recovery_s": 0.03333333333333333,
+        "learner_minutes": 49.05576881170273,
+        "median_update_seconds": 1.9731366634368896,
+        "actions": {
+          "walk": {
+            "clean_error_m": 0.0719098150730133,
+            "speed_m_s": 1.3441961288452147,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "run": {
+            "clean_error_m": 0.10917414724826813,
+            "speed_m_s": 3.6253031368913327,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          },
+          "stalk": {
+            "clean_error_m": 0.07879312336444855,
+            "speed_m_s": 0.6757386360761415,
+            "clean_flight_s": 0.0,
+            "fixed_upright": 16,
+            "heldout_upright": 16
+          },
+          "jump": {
+            "clean_error_m": 0.09600431844592094,
+            "speed_m_s": 0.2658346797643083,
+            "clean_flight_s": 0.5,
+            "fixed_upright": 16,
+            "heldout_upright": 15
+          }
+        },
+        "checkpoint_sha256": "b42f66d5eb5dfb7bf1d492b0284405da4f41ac9b73526f54db89ae3ff0607833"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Local simulator output and optimizer runs
+.ruff_cache/
+output/
+*.log
+*.lock.tmp
+results/*
+!results/classic/
+results/classic/*
+!results/classic/last.ckpt
+!results/classic/config.yaml
+!results/classic/experiment_config.py
+!results/classic/resolved_configs*
+!results/classic/env_*.ckpt
+reports/**/*.npz
+reports/**/*.npy

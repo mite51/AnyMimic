@@ -1,0 +1,4 @@
+take,paw,arm_min,feet,front_x,side,side_near,front,front_x_raw,side_raw,fronts_fixed,gap_px,pop,swap_suspect,slide_cm,plants,speed_m_s,numbers
+angry_run_s47,0.95,,ankle_L:0.93 ankle_R:0.97,3.21,15.67,12.43,11.59,3.21,18.13,0,9.1,1.4,0,,0,1.69,fail
+threat_display,,,ankle_L:- ankle_R:-,1.09,4.76,3.58,2.8,1.09,9.01,0,3.1,4.4,0,0.031,8,0.0,PASS
+walk_s31,0.98,,ankle_L:0.98 ankle_R:0.99,0.89,3.58,2.5,2.99,0.89,4.5,0,3.8,2.3,0,0.144,19,1.64,PASS

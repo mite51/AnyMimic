@@ -1,0 +1,18 @@
+{
+  "walk": {
+    "file": "walk.npz",
+    "trial": 0
+  },
+  "run": {
+    "file": "run.npz",
+    "trial": 0
+  },
+  "stalk": {
+    "file": "stalk.npz",
+    "trial": 0
+  },
+  "jump": {
+    "file": "jump.npz",
+    "trial": 0
+  }
+}

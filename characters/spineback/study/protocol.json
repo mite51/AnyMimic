@@ -1,0 +1,14 @@
+{
+  "conditions": ["anymove-clean","anymove-drops","default-clean","default-drops","v5-clean","v5-drops","v5-off-clean","v5-off-drops"],
+  "seeds": [0,1,2],
+  "milestones": [160,320,640],
+  "optional_matched_endpoint": 1280,
+  "environments": 1024,
+  "control_steps_per_iteration": 32,
+  "training": "Four original native motions, original per-controller hyperparameters, same sampling weights and matched from-scratch or true-resume budgets.",
+  "mask": "Freeze eight pre-normalization load channels 15 through 22 to their pretrained means in the shared reflex. Preserve the other 38 channels, main-brain and critic load observations, whole-body rewards, reflex weights and physical body masses.",
+  "decision": "Extend all conditions when at least two of three seeds of any one condition improve on the SAME metric from 320 to 640. Either the equal-action mean of median full-clip clean mean-link errors decreases by at least 10 percent, or fixed-panel upright count increases by 4 of 64. Separately flag rank changes for interpretation. Held-out outcomes and training rewards do not enter the decision.",
+  "inference": "16 starts per action in each of three conditions. Clean run for full clip. Original fixed drops and novel pre-generated timing and lateral offsets. Score fixed-drop posture at frame 150 or jump clip end. Also score full action and recovery. No mid-clip reset.",
+  "recovery": "After a verified pre-ground character hit, count stable tracking when upright, mean pelvis-relative link error below 0.20 m and horizontal root velocity error below 0.65 m/s for 6 consecutive frames. Censor at next scheduled release or clip end.",
+  "time_to_quality": "First sampled checkpoint with at least 48/64 clean trials inside 0.5 m maximum link error throughout and at least 32/64 fixed-drop upright finishes."
+}
