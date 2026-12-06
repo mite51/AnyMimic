@@ -2,7 +2,7 @@
 
 [Back to AnyMimic](../README.md)
 
-The tables cover the 24 Spineback training runs. Videos, per-seed measurements and the trained v5 inference example are included in the repository. References to the offline archive describe the separate full training package.
+The main comparison tables cover the 24 Spineback training runs. A separate [SuperMimic time-budget study](#supermimic-at-the-same-training-time) adds a full-size controller trained for up to 41.2 minutes; the original installation pilot is retained below it. Videos, per-seed measurements and the trained v5 inference example are included in the repository. References to the offline archive describe the separate full training package.
 
 ## Character archive
 
@@ -66,6 +66,114 @@ The supplied concept became a four-metre Meshy quadruped. Its 27-body rig weighs
 
 The comparison asks two questions. Which complete recipe reproduces the motions and recovers from disturbances within a given budget? Within v5, does feeding live local loads into the shared reflex improve performance when the main brain still receives the same whole-body load information?
 
+## SuperMimic at the same training time
+
+**At 41.2 minutes, the current Spineback port finished upright in 54/64 trials and passed 0/64 continuous tracking trials.** Walking improved to 0.98 m/s with 16/16 upright finishes. Run, stalk and jump still missed their references. The existing AnyMimic residual, ProtoMotions Mimic and Mini-Brain v5 recipes passed 64/64 at their final budgets.
+
+[Watch all four controllers with the half-size reference in the middle](anymimic/all-controllers-comparison.mp4). The 22-second collision-rig reel shows seed 0, trial 0, across walk, run, stalk and jump at real time. Baseline panels use their existing 1,280-update checkpoints. The four controller panels surround a centered reference at half their width and height, without overlap. Labels show their actual per-run training times: 37.52 minutes for AnyMimic residual, 35.63 for Mimic, 41.33 for v5 and 41.20 for SuperMimic. Each camera follows its own pelvis; the forward-travel counters start at zero independently. Tables below use all 16 starts per motion.
+
+### Fixed training budgets
+
+A fresh full-size SuperMimic run on the RTX 5090 saved checkpoints at the original clean single-seed pilot times (5.18 and 5.77 minutes), then at the reported three-seed mean final times (36.9 minutes for Mimic and 41.2 for v5). Checkpoints were fixed before evaluation, with no selection by score. The final synchronized training time was 2,472.11 seconds, 0.11 seconds above the requested budget.
+
+| SuperMimic training (min) | Real transitions | Tracking pass | Finished upright | Error (m) |
+| --- | --- | --- | --- | --- |
+| 5.18 | 604,160 | 0/64 | 7/64 | 4.325 |
+| 5.77 | 674,816 | 0/64 | 10/64 | 4.499 |
+| 36.90 | 4,340,736 | 0/64 | 54/64 | 3.431 |
+| 41.20 | 4,822,016 | 0/64 | 54/64 | 3.185 |
+
+Error here matches the original study's aggregation: the median per-trial mean world-space link error for each action, averaged equally over the four actions. A tracking pass requires every link to remain within 0.5 m throughout. Upright means final pelvis height above 0.85 m and tilt below 60°. Upright finishes can include substantial path and pose errors.
+
+| Recipe at its reported final budget | Training (min) | Training seeds | Tracking / 64 | Error (m) |
+| --- | --- | --- | --- | --- |
+| AnyMimic residual · clean | 36.85 | 3 | 64.0 | 0.089 |
+| ProtoMotions Mimic · clean | 36.90 | 3 | 64.0 | 0.092 |
+| SuperMimic · clean port | 36.90 | 1 | 0 | 3.431 |
+| Mini-Brain v5 · live loads · clean | 41.17 | 3 | 64.0 | 0.074 |
+| SuperMimic · clean port | 41.20 | 1 | 0 | 3.185 |
+
+The baseline rows average three independently trained seeds; SuperMimic is one training seed. This extension compares elapsed training budgets for complete recipes. It is separate from the original 24-run study.
+
+### What the final SuperMimic policy does
+
+| Action | Upright | Tracking pass | Error (m) | Speed (m/s) | All-paw clearance (m) |
+| --- | --- | --- | --- | --- | --- |
+| Walk | 16/16 | 0/16 | 1.455 | 0.98 | 0.043 |
+| Run | 10/16 | 0/16 | 8.473 | 0.40 | 0.287 |
+| Stalk | 14/16 | 0/16 | 1.984 | 0.07 | 0.226 |
+| Jump | 14/16 | 0/16 | 0.827 | — | 0.151 |
+
+Speed is signed travel along the authored forward axis divided by rollout duration. Clearance is the median peak height of the lowest point on any paw collider. Large clearance can come from an uncontrolled launch; it does not establish a successful authored jump. All rollouts continue after a fall without resets.
+
+Walking improved between 36.9 and 41.2 minutes: median speed rose from 0.83 to 0.98 m/s and error fell from 1.941 to 1.455 m. Overall upright finishes remained 54/64. At the final checkpoint, the run reached only 0.40 m/s and the stalk 0.07 m/s. The jump's all-paw clearance was 0.15 m. These are partial behaviors, with substantial tracking error remaining.
+
+A separate replay loaded the packaged weights and bundled motion files, again passing 0/64 tracking trials. It finished upright in 55/64 rather than 54/64; one running trial changed outcome. Policy actions are deterministic, but this GPU simulation was not bit-for-bit repeatable. The tables retain the first full evaluation panel; the repeat is included in the measurements.
+
+### Training recipe and limits
+
+The actor and learned dynamics started fresh. Dynamics used three 2,048-unit hidden layers; the actor used the upstream 2,048/1,024/512/256 widths and 32-dimensional latent. Training used 1,024 environments, eight-step world-model and 32-step policy horizons, return-based reset sampling and replay ratio 16. World-model and policy batches were both 256. This is a different recipe from the small 128-unit, short-horizon installation pilot below, so changes relative to that pilot cannot be assigned solely to time.
+
+Timing covers CUDA-synchronized collection and learner cycles, including learner warm-up and CUDA graph capture. Environment/model setup, checkpoint I/O and evaluation are excluded. PyTorch compilation was disabled. The final run collected 4,822,016 real transitions; each 1,280-update PPO baseline collected 41,943,040. SuperMimic also performs replay and imagined rollouts, so real transition counts do not describe all of its optimization work.
+
+![Real episode duration and learned dynamics loss against elapsed SuperMimic training time](anymimic/supermimic-learning.png)
+
+These are training signals, with the recent mean taken over the last 100 ended episodes. Episode duration also depends on the changing reset distribution and clip boundaries. They do not replace the full-rollout measurements.
+
+The saved world model was also tested one step ahead under the actor's actual actions. Across the four motions, final root-position RMSE was 1.0–4.0 cm and joint-position RMSE was 0.020–0.038 radians. Long-horizon prediction accuracy remains untested. These checks do not identify the cause of the tracking failures.
+
+The port preserves the 27-body rig, 78 joints, mass, inertia, calibrated gains/effort limits and 120/30 Hz physics/control rates. Simulator, rewards, randomization, sampling and action scaling differ from the PPO recipes. The builtin MuJoCo position actuators do not enforce the original drive velocity caps. Training logged 87 line-search iteration-limit warnings, retained in the full log. The result applies to this port and configuration; additional seeds, port validation and disturbance tests are needed for broader conclusions.
+
+Evaluation used the original study's 201 walk, 175 run, 194 stalk and 90 jump control steps. Starts span the same first 0.4 seconds of gaits or 0.1 seconds of jump, rounded to the native 30 Hz grid; some starts repeat. Test friction, centers of mass and encoder offsets are nominal. This extension covers clean tracking; sphere-impact results for SuperMimic are not included.
+
+### Watch and reproduce
+
+Individual reference-versus-SuperMimic replays: [5.18 minutes](anymimic/supermimic-05.180min.mp4) · [5.77 minutes](anymimic/supermimic-05.770min.mp4) · [36.9 minutes](anymimic/supermimic-36.900min.mp4) · [41.2 minutes](anymimic/supermimic-41.200min.mp4).
+
+The final model includes converted reference clips, so a fresh SuperMimic replay does not require Isaac Lab or a ProtoMotions installation. From `characters/spineback`, with `uv` installed:
+
+```bash
+./run supermimic setup
+./run supermimic score --run pretrained/supermimic-clean \
+  --checkpoint pretrained/supermimic-clean --horizon study \
+  --output ../../runs/supermimic/replay
+```
+
+Run `./run supermimic timed` for a fresh experiment with all four fixed budgets. The packaged actor and world model are inference weights; optimizer/replay resume is not implemented.
+
+[Full measurements and checkpoint hashes](../characters/spineback/reports/supermimic/time-budget.json) · [Portable replay check](../characters/spineback/reports/supermimic/portable-check.json) · [Training metrics](../characters/spineback/reports/supermimic/time-budget-metrics.jsonl) · [Full training log](../characters/spineback/reports/supermimic/time-budget-training.txt) · [Fixed protocol](../characters/spineback/supermimic_adapter/time-budget-protocol.json) · [Setup guide](../characters/spineback/supermimic_adapter/README.md) · [Trained actor](../characters/spineback/pretrained/supermimic-clean/actor.pt) · [World model](../characters/spineback/pretrained/supermimic-clean/world_model.pt) · [Inference config](../characters/spineback/pretrained/supermimic-clean/run.json)
+
+## SuperMimic controller pilot
+
+[Watch the reference-versus-pilot replay](anymimic/supermimic-pilot.mp4). The 22-second collision-rig reel shows phase-zero trial 0 for walk, run, stalk and jump at real time. Reference is left and measured physics is right; each camera follows its own pelvis. This is one of the 16 scored starts per motion.
+
+**The integration trains and reloads, but the small pilot did not learn usable motion.** On December 6, 2026, we added the [official SuperMimic learner](https://github.com/HybridRobotics/supermimic) as a separate Spineback controller. Its actor learns through a differentiable world model in MuJoCo-Warp/mjlab. This is a separate training route from the Isaac Lab PPO recipes above.
+
+The adapter reuses all four native clips, the 27-body, 78-hinge rig, mass distribution, inertias and calibrated drive gains/effort limits. Physics runs at 120 Hz and control at 30 Hz. All 712 exported frames passed both the original MuJoCo position check (maximum discrepancy 0.0037 mm) and the official differentiable kinematics check (0.0018 mm). Every actuator's stiffness, damping, effort limit and armature matched the calibration.
+
+The 12-step installation test updated actor and dynamics weights and reloaded the saved actor. The longer pilot used seed 0, 64 environments, 640 collected control steps and **40,960 transitions**, with two 128-unit hidden layers in the actor and dynamics, a two-step world-model horizon and a four-step policy horizon. Training plus checkpoint verification took 67.9 seconds on the RTX 5090, excluding environment setup. Both networks changed weights, all parameters remained finite, and the saved weights reloaded. PyTorch compilation was disabled after the compiled startup proved too slow for the initial check.
+
+| Action | Finished upright | Continuous tracking pass | Mean link error (m) |
+| --- | --- | --- | --- |
+| Walk | 6/16 | 0/16 | 4.386 |
+| Run | 1/16 | 0/16 | 8.560 |
+| Stalk | 6/16 | 0/16 | 2.387 |
+| Jump | 4/16 | 0/16 | 1.576 |
+
+These are complete replays of the saved actor with deterministic actions, evaluation seed 0 and nominal rig properties, without fall resets. The 16 starts per motion span the first 0.4 seconds of each gait or 0.1 seconds of jump, rounded to the 30 Hz reference grid; some starts repeat. Each trial stops before the motion loader's clip-boundary reset. Upright means final pelvis height above 0.85 m and tilt below 60°. A tracking pass requires every link to remain within 0.5 m throughout. Error is the mean world-space link distance across frames and starts. Upright finishes alone do not establish successful locomotion.
+
+**This is a feasibility result, not a controller ranking.** The earlier 160-update PPO pilot used 128 times as many transitions. SuperMimic also uses a different simulator, upstream action scaling, frame-uniform sampling rather than the PPO clip weights, domain randomization and different rewards. Its builtin position actuators do not enforce the original drive velocity caps. No sphere-impact trial or convergence claim is included. The time-budget extension above follows this pilot with longer training; additional seeds and simulator/recipe validation remain open.
+
+From `characters/spineback`, use `./run supermimic setup`, `./run supermimic export` and `./run supermimic check`. The included pilot can be replayed with:
+
+```bash
+./run supermimic score --run pretrained/supermimic-pilot \
+  --checkpoint pretrained/supermimic-pilot \
+  --output ../../runs/supermimic/portable-score
+```
+
+[Setup and training commands](../characters/spineback/supermimic_adapter/README.md) · [Pinned runtime](../characters/spineback/supermimic_adapter/runtime.lock) · [Validation, training and replay measurements](../characters/spineback/reports/supermimic/pilot.json) · [Training log](../characters/spineback/reports/supermimic/training.txt) · [Pilot inference weights and configuration](../characters/spineback/pretrained/supermimic-pilot/)
+
 ## Long-budget training study
 
 At 1,280 updates, v5 · live loads · clean had the lowest average clean tracking error (0.074 m). v5 · masked loads · drops had the most upright finishes under held-out drops (62.7/64 averaged over the three training seeds).
@@ -116,9 +224,9 @@ Each final checkpoint represents 41,943,040 environment transitions. Across the 
 
 Rows average three independent training seeds. Within a seed, clean error averages the four action medians of per-trial mean world-space link error. A clean tracking pass requires every link to stay within 0.5 m throughout. Upright requires pelvis height above 0.85 m and tilt below 60° at the common panel horizon. Upright finishes can include missed motion targets.
 
-![Clean tracking error, fixed and held-out balance, and jump clearance against training updates](anymimic/study-curves.png)
+![Clean tracking error, fixed and held-out balance, and jump clearance against elapsed training time, including SuperMimic](anymimic/study-curves.png)
 
-Solid lines use drop training, dashed lines use clean training. Each point averages the same three seeds, weighted equally.
+Solid lines use drop training; dashed lines use clean training. PPO points average three seeds; SuperMimic uses seed 0. Checkpoints share an elapsed-training-time axis, with logarithmic link error. SuperMimic has no drop-test measurements. Its early clearance includes uncontrolled launches, not successful tracked jumps. [Chart data](anymimic/study-curves.json).
 
 ### Do local loads help the shared reflex?
 

@@ -159,29 +159,16 @@ def evaluate_fixed_policies(results, epoch):
 
 
 def figures(results, epochs):
-    fig, ax = plt.subplots(2, 2, figsize=(12, 7), constrained_layout=True)
-    colors = ["#17685a", "#c48a12", "#3268a5", "#a14673"]
-    for c in CONDITIONS:
-        model, regime = c.rsplit("-", 1)
-        style = "-" if regime == "drops" else "--"
-        color = colors[list(LABELS).index(model)]
-        for pane, k, title in zip(
-            ax.flat,
-            ("error_m", "fixed_upright", "heldout_upright", "jump_m"),
-            (
-                "Clean mean link error (m)",
-                "Upright under fixed drops / 64",
-                "Upright under novel drops / 64",
-                "Unperturbed jump clearance (m)",
-            ),
-        ):
-            y = [np.mean(vals(results, c, e, k)) for e in epochs]
-            pane.plot(epochs, y, marker="o", ls=style, color=color, label=label(c))
-            pane.set(title=title, xlabel="PPO iteration", xticks=epochs)
-            pane.grid(axis="y", alpha=0.2)
-    ax[0, 0].legend(fontsize=7, ncol=2)
-    fig.savefig(REPORT / "media/study-curves.png", dpi=145)
-    plt.close(fig)
+    from study.curves import chart_data, render
+
+    path = Path("reports/supermimic/time-budget.json")
+    supermimic = json.loads(path.read_text()) if path.exists() else None
+    data = chart_data(results, epochs, supermimic)
+    target = REPORT / "media/study-curves.png"
+    render(data, target)
+    canonical = Path("../../docs/anymimic/study-curves.png")
+    canonical.write_bytes(target.read_bytes())
+    canonical.with_suffix(".json").write_bytes(target.with_suffix(".json").read_bytes())
 
 
 def write_results(results, epochs, gate):
@@ -251,7 +238,7 @@ def write_results(results, epochs, gate):
         ]
     parts += [
         '<p class="note">Rows average three independent training seeds. Within a seed, clean error averages the four action medians of per-trial mean world-space link error. A clean tracking pass requires every link to stay within 0.5 m throughout. Upright requires pelvis height above 0.85 m and tilt below 60° at the common panel horizon. Upright finishes can include missed motion targets.</p>',
-        '<figure><img src="media/study-curves.png" alt="Clean tracking error, fixed and held-out balance, and jump clearance against training updates"><figcaption>Solid lines use drop training, dashed lines use clean training. Each point averages the same three seeds, weighted equally.</figcaption></figure>',
+        '<figure><img src="media/study-curves.png" alt="Clean tracking error, fixed and held-out balance, and jump clearance against elapsed training time, including SuperMimic"><figcaption>Solid lines use drop training; dashed lines use clean training. PPO points average three seeds; SuperMimic uses seed 0. Checkpoints share an elapsed-training-time axis, with logarithmic link error. SuperMimic has no drop-test measurements. Its early clearance includes uncontrolled launches, not successful tracked jumps.</figcaption></figure>',
         "<h3>Do local loads help the shared reflex?</h3>",
     ]
     for regime in ("clean", "drops"):

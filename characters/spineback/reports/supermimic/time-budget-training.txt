@@ -1,0 +1,501 @@
+/home/jwylie/Dev/anymove/runs/supermimic/upstream/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Setting seed: 0
+Warp 1.19.0 initialized:
+   CUDA Toolkit 13.4, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/jwylie/.cache/warp/1.19.0
+/home/jwylie/Dev/anymove/runs/supermimic/mjlab_research/src/mjlab/scene/scene.py:71: UserWarning: Entity 'robot' has non-default <option> fields (integrator, timestep) that will not be propagated by MjSpec.attach(). Use MujocoCfg instead.
+  self._add_entities()
+WARNING: Attach conflict when attaching 'spineback' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002 (default), child has 0.00416667, keeping parent value
+integrator: parent has 0 (default), child has 3, keeping parent value
+
+/home/jwylie/Dev/anymove/runs/supermimic/mjlab_research/src/mjlab/utils/spec.py:53: UserWarning: Attach conflict when attaching 'spineback' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002 (default), child has 0.00416667, keeping parent value
+integrator: parent has 0 (default), child has 3, keeping parent value
+  return spec.compile()
+Module mujoco_warp._src.smooth 368b5b3 load on device 'cuda:0' took 0.67 ms  (cached)
+Module _nxn_broadphase__locals__kernel_9b43d028 9b43d02 load on device 'cuda:0' took 0.31 ms  (cached)
+Module _nxn_broadphase__locals__kernel_9b43d028 8a73436 load on device 'cuda:0' took 0.24 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_400174be 400174b load on device 'cuda:0' took 0.40 ms  (cached)
+Module mujoco_warp._src.constraint 9feb269 load on device 'cuda:0' took 0.25 ms  (cached)
+Module _friction_dof__locals__kernel_7e779d29 7e779d2 load on device 'cuda:0' took 0.29 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_4a7dd5a3 4a7dd5a load on device 'cuda:0' took 0.28 ms  (cached)
+Module _efc_contact_init__locals__kernel_de8450d9 de8450d load on device 'cuda:0' took 0.27 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_5f4fcfa3 5f4fcfa load on device 'cuda:0' took 0.27 ms  (cached)
+Module _efc_contact_update__locals__kernel_4bc19592 4bc1959 load on device 'cuda:0' took 0.26 ms  (cached)
+Module _efc_nnz_overflow__locals__kernel_d038a7ab d038a7a load on device 'cuda:0' took 0.26 ms  (cached)
+Module _transmission__locals__kernel_dea7390e dea7390 load on device 'cuda:0' took 0.29 ms  (cached)
+Module mujoco_warp._src.forward 3460a44 load on device 'cuda:0' took 0.57 ms  (cached)
+Module mujoco_warp._src.passive f8d2cbe load on device 'cuda:0' took 0.39 ms  (cached)
+Module _qfrc_passive_kernel__locals__kernel_b4e42e33 b4e42e3 load on device 'cuda:0' took 0.28 ms  (cached)
+Module mujoco_warp._src.sensor 1d54d75 load on device 'cuda:0' took 0.41 ms  (cached)
+Module _qfrc_actuator__locals__kernel_cc8a1793 cc8a179 load on device 'cuda:0' took 0.26 ms  (cached)
+Module _qfrc_smooth__locals__kernel_4258d405 4258d40 load on device 'cuda:0' took 0.24 ms  (cached)
+Module _apply_ft_scatter__locals__kernel_7fdf9176 7fdf917 load on device 'cuda:0' took 0.25 ms  (cached)
+Module _qLD_acc__locals__kernel_2dad5e89 2dad5e8 load on device 'cuda:0' took 0.25 ms  (cached)
+Module _solve_LD_sparse_fused__locals__kernel_ba0cfb73 8b16547 load on device 'cuda:0' took 0.26 ms  (cached)
+Module _solve_init_dof__locals__kernel_bb27588a bb27588 load on device 'cuda:0' took 0.25 ms  (cached)
+Module mujoco_warp._src.solver 9038ac5 load on device 'cuda:0' took 0.51 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_cb126c99 cb126c9 load on device 'cuda:0' took 0.25 ms  (cached)
+Module mul_m_kernel__locals___mul_m_9ad4deba 9ad4deb load on device 'cuda:0' took 0.25 ms  (cached)
+Module _update_constraint_efc__locals__kernel_c81c55ec c81c55e load on device 'cuda:0' took 0.26 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_6aed0c06 6aed0c0 load on device 'cuda:0' took 0.27 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_ac53feb7 ac53feb load on device 'cuda:0' took 0.25 ms  (cached)
+Module _update_gradient_grad__locals__kernel_6b3af6f7 6b3af6f load on device 'cuda:0' took 0.25 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_2449c1fe 2449c1f load on device 'cuda:0' took 0.27 ms  (cached)
+Module _JTDACJ_sparse__locals__kernel_eeee9e0d eeee9e0 load on device 'cuda:0' took 0.27 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_c750fc41 dbbe324 load on device 'cuda:0' took 44.86 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_53e1a58c 53e1a58 load on device 'cuda:0' took 0.38 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_b3f62e43 bf31875 load on device 'cuda:0' took 0.42 ms  (cached)
+Module _update_constraint_efc__locals__kernel_00702e1f 00702e1 load on device 'cuda:0' took 0.29 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_d748dfc6 d748dfc load on device 'cuda:0' took 0.27 ms  (cached)
+Module _update_gradient_grad__locals__kernel_1403d5a7 1403d5a load on device 'cuda:0' took 0.36 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_363025d8 363025d load on device 'cuda:0' took 0.28 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_125f2302 39205ce load on device 'cuda:0' took 52.60 ms  (cached)
+Module _solve_done__locals__kernel_3c8d4e70 3c8d4e7 load on device 'cuda:0' took 0.52 ms  (cached)
+Module mujoco_warp._src.derivative ec9c82d load on device 'cuda:0' took 0.44 ms  (cached)
+Module _qderiv_actuator_passive_actuation_sparse__locals__kernel_5819db2b 5819db2 load on device 'cuda:0' took 0.29 ms  (cached)
+Module _next_time_builder__locals___next_time_362dd14b 362dd14 load on device 'cuda:0' took 0.29 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_fa66aaf1 fa66aaf load on device 'cuda:0' took 0.30 ms  (cached)
+Module reset_data__locals__reset_M_a63080fa a63080f load on device 'cuda:0' took 0.26 ms  (cached)
+Module reset_data__locals__reset_mocap_3106e936 3106e93 load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_contact_960ffeb8 960ffeb load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_sleep_f1d78fb1 f1d78fb load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_nworld_95181980 9518198 load on device 'cuda:0' took 0.25 ms  (cached)
+
++-----------------------------------------------+
+|                Base Environment               |
++------------------------+----------------------+
+| Property               | Value                |
++------------------------+----------------------+
+| Number of environments | 1024                 |
+| Environment device     | cuda:0               |
+| Environment seed       | 0                    |
+| Physics step-size      | 0.008333333333333333 |
+| Environment step-size  | 0.03333333333333333  |
++------------------------+----------------------+
+
+[INFO] <EventManager> contains 1 active terms.
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-----------+---------------------------+
+|   Index   | Name                      |
++-----------+---------------------------+
+|     0     | base_com                  |
+|     1     | encoder_bias              |
+|     2     | foot_friction             |
++-----------+---------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | body_ipos           |
+|   1   | tendon_length0      |
+|   2   | eq_data             |
+|   3   | cam_pos0            |
+|   4   | cam_poscom0         |
+|   5   | cam_mat0            |
+|   6   | light_pos0          |
+|   7   | light_poscom0       |
+|   8   | light_dir0          |
+|   9   | dof_invweight0      |
+|   10  | body_invweight0     |
+|   11  | tendon_invweight0   |
+|   12  | actuator_acc0       |
+|   13  | geom_friction       |
++-------+---------------------+
+
+Module repeat_array_kernel_bf2974d2 5bebf3d load on device 'cuda:0' took 0.39 ms  (cached)
+Module repeat_array_kernel_bf2974d2 ce66a27 load on device 'cuda:0' took 0.31 ms  (cached)
+Module repeat_array_kernel_bf2974d2 7df1082 load on device 'cuda:0' took 0.32 ms  (cached)
+[INFO] <CommandManager> contains 1 active terms.
++--------------------------------+
+|      Active Command Terms      |
++-------+--------+---------------+
+| Index | Name   |      Type     |
++-------+--------+---------------+
+|   0   | motion | MotionCommand |
++-------+--------+---------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 78) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          78 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 4 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (240,)) |
++-----------+----------------------------------+-------------+
+|   Index   | Name                             |    Shape    |
++-----------+----------------------------------+-------------+
+|     0     | projected_gravity                |     (3,)    |
+|     1     | base_ang_vel                     |     (3,)    |
+|     2     | joint_pos                        |    (78,)    |
+|     3     | joint_vel                        |    (78,)    |
+|     4     | actions                          |    (78,)    |
++-----------+----------------------------------+-------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (648,)) |
++----------+-----------------------------------+--------------+
+|  Index   | Name                              |    Shape     |
++----------+-----------------------------------+--------------+
+|    0     | command                           |    (156,)    |
+|    1     | motion_anchor_pos_b               |     (3,)     |
+|    2     | motion_anchor_ori_b               |     (6,)     |
+|    3     | body_pos                          |    (81,)     |
+|    4     | body_ori                          |    (162,)    |
+|    5     | base_lin_vel                      |     (3,)     |
+|    6     | base_ang_vel                      |     (3,)     |
+|    7     | joint_pos                         |    (78,)     |
+|    8     | joint_vel                         |    (78,)     |
+|    9     | actions                           |    (78,)     |
++----------+-----------------------------------+--------------+
++-----------------------------------------------------------------+
+| Active Observation Terms in Group: 'full_state' (shape: (169,)) |
++--------------+---------------------------------+----------------+
+|    Index     | Name                            |     Shape      |
++--------------+---------------------------------+----------------+
+|      0       | root_pos                        |      (3,)      |
+|      1       | root_ori                        |      (4,)      |
+|      2       | joint_pos                       |     (78,)      |
+|      3       | root_lin_vel                    |      (3,)      |
+|      4       | root_ang_vel                    |      (3,)      |
+|      5       | joint_vel                       |     (78,)      |
++--------------+---------------------------------+----------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'goal' (shape: (1650,)) |
++----------+---------------------------------+---------------+
+|  Index   | Name                            |     Shape     |
++----------+---------------------------------+---------------+
+|    0     | command                         |    (1560,)    |
+|    1     | motion_anchor_pos_b             |     (30,)     |
+|    2     | motion_anchor_ori_b             |     (60,)     |
++----------+---------------------------------+---------------+
+
+[INFO] <TerminationManager> contains 4 active terms.
++-------------------------------+
+|    Active Termination Terms   |
++-------+------------+----------+
+| Index | Name       | Time Out |
++-------+------------+----------+
+|   0   | time_out   |   True   |
+|   1   | motion_end |   True   |
+|   2   | anchor_pos |  False   |
+|   3   | anchor_ori |  False   |
++-------+------------+----------+
+
+[INFO] <RewardManager> contains 8 active terms.
++-----------------------------------------+
+|           Active Reward Terms           |
++-------+------------------------+--------+
+| Index | Name                   | Weight |
++-------+------------------------+--------+
+|   0   | motion_global_root_pos |    0.5 |
+|   1   | motion_global_root_ori |    0.5 |
+|   2   | motion_body_pos        |    1.0 |
+|   3   | motion_body_ori        |    1.0 |
+|   4   | motion_body_lin_vel    |    1.0 |
+|   5   | motion_body_ang_vel    |    1.0 |
+|   6   | action_rate_l2         |   -0.1 |
+|   7   | joint_limit            |   -2.0 |
++-------+------------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+[INFO] <NullRecorderManager> (inactive)
+Module mujoco_warp._src.set_const 7e4804e load on device 'cuda:0' took 0.49 ms  (cached)
+[INFO] State Dim: 169, Goal Dim: 1650
+[INFO] Sim Context: 82 dim (['foot_friction', 'base_com', 'encoder_bias'])
+[INFO] Representation: gencoord (full=169, rep=166, pred=84)
+[INFO] Sim slot ranges:
+  motion: [0, 1024) — goal_dim=1620
+  velocity: [1024, 1024) — goal_dim=3
+{"status": "training", "training_seconds": 0.17773399798898026, "collection_steps": 1, "environment_transitions": 1024, "learner_updates": 0, "losses": {}, "mean_recent_episode_steps": null, "gpu_peak_allocated_gib": 1.7387166023254395}
+{"status": "training", "training_seconds": 30.2602962370147, "collection_steps": 44, "environment_transitions": 45056, "learner_updates": 30, "losses": {"Loss/state": 2.667839765548706, "Loss/root_pos": 0.0005786153487861156, "Loss/root_ori": 0.0005887332954443991, "Loss/joint_pos": 0.022645676508545876, "Loss/joint_vel": 30.458053588867188, "Policy/reward": 0.364000141620636, "Policy/grad_norm": 5.965685844421387, "Policy/value_function": 0.07170163840055466, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 5.23, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 60.47631745703984, "collection_steps": 103, "environment_transitions": 105472, "learner_updates": 77, "losses": {"Loss/state": 1.619031548500061, "Loss/root_pos": 0.00033875132794491947, "Loss/root_ori": 0.00035366369411349297, "Loss/joint_pos": 0.00909008365124464, "Loss/joint_vel": 23.128938674926758, "Policy/reward": 0.8603471517562866, "Policy/grad_norm": 9.955625534057617, "Policy/value_function": 0.13125275075435638, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 4.94, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 90.69542214204557, "collection_steps": 161, "environment_transitions": 164864, "learner_updates": 124, "losses": {"Loss/state": 1.1163619756698608, "Loss/root_pos": 0.00022456087754108012, "Loss/root_ori": 0.000239019442233257, "Loss/joint_pos": 0.00553020229563117, "Loss/joint_vel": 16.72320556640625, "Policy/reward": 1.3672775030136108, "Policy/grad_norm": 10.93027114868164, "Policy/value_function": 0.09320252388715744, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.51, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 120.97763553803088, "collection_steps": 220, "environment_transitions": 225280, "learner_updates": 171, "losses": {"Loss/state": 0.9547492265701294, "Loss/root_pos": 0.000231901096412912, "Loss/root_ori": 0.00025363193708471954, "Loss/joint_pos": 0.004646834451705217, "Loss/joint_vel": 14.092757225036621, "Policy/reward": 1.633398413658142, "Policy/grad_norm": 9.460359573364258, "Policy/value_function": 0.10740702599287033, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.03, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 151.2744876081415, "collection_steps": 279, "environment_transitions": 285696, "learner_updates": 218, "losses": {"Loss/state": 0.8636123538017273, "Loss/root_pos": 0.00019838179287035018, "Loss/root_ori": 0.0002478013338986784, "Loss/joint_pos": 0.004024093970656395, "Loss/joint_vel": 12.915060997009277, "Policy/reward": 1.4730323553085327, "Policy/grad_norm": 9.233452796936035, "Policy/value_function": 0.08738734573125839, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.96, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 181.54644694522722, "collection_steps": 338, "environment_transitions": 346112, "learner_updates": 265, "losses": {"Loss/state": 0.7805015444755554, "Loss/root_pos": 0.00018723435641732067, "Loss/root_ori": 0.00020123696594964713, "Loss/joint_pos": 0.003662067698314786, "Loss/joint_vel": 11.681761741638184, "Policy/reward": 1.8520811796188354, "Policy/grad_norm": 12.411177635192871, "Policy/value_function": 0.15114521980285645, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.14, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 211.70981327828486, "collection_steps": 396, "environment_transitions": 405504, "learner_updates": 312, "losses": {"Loss/state": 0.7336031794548035, "Loss/root_pos": 0.00018768885638564825, "Loss/root_ori": 0.0002053032658295706, "Loss/joint_pos": 0.003483512671664357, "Loss/joint_vel": 10.84858512878418, "Policy/reward": 1.3294386863708496, "Policy/grad_norm": 7.157430648803711, "Policy/value_function": 0.10051640123128891, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.28, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 241.87889885922777, "collection_steps": 455, "environment_transitions": 465920, "learner_updates": 359, "losses": {"Loss/state": 0.7304826974868774, "Loss/root_pos": 0.00018161952903028578, "Loss/root_ori": 0.0002622681495267898, "Loss/joint_pos": 0.0034606847912073135, "Loss/joint_vel": 10.665827751159668, "Policy/reward": 1.8981316089630127, "Policy/grad_norm": 16.96661949157715, "Policy/value_function": 0.1412132829427719, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.02, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 272.0465035501402, "collection_steps": 514, "environment_transitions": 526336, "learner_updates": 406, "losses": {"Loss/state": 0.7088750600814819, "Loss/root_pos": 0.00020222911552991718, "Loss/root_ori": 0.00023606352624483407, "Loss/joint_pos": 0.0034314580261707306, "Loss/joint_vel": 10.232156753540039, "Policy/reward": 1.528315782546997, "Policy/grad_norm": 9.222687721252441, "Policy/value_function": 0.13110557198524475, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 4.78, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 302.0915991132206, "collection_steps": 573, "environment_transitions": 586752, "learner_updates": 453, "losses": {"Loss/state": 0.6752701997756958, "Loss/root_pos": 0.0001812819391489029, "Loss/root_ori": 0.00021406104497145861, "Loss/joint_pos": 0.003286659484729171, "Loss/joint_vel": 9.803299903869629, "Policy/reward": 1.8419116735458374, "Policy/grad_norm": 10.703717231750488, "Policy/value_function": 0.10413038730621338, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.32, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 311.03346777823754, "collection_steps": 590, "environment_transitions": 604160, "learner_updates": 467, "losses": {"Loss/state": 0.6729048490524292, "Loss/root_pos": 0.0001828082458814606, "Loss/root_ori": 0.00024586968356743455, "Loss/joint_pos": 0.0033178701996803284, "Loss/joint_vel": 9.626042366027832, "Policy/reward": 1.8382568359375, "Policy/grad_norm": 10.437243461608887, "Policy/value_function": 0.09724084287881851, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.73, "gpu_peak_allocated_gib": 4.593193531036377}
+CHECKPOINT {"status": "completed", "training_seconds": 311.03346777823754, "collection_steps": 590, "environment_transitions": 604160, "learner_updates": 467, "losses": {"Loss/state": 0.6729048490524292, "Loss/root_pos": 0.0001828082458814606, "Loss/root_ori": 0.00024586968356743455, "Loss/joint_pos": 0.0033178701996803284, "Loss/joint_vel": 9.626042366027832, "Policy/reward": 1.8382568359375, "Policy/grad_norm": 10.437243461608887, "Policy/value_function": 0.09724084287881851, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.73, "gpu_peak_allocated_gib": 4.593193531036377, "target_minutes": 5.18, "budget_overshoot_seconds": 0.23346777823758202, "all_parameters_finite": true, "checkpoint_sha256": {"actor.pt": "e027a5048b45c9096154bbc6966a829cb4b677c814eb6ef0287b82d19983fc6d", "world_model.pt": "c4807841ec14bfa7402d832f05a410326de3adc15e11eddf415fc2d995f3a2a9", "critic.pt": "f6c65dffda28b299d70a94d18ea3eabaaa72f13d0d2a263b73d2a3352e0215ab"}}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 341.0924336441967, "collection_steps": 649, "environment_transitions": 664576, "learner_updates": 514, "losses": {"Loss/state": 0.6763686537742615, "Loss/root_pos": 0.00018303337856195867, "Loss/root_ori": 0.00022932060528546572, "Loss/joint_pos": 0.003333304775878787, "Loss/joint_vel": 9.730596542358398, "Policy/reward": 2.0750479698181152, "Policy/grad_norm": 4.15744161605835, "Policy/value_function": 0.11084163188934326, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 8.35, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 346.20438049320364, "collection_steps": 659, "environment_transitions": 674816, "learner_updates": 522, "losses": {"Loss/state": 0.6368152499198914, "Loss/root_pos": 0.00017550376651342958, "Loss/root_ori": 0.00021126742649357766, "Loss/joint_pos": 0.003086377866566181, "Loss/joint_vel": 9.213995933532715, "Policy/reward": 1.6941912174224854, "Policy/grad_norm": 12.93653392791748, "Policy/value_function": 0.21727676689624786, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.79, "gpu_peak_allocated_gib": 4.593193531036377}
+CHECKPOINT {"status": "completed", "training_seconds": 346.20438049320364, "collection_steps": 659, "environment_transitions": 674816, "learner_updates": 522, "losses": {"Loss/state": 0.6368152499198914, "Loss/root_pos": 0.00017550376651342958, "Loss/root_ori": 0.00021126742649357766, "Loss/joint_pos": 0.003086377866566181, "Loss/joint_vel": 9.213995933532715, "Policy/reward": 1.6941912174224854, "Policy/grad_norm": 12.93653392791748, "Policy/value_function": 0.21727676689624786, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.79, "gpu_peak_allocated_gib": 4.593193531036377, "target_minutes": 5.77, "budget_overshoot_seconds": 0.004380493203655078, "all_parameters_finite": true, "checkpoint_sha256": {"actor.pt": "24718e692ba6af1e640eea43971aa03bd3d259aef118d55b663986045f1ccced", "world_model.pt": "17262faf7e5fa151cf4cc3bac5ebc220f6b7efa596e17238a75254da20bd1fa3", "critic.pt": "b16d5b7aca9b336e49f97b7fb9735ed8b653965de9630fb20123b053c3f952b3"}}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 376.8188227673236, "collection_steps": 719, "environment_transitions": 736256, "learner_updates": 570, "losses": {"Loss/state": 0.6565391421318054, "Loss/root_pos": 0.00019028956012334675, "Loss/root_ori": 0.00022752927907276899, "Loss/joint_pos": 0.0032057352364063263, "Loss/joint_vel": 9.41285228729248, "Policy/reward": 1.4577068090438843, "Policy/grad_norm": 12.556272506713867, "Policy/value_function": 0.2125106304883957, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.6, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 406.8306760863343, "collection_steps": 778, "environment_transitions": 796672, "learner_updates": 617, "losses": {"Loss/state": 0.6193334460258484, "Loss/root_pos": 0.00017247948562726378, "Loss/root_ori": 0.00021025436581112444, "Loss/joint_pos": 0.0030699027702212334, "Loss/joint_vel": 8.873346328735352, "Policy/reward": 2.1179487705230713, "Policy/grad_norm": 7.086729049682617, "Policy/value_function": 0.159593403339386, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.39, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 436.87840646438417, "collection_steps": 836, "environment_transitions": 856064, "learner_updates": 664, "losses": {"Loss/state": 0.6256698966026306, "Loss/root_pos": 0.0001871832209872082, "Loss/root_ori": 0.00022892645210959017, "Loss/joint_pos": 0.0030955104157328606, "Loss/joint_vel": 8.873793601989746, "Policy/reward": 2.0268707275390625, "Policy/grad_norm": 15.121807098388672, "Policy/value_function": 0.1657344400882721, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 4.64, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 466.9742222743225, "collection_steps": 895, "environment_transitions": 916480, "learner_updates": 711, "losses": {"Loss/state": 0.6298193335533142, "Loss/root_pos": 0.00017723003111314029, "Loss/root_ori": 0.00023363242507912219, "Loss/joint_pos": 0.003072284860536456, "Loss/joint_vel": 9.009170532226562, "Policy/reward": 2.3290152549743652, "Policy/grad_norm": 8.360885620117188, "Policy/value_function": 0.1819702386856079, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 5.73, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 497.0206255624653, "collection_steps": 954, "environment_transitions": 976896, "learner_updates": 758, "losses": {"Loss/state": 0.6244834065437317, "Loss/root_pos": 0.00017281153122894466, "Loss/root_ori": 0.00022131521836854517, "Loss/joint_pos": 0.0030714678578078747, "Loss/joint_vel": 8.948450088500977, "Policy/reward": 2.6680209636688232, "Policy/grad_norm": 5.49521017074585, "Policy/value_function": 0.12358905375003815, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.19, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 527.0600352885376, "collection_steps": 1013, "environment_transitions": 1037312, "learner_updates": 805, "losses": {"Loss/state": 0.6290256381034851, "Loss/root_pos": 0.00020669582590926439, "Loss/root_ori": 0.0002627626236062497, "Loss/joint_pos": 0.003103687195107341, "Loss/joint_vel": 8.766766548156738, "Policy/reward": 2.3080198764801025, "Policy/grad_norm": 6.168344497680664, "Policy/value_function": 0.19978804886341095, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.89, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 557.0868340384914, "collection_steps": 1071, "environment_transitions": 1096704, "learner_updates": 852, "losses": {"Loss/state": 0.6129289269447327, "Loss/root_pos": 0.00019679877732414752, "Loss/root_ori": 0.00024056666006799787, "Loss/joint_pos": 0.0031071992125362158, "Loss/joint_vel": 8.522130966186523, "Policy/reward": 2.34000301361084, "Policy/grad_norm": 8.660375595092773, "Policy/value_function": 0.188059002161026, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.45, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 587.1802867046499, "collection_steps": 1130, "environment_transitions": 1157120, "learner_updates": 899, "losses": {"Loss/state": 0.5546852946281433, "Loss/root_pos": 0.00017123171710409224, "Loss/root_ori": 0.00023808596597518772, "Loss/joint_pos": 0.0028278909157961607, "Loss/joint_vel": 7.6646647453308105, "Policy/reward": 2.8614327907562256, "Policy/grad_norm": 14.685440063476562, "Policy/value_function": 0.2794826924800873, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.4, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 617.2728159835679, "collection_steps": 1189, "environment_transitions": 1217536, "learner_updates": 946, "losses": {"Loss/state": 0.5707151889801025, "Loss/root_pos": 0.00017438115901313722, "Loss/root_ori": 0.00022969178098719567, "Loss/joint_pos": 0.0028667168226093054, "Loss/joint_vel": 7.978725433349609, "Policy/reward": 3.0685369968414307, "Policy/grad_norm": 8.350740432739258, "Policy/value_function": 0.18365636467933655, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 8.61, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 647.3415644195047, "collection_steps": 1248, "environment_transitions": 1277952, "learner_updates": 993, "losses": {"Loss/state": 0.5539206266403198, "Loss/root_pos": 0.00017553335055708885, "Loss/root_ori": 0.00020652241073548794, "Loss/joint_pos": 0.002881373045966029, "Loss/joint_vel": 7.669151306152344, "Policy/reward": 3.373683452606201, "Policy/grad_norm": 5.010128974914551, "Policy/value_function": 0.20768050849437714, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 7.85, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 677.4160151813994, "collection_steps": 1306, "environment_transitions": 1337344, "learner_updates": 1040, "losses": {"Loss/state": 0.6005821228027344, "Loss/root_pos": 0.00020785655942745507, "Loss/root_ori": 0.00024162954650819302, "Loss/joint_pos": 0.0031158451456576586, "Loss/joint_vel": 8.206453323364258, "Policy/reward": 2.435913324356079, "Policy/grad_norm": 5.865185737609863, "Policy/value_function": 0.15164895355701447, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 12.98, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 707.5372159314284, "collection_steps": 1365, "environment_transitions": 1397760, "learner_updates": 1087, "losses": {"Loss/state": 0.538463830947876, "Loss/root_pos": 0.00018651646678335965, "Loss/root_ori": 0.00023364897060673684, "Loss/joint_pos": 0.002751935739070177, "Loss/joint_vel": 7.349728584289551, "Policy/reward": 3.2631468772888184, "Policy/grad_norm": 6.247326850891113, "Policy/value_function": 0.18753820657730103, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.6, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 737.6971098024223, "collection_steps": 1424, "environment_transitions": 1458176, "learner_updates": 1134, "losses": {"Loss/state": 0.529758095741272, "Loss/root_pos": 0.0001689960336079821, "Loss/root_ori": 0.00022599054500460625, "Loss/joint_pos": 0.0027551816310733557, "Loss/joint_vel": 7.249875068664551, "Policy/reward": 3.163125514984131, "Policy/grad_norm": 4.894131660461426, "Policy/value_function": 0.15905027091503143, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.21, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 768.2443339975143, "collection_steps": 1481, "environment_transitions": 1516544, "learner_updates": 1180, "losses": {"Loss/state": 0.4985913336277008, "Loss/root_pos": 0.0001543581747682765, "Loss/root_ori": 0.00021090381778776646, "Loss/joint_pos": 0.002520414302125573, "Loss/joint_vel": 6.91790246963501, "Policy/reward": 3.486192226409912, "Policy/grad_norm": 3.8935155868530273, "Policy/value_function": 0.09737172722816467, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.0, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 798.4256687483285, "collection_steps": 1536, "environment_transitions": 1572864, "learner_updates": 1224, "losses": {"Loss/state": 0.5089070796966553, "Loss/root_pos": 0.00016752832743804902, "Loss/root_ori": 0.00020123210560996085, "Loss/joint_pos": 0.0025901813060045242, "Loss/joint_vel": 7.045745849609375, "Policy/reward": 3.2036421298980713, "Policy/grad_norm": 9.782842636108398, "Policy/value_function": 0.12203097343444824, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 10.61, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 828.8242144721153, "collection_steps": 1591, "environment_transitions": 1629184, "learner_updates": 1268, "losses": {"Loss/state": 0.5062413215637207, "Loss/root_pos": 0.00017064441635739058, "Loss/root_ori": 0.00021130734239704907, "Loss/joint_pos": 0.0026390065904706717, "Loss/joint_vel": 6.900525093078613, "Policy/reward": 3.1433589458465576, "Policy/grad_norm": 4.890050888061523, "Policy/value_function": 0.202548548579216, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 13.52, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 859.0524905121129, "collection_steps": 1646, "environment_transitions": 1685504, "learner_updates": 1312, "losses": {"Loss/state": 0.4940966069698334, "Loss/root_pos": 0.00015752723265904933, "Loss/root_ori": 0.00022425176575779915, "Loss/joint_pos": 0.0025759711861610413, "Loss/joint_vel": 6.717696666717529, "Policy/reward": 3.0189449787139893, "Policy/grad_norm": 3.369154453277588, "Policy/value_function": 0.11642982065677643, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 11.43, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 889.4009502681147, "collection_steps": 1701, "environment_transitions": 1741824, "learner_updates": 1356, "losses": {"Loss/state": 0.4861907660961151, "Loss/root_pos": 0.00014951839693821967, "Loss/root_ori": 0.0001924282987602055, "Loss/joint_pos": 0.00250623794272542, "Loss/joint_vel": 6.739441871643066, "Policy/reward": 3.43302845954895, "Policy/grad_norm": 22.90135955810547, "Policy/value_function": 0.445962518453598, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 6.27, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 920.0800781351281, "collection_steps": 1758, "environment_transitions": 1800192, "learner_updates": 1401, "losses": {"Loss/state": 0.5116907358169556, "Loss/root_pos": 0.00016956536273937672, "Loss/root_ori": 0.00020716327708214521, "Loss/joint_pos": 0.0026244099717587233, "Loss/joint_vel": 7.046517848968506, "Policy/reward": 3.6574692726135254, "Policy/grad_norm": 4.094924449920654, "Policy/value_function": 0.1556638479232788, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 8.15, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 950.3714592891338, "collection_steps": 1813, "environment_transitions": 1856512, "learner_updates": 1445, "losses": {"Loss/state": 0.4762117862701416, "Loss/root_pos": 0.00015813072968740016, "Loss/root_ori": 0.00018292025197297335, "Loss/joint_pos": 0.0024345479905605316, "Loss/joint_vel": 6.592594146728516, "Policy/reward": 3.8405075073242188, "Policy/grad_norm": 4.522749423980713, "Policy/value_function": 0.10778739303350449, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 12.14, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 980.4281127091381, "collection_steps": 1868, "environment_transitions": 1912832, "learner_updates": 1489, "losses": {"Loss/state": 0.47005343437194824, "Loss/root_pos": 0.00016451138071715832, "Loss/root_ori": 0.00017729260434862226, "Loss/joint_pos": 0.0023708331864327192, "Loss/joint_vel": 6.516444683074951, "Policy/reward": 4.003294944763184, "Policy/grad_norm": 3.199988603591919, "Policy/value_function": 0.1786845177412033, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 5.64, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1010.8522077642847, "collection_steps": 1923, "environment_transitions": 1969152, "learner_updates": 1533, "losses": {"Loss/state": 0.44121503829956055, "Loss/root_pos": 0.00014752396964468062, "Loss/root_ori": 0.0001759596198098734, "Loss/joint_pos": 0.0022607252467423677, "Loss/joint_vel": 6.080801963806152, "Policy/reward": 3.6716744899749756, "Policy/grad_norm": 4.813989162445068, "Policy/value_function": 0.164479598402977, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 13.52, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1041.097201217286, "collection_steps": 1978, "environment_transitions": 2025472, "learner_updates": 1577, "losses": {"Loss/state": 0.49325233697891235, "Loss/root_pos": 0.00016514137678314, "Loss/root_ori": 0.00020689135999418795, "Loss/joint_pos": 0.002539045875892043, "Loss/joint_vel": 6.756674289703369, "Policy/reward": 4.1718220710754395, "Policy/grad_norm": 3.8657610416412354, "Policy/value_function": 0.08624483644962311, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 10.16, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1071.3704522222397, "collection_steps": 2033, "environment_transitions": 2081792, "learner_updates": 1621, "losses": {"Loss/state": 0.4859057366847992, "Loss/root_pos": 0.00016743270680308342, "Loss/root_ori": 0.00021581460896413773, "Loss/joint_pos": 0.0024947659112513065, "Loss/joint_vel": 6.61025333404541, "Policy/reward": 3.9629526138305664, "Policy/grad_norm": 3.649627447128296, "Policy/value_function": 0.11251895874738693, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 13.17, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1101.8531692473334, "collection_steps": 2090, "environment_transitions": 2140160, "learner_updates": 1667, "losses": {"Loss/state": 0.4568081796169281, "Loss/root_pos": 0.00015094927221070975, "Loss/root_ori": 0.00020272136316634715, "Loss/joint_pos": 0.002327138325199485, "Loss/joint_vel": 6.2573561668396, "Policy/reward": 3.9686214923858643, "Policy/grad_norm": 3.0962140560150146, "Policy/value_function": 0.12918943166732788, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.97, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1131.869337416254, "collection_steps": 2149, "environment_transitions": 2200576, "learner_updates": 1714, "losses": {"Loss/state": 0.39017772674560547, "Loss/root_pos": 0.0001279086573049426, "Loss/root_ori": 0.00016191849135793746, "Loss/joint_pos": 0.002026238013058901, "Loss/joint_vel": 5.342484951019287, "Policy/reward": 4.187575340270996, "Policy/grad_norm": 6.6312994956970215, "Policy/value_function": 0.2165144979953766, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 12.72, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1161.9147060991672, "collection_steps": 2208, "environment_transitions": 2260992, "learner_updates": 1761, "losses": {"Loss/state": 0.4468650817871094, "Loss/root_pos": 0.00014519310207106173, "Loss/root_ori": 0.00020205923647154123, "Loss/joint_pos": 0.0023058129008859396, "Loss/joint_vel": 6.090940952301025, "Policy/reward": 3.891038656234741, "Policy/grad_norm": 4.334483623504639, "Policy/value_function": 0.15385161340236664, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 12.65, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1191.9405172571715, "collection_steps": 2267, "environment_transitions": 2321408, "learner_updates": 1808, "losses": {"Loss/state": 0.416928768157959, "Loss/root_pos": 0.0001395431172568351, "Loss/root_ori": 0.00018245827232021838, "Loss/joint_pos": 0.002152826637029648, "Loss/joint_vel": 5.68322229385376, "Policy/reward": 4.151824951171875, "Policy/grad_norm": 2.395118474960327, "Policy/value_function": 0.17459766566753387, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 11.37, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1222.5723827051988, "collection_steps": 2326, "environment_transitions": 2381824, "learner_updates": 1856, "losses": {"Loss/state": 0.3997051417827606, "Loss/root_pos": 0.00013912814029026777, "Loss/root_ori": 0.00016778642020653933, "Loss/joint_pos": 0.0020374299492686987, "Loss/joint_vel": 5.474539279937744, "Policy/reward": 4.118113994598389, "Policy/grad_norm": 2.5830259323120117, "Policy/value_function": 0.11791199445724487, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 12.45, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1252.6569609441794, "collection_steps": 2385, "environment_transitions": 2442240, "learner_updates": 1903, "losses": {"Loss/state": 0.4243733882904053, "Loss/root_pos": 0.00015465058095287532, "Loss/root_ori": 0.00018457182159181684, "Loss/joint_pos": 0.002181981224566698, "Loss/joint_vel": 5.749270915985107, "Policy/reward": 4.4517927169799805, "Policy/grad_norm": 2.042032480239868, "Policy/value_function": 0.15888170897960663, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.72, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1282.7773123982188, "collection_steps": 2444, "environment_transitions": 2502656, "learner_updates": 1950, "losses": {"Loss/state": 0.47504401206970215, "Loss/root_pos": 0.0001611693442100659, "Loss/root_ori": 0.000217509557842277, "Loss/joint_pos": 0.002429654123261571, "Loss/joint_vel": 6.462721347808838, "Policy/reward": 4.430716514587402, "Policy/grad_norm": 8.521164894104004, "Policy/value_function": 0.2239779531955719, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 8.81, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1312.8706342242076, "collection_steps": 2503, "environment_transitions": 2563072, "learner_updates": 1997, "losses": {"Loss/state": 0.44825464487075806, "Loss/root_pos": 0.00015552141121588647, "Loss/root_ori": 0.00018556497525423765, "Loss/joint_pos": 0.002313514705747366, "Loss/joint_vel": 6.120600700378418, "Policy/reward": 4.648850440979004, "Policy/grad_norm": 5.6150689125061035, "Policy/value_function": 0.2371947020292282, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.45, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 1342.9243057233107, "collection_steps": 2561, "environment_transitions": 2622464, "learner_updates": 2044, "losses": {"Loss/state": 0.42955705523490906, "Loss/root_pos": 0.0001409880060236901, "Loss/root_ori": 0.0001732117380015552, "Loss/joint_pos": 0.002214193344116211, "Loss/joint_vel": 5.9117112159729, "Policy/reward": 4.648818016052246, "Policy/grad_norm": 14.978282928466797, "Policy/value_function": 0.32909685373306274, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 15.16, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1373.0095328484022, "collection_steps": 2620, "environment_transitions": 2682880, "learner_updates": 2091, "losses": {"Loss/state": 0.43576690554618835, "Loss/root_pos": 0.00014909764286130667, "Loss/root_ori": 0.00020258520089555532, "Loss/joint_pos": 0.0022439071908593178, "Loss/joint_vel": 5.899992942810059, "Policy/reward": 4.873385906219482, "Policy/grad_norm": 7.2627739906311035, "Policy/value_function": 0.189181849360466, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 12.24, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1403.0561517844326, "collection_steps": 2679, "environment_transitions": 2743296, "learner_updates": 2138, "losses": {"Loss/state": 0.41217324137687683, "Loss/root_pos": 0.00013840226165484637, "Loss/root_ori": 0.00017897759971674532, "Loss/joint_pos": 0.0020894648041576147, "Loss/joint_vel": 5.658931732177734, "Policy/reward": 5.049701690673828, "Policy/grad_norm": 2.2555525302886963, "Policy/value_function": 0.11694265902042389, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 15.56, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1433.1490530572773, "collection_steps": 2738, "environment_transitions": 2803712, "learner_updates": 2185, "losses": {"Loss/state": 0.3957658112049103, "Loss/root_pos": 0.00014236265269573778, "Loss/root_ori": 0.00016098942433018237, "Loss/joint_pos": 0.0020294941496104, "Loss/joint_vel": 5.405773639678955, "Policy/reward": 4.906908988952637, "Policy/grad_norm": 9.156702041625977, "Policy/value_function": 0.2801389694213867, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 11.98, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1463.1600780023145, "collection_steps": 2797, "environment_transitions": 2864128, "learner_updates": 2232, "losses": {"Loss/state": 0.41841861605644226, "Loss/root_pos": 0.00015161595365498215, "Loss/root_ori": 0.00017902562103699893, "Loss/joint_pos": 0.002127276035025716, "Loss/joint_vel": 5.704033851623535, "Policy/reward": 4.938127517700195, "Policy/grad_norm": 4.310126781463623, "Policy/value_function": 0.24873816967010498, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 19.17, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1493.7104987702623, "collection_steps": 2856, "environment_transitions": 2924544, "learner_updates": 2280, "losses": {"Loss/state": 0.3951697051525116, "Loss/root_pos": 0.00014605309115722775, "Loss/root_ori": 0.0001812178670661524, "Loss/joint_pos": 0.002016512444242835, "Loss/joint_vel": 5.334387302398682, "Policy/reward": 5.355617523193359, "Policy/grad_norm": 5.351931095123291, "Policy/value_function": 0.24297232925891876, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 13.59, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1523.737588995311, "collection_steps": 2915, "environment_transitions": 2984960, "learner_updates": 2327, "losses": {"Loss/state": 0.37892916798591614, "Loss/root_pos": 0.00013364898040890694, "Loss/root_ori": 0.00015532381075900048, "Loss/joint_pos": 0.0019267548341304064, "Loss/joint_vel": 5.198683261871338, "Policy/reward": 5.702692031860352, "Policy/grad_norm": 4.206578254699707, "Policy/value_function": 0.12112615257501602, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 11.46, "gpu_peak_allocated_gib": 4.593193531036377}
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1553.7477364823862, "collection_steps": 2974, "environment_transitions": 3045376, "learner_updates": 2374, "losses": {"Loss/state": 0.3815506100654602, "Loss/root_pos": 0.00014273368287831545, "Loss/root_ori": 0.00015911772788967937, "Loss/joint_pos": 0.0019251111662015319, "Loss/joint_vel": 5.210732460021973, "Policy/reward": 4.991959571838379, "Policy/grad_norm": 3.3476905822753906, "Policy/value_function": 0.14058123528957367, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 19.67, "gpu_peak_allocated_gib": 4.593193531036377}
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1584.359224236483, "collection_steps": 3034, "environment_transitions": 3106816, "learner_updates": 2422, "losses": {"Loss/state": 0.39995959401130676, "Loss/root_pos": 0.00015434464148711413, "Loss/root_ori": 0.00017529181786812842, "Loss/joint_pos": 0.002054401906207204, "Loss/joint_vel": 5.384160041809082, "Policy/reward": 5.434275150299072, "Policy/grad_norm": 4.855390548706055, "Policy/value_function": 0.157998725771904, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 13.54, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1614.3627823414863, "collection_steps": 3093, "environment_transitions": 3167232, "learner_updates": 2469, "losses": {"Loss/state": 0.3766350746154785, "Loss/root_pos": 0.00013946369290351868, "Loss/root_ori": 0.0001558222429594025, "Loss/joint_pos": 0.0019058972829952836, "Loss/joint_vel": 5.147063732147217, "Policy/reward": 5.515261173248291, "Policy/grad_norm": 5.395776271820068, "Policy/value_function": 0.16791212558746338, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 16.19, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1644.3798023394193, "collection_steps": 3152, "environment_transitions": 3227648, "learner_updates": 2516, "losses": {"Loss/state": 0.38154157996177673, "Loss/root_pos": 0.0001494109892519191, "Loss/root_ori": 0.0001704742171568796, "Loss/joint_pos": 0.0019056957680732012, "Loss/joint_vel": 5.17206335067749, "Policy/reward": 5.0216875076293945, "Policy/grad_norm": 3.666476249694824, "Policy/value_function": 0.2737909257411957, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.86, "gpu_peak_allocated_gib": 4.593193531036377}
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1675.0005815043114, "collection_steps": 3211, "environment_transitions": 3288064, "learner_updates": 2564, "losses": {"Loss/state": 0.3944466710090637, "Loss/root_pos": 0.00015969929518178105, "Loss/root_ori": 0.00018320922390557826, "Loss/joint_pos": 0.0020293176639825106, "Loss/joint_vel": 5.248995304107666, "Policy/reward": 5.799816608428955, "Policy/grad_norm": 4.443414211273193, "Policy/value_function": 0.1452474147081375, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.86, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1705.0232354553882, "collection_steps": 3270, "environment_transitions": 3348480, "learner_updates": 2611, "losses": {"Loss/state": 0.382662832736969, "Loss/root_pos": 0.0001416467857779935, "Loss/root_ori": 0.00018581983749754727, "Loss/joint_pos": 0.0019534926395863295, "Loss/joint_vel": 5.134545803070068, "Policy/reward": 5.57366943359375, "Policy/grad_norm": 5.495451927185059, "Policy/value_function": 0.14837540686130524, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 13.33, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1735.023857417371, "collection_steps": 3329, "environment_transitions": 3408896, "learner_updates": 2658, "losses": {"Loss/state": 0.35938170552253723, "Loss/root_pos": 0.00014947867020964622, "Loss/root_ori": 0.00016302561562042683, "Loss/joint_pos": 0.0018232755828648806, "Loss/joint_vel": 4.8036651611328125, "Policy/reward": 5.743282794952393, "Policy/grad_norm": 3.451143741607666, "Policy/value_function": 0.15645559132099152, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 14.82, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1765.608529328456, "collection_steps": 3389, "environment_transitions": 3470336, "learner_updates": 2706, "losses": {"Loss/state": 0.30832988023757935, "Loss/root_pos": 0.00012801277625840157, "Loss/root_ori": 0.00014889070007484406, "Loss/joint_pos": 0.001622959622181952, "Loss/joint_vel": 4.038632869720459, "Policy/reward": 6.37266206741333, "Policy/grad_norm": 2.4361071586608887, "Policy/value_function": 0.16227376461029053, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 14.12, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1795.6307370034338, "collection_steps": 3448, "environment_transitions": 3530752, "learner_updates": 2753, "losses": {"Loss/state": 0.32973501086235046, "Loss/root_pos": 0.00014156688121147454, "Loss/root_ori": 0.00016740783757995814, "Loss/joint_pos": 0.001700404449366033, "Loss/joint_vel": 4.312770366668701, "Policy/reward": 6.357503414154053, "Policy/grad_norm": 13.051980972290039, "Policy/value_function": 0.12468228489160538, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 18.55, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1825.6477117273316, "collection_steps": 3506, "environment_transitions": 3590144, "learner_updates": 2800, "losses": {"Loss/state": 0.3729075789451599, "Loss/root_pos": 0.00015701619850005955, "Loss/root_ori": 0.000172817351995036, "Loss/joint_pos": 0.001955469837412238, "Loss/joint_vel": 4.9041314125061035, "Policy/reward": 6.300088882446289, "Policy/grad_norm": 2.2099032402038574, "Policy/value_function": 0.12631981074810028, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 18.25, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1855.7399868073408, "collection_steps": 3565, "environment_transitions": 3650560, "learner_updates": 2847, "losses": {"Loss/state": 0.35360023379325867, "Loss/root_pos": 0.00014627249038312584, "Loss/root_ori": 0.0001911389408633113, "Loss/joint_pos": 0.0018830776680260897, "Loss/joint_vel": 4.554128646850586, "Policy/reward": 6.099781513214111, "Policy/grad_norm": 7.240458011627197, "Policy/value_function": 0.24907128512859344, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 9.49, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1885.8377255642845, "collection_steps": 3624, "environment_transitions": 3710976, "learner_updates": 2894, "losses": {"Loss/state": 0.33269864320755005, "Loss/root_pos": 0.0001425171794835478, "Loss/root_ori": 0.00016047907411120832, "Loss/joint_pos": 0.0017268577357754111, "Loss/joint_vel": 4.365727424621582, "Policy/reward": 6.544059753417969, "Policy/grad_norm": 2.083707094192505, "Policy/value_function": 0.1346939653158188, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 26.58, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1915.9192243100551, "collection_steps": 3683, "environment_transitions": 3771392, "learner_updates": 2941, "losses": {"Loss/state": 0.3130219578742981, "Loss/root_pos": 0.0001280125870835036, "Loss/root_ori": 0.00013601708633359522, "Loss/joint_pos": 0.0016472007846459746, "Loss/joint_vel": 4.150987148284912, "Policy/reward": 6.7994914054870605, "Policy/grad_norm": 2.5890347957611084, "Policy/value_function": 0.091670922935009, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 19.03, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1945.9686572331993, "collection_steps": 3741, "environment_transitions": 3830784, "learner_updates": 2988, "losses": {"Loss/state": 0.33582931756973267, "Loss/root_pos": 0.00012564715871121734, "Loss/root_ori": 0.00015194380830507725, "Loss/joint_pos": 0.0017595160752534866, "Loss/joint_vel": 4.488260746002197, "Policy/reward": 6.585625171661377, "Policy/grad_norm": 1.7270753383636475, "Policy/value_function": 0.09885682910680771, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 15.58, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 1976.040972292336, "collection_steps": 3800, "environment_transitions": 3891200, "learner_updates": 3035, "losses": {"Loss/state": 0.3508143126964569, "Loss/root_pos": 0.0001454456796636805, "Loss/root_ori": 0.00016561729717068374, "Loss/joint_pos": 0.0018122544279322028, "Loss/joint_vel": 4.640516757965088, "Policy/reward": 6.57490873336792, "Policy/grad_norm": 2.6734488010406494, "Policy/value_function": 0.08122139424085617, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 15.21, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2006.143388827215, "collection_steps": 3859, "environment_transitions": 3951616, "learner_updates": 3082, "losses": {"Loss/state": 0.3218653202056885, "Loss/root_pos": 0.00012214724847581238, "Loss/root_ori": 0.00014831460430286825, "Loss/joint_pos": 0.0016282135620713234, "Loss/joint_vel": 4.344773769378662, "Policy/reward": 6.811884880065918, "Policy/grad_norm": 1.7085484266281128, "Policy/value_function": 0.06293559819459915, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 24.85, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2036.200516848272, "collection_steps": 3915, "environment_transitions": 4008960, "learner_updates": 3127, "losses": {"Loss/state": 0.3799460828304291, "Loss/root_pos": 0.00014587712939828634, "Loss/root_ori": 0.0001698785781627521, "Loss/joint_pos": 0.0019635390490293503, "Loss/joint_vel": 5.0962443351745605, "Policy/reward": 6.558160781860352, "Policy/grad_norm": 18.51314353942871, "Policy/value_function": 0.18360160291194916, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 18.71, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 2066.287981335103, "collection_steps": 3970, "environment_transitions": 4065280, "learner_updates": 3171, "losses": {"Loss/state": 0.35431942343711853, "Loss/root_pos": 0.00013845220382791013, "Loss/root_ori": 0.00018364904099144042, "Loss/joint_pos": 0.0018016177928075194, "Loss/joint_vel": 4.700674057006836, "Policy/reward": 6.7924370765686035, "Policy/grad_norm": 2.583523988723755, "Policy/value_function": 0.14978957176208496, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 27.46, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2096.562218451174, "collection_steps": 4025, "environment_transitions": 4121600, "learner_updates": 3215, "losses": {"Loss/state": 0.2980969548225403, "Loss/root_pos": 0.00011832018208224326, "Loss/root_ori": 0.0001441908098058775, "Loss/joint_pos": 0.0015375325456261635, "Loss/joint_vel": 3.955676317214966, "Policy/reward": 7.0560688972473145, "Policy/grad_norm": 1.873610496520996, "Policy/value_function": 0.0755646824836731, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 14.54, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2126.7706710871134, "collection_steps": 4080, "environment_transitions": 4177920, "learner_updates": 3259, "losses": {"Loss/state": 0.31363946199417114, "Loss/root_pos": 0.00011765370436478406, "Loss/root_ori": 0.00014307431410998106, "Loss/joint_pos": 0.0016581997042521834, "Loss/joint_vel": 4.1724677085876465, "Policy/reward": 6.2588372230529785, "Policy/grad_norm": 2.0486369132995605, "Policy/value_function": 0.14885666966438293, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 19.78, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+solver iterations limit reached - please increase iterations beyond 10
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2157.1207781231496, "collection_steps": 4135, "environment_transitions": 4234240, "learner_updates": 3303, "losses": {"Loss/state": 0.3027547597885132, "Loss/root_pos": 0.00013298355042934418, "Loss/root_ori": 0.00012783054262399673, "Loss/joint_pos": 0.0015744708944112062, "Loss/joint_vel": 4.009094715118408, "Policy/reward": 6.928861141204834, "Policy/grad_norm": 1.862412691116333, "Policy/value_function": 0.09771823137998581, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 16.08, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2187.297824517067, "collection_steps": 4190, "environment_transitions": 4290560, "learner_updates": 3347, "losses": {"Loss/state": 0.31684502959251404, "Loss/root_pos": 0.00013578876678366214, "Loss/root_ori": 0.00014046915748622268, "Loss/joint_pos": 0.001644361182115972, "Loss/joint_vel": 4.192824363708496, "Policy/reward": 6.8751912117004395, "Policy/grad_norm": 1.779450535774231, "Policy/value_function": 0.05114786699414253, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 24.38, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 2214.2409004211077, "collection_steps": 4239, "environment_transitions": 4340736, "learner_updates": 3386, "losses": {"Loss/state": 0.300996869802475, "Loss/root_pos": 0.00012979493476450443, "Loss/root_ori": 0.00015188660472631454, "Loss/joint_pos": 0.0015303239924833179, "Loss/joint_vel": 3.9589645862579346, "Policy/reward": 6.974640846252441, "Policy/grad_norm": 2.6685452461242676, "Policy/value_function": 0.07464984804391861, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 24.39, "gpu_peak_allocated_gib": 4.593193531036377}
+CHECKPOINT {"status": "completed", "training_seconds": 2214.2409004211077, "collection_steps": 4239, "environment_transitions": 4340736, "learner_updates": 3386, "losses": {"Loss/state": 0.300996869802475, "Loss/root_pos": 0.00012979493476450443, "Loss/root_ori": 0.00015188660472631454, "Loss/joint_pos": 0.0015303239924833179, "Loss/joint_vel": 3.9589645862579346, "Policy/reward": 6.974640846252441, "Policy/grad_norm": 2.6685452461242676, "Policy/value_function": 0.07464984804391861, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 24.39, "gpu_peak_allocated_gib": 4.593193531036377, "target_minutes": 36.9, "budget_overshoot_seconds": 0.24090042110765353, "all_parameters_finite": true, "checkpoint_sha256": {"actor.pt": "7e316df2a077315f66aad54ae3990923c4a21bf55143ef7eafdcf6748828f3e5", "world_model.pt": "437142e0175d72735a90e78b67c744f20a5a8d92117b4dd827b1eaf85085d23e", "critic.pt": "c2879e06dd9f1f59398931cb4e7d68e237c6c700424c0a19b85e556ddc0b3355"}}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2244.2666625438724, "collection_steps": 4294, "environment_transitions": 4397056, "learner_updates": 3430, "losses": {"Loss/state": 0.33103203773498535, "Loss/root_pos": 0.0001294595713261515, "Loss/root_ori": 0.00016691871860530227, "Loss/joint_pos": 0.0017153272638097405, "Loss/joint_vel": 4.3729071617126465, "Policy/reward": 6.933175086975098, "Policy/grad_norm": 2.9182000160217285, "Policy/value_function": 0.08907344192266464, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 21.32, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 2274.4952122698305, "collection_steps": 4349, "environment_transitions": 4453376, "learner_updates": 3474, "losses": {"Loss/state": 0.3133767247200012, "Loss/root_pos": 0.00013411820691544563, "Loss/root_ori": 0.00014336980530060828, "Loss/joint_pos": 0.0016467113746330142, "Loss/joint_vel": 4.114938735961914, "Policy/reward": 7.262918472290039, "Policy/grad_norm": 4.931528091430664, "Policy/value_function": 0.11430195719003677, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 15.57, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2304.496318233665, "collection_steps": 4404, "environment_transitions": 4509696, "learner_updates": 3518, "losses": {"Loss/state": 0.3225014805793762, "Loss/root_pos": 0.00011470476601971313, "Loss/root_ori": 0.000137813258334063, "Loss/joint_pos": 0.0017022930551320314, "Loss/joint_vel": 4.3433332443237305, "Policy/reward": 7.1642303466796875, "Policy/grad_norm": 2.4337077140808105, "Policy/value_function": 0.08915656805038452, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 22.62, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2334.719492417673, "collection_steps": 4459, "environment_transitions": 4566016, "learner_updates": 3562, "losses": {"Loss/state": 0.3110377788543701, "Loss/root_pos": 0.0001285017206100747, "Loss/root_ori": 0.00013829766248818487, "Loss/joint_pos": 0.001605957979336381, "Loss/joint_vel": 4.14117431640625, "Policy/reward": 7.21942663192749, "Policy/grad_norm": 1.8445227146148682, "Policy/value_function": 0.06739102303981781, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 24.2, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2364.9820487495745, "collection_steps": 4514, "environment_transitions": 4622336, "learner_updates": 3606, "losses": {"Loss/state": 0.3084213435649872, "Loss/root_pos": 0.00013152034080121666, "Loss/root_ori": 0.00014715113502461463, "Loss/joint_pos": 0.0016051862621679902, "Loss/joint_vel": 4.049745082855225, "Policy/reward": 7.292809963226318, "Policy/grad_norm": 2.6212587356567383, "Policy/value_function": 0.08053138852119446, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 31.32, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 2395.2406486526015, "collection_steps": 4569, "environment_transitions": 4678656, "learner_updates": 3650, "losses": {"Loss/state": 0.2876460552215576, "Loss/root_pos": 0.0001271143410122022, "Loss/root_ori": 0.00014100169937592, "Loss/joint_pos": 0.0015069902874529362, "Loss/joint_vel": 3.739574909210205, "Policy/reward": 7.149289131164551, "Policy/grad_norm": 3.574946641921997, "Policy/value_function": 0.06004824861884117, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 17.05, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2425.460253577621, "collection_steps": 4624, "environment_transitions": 4734976, "learner_updates": 3694, "losses": {"Loss/state": 0.28351274132728577, "Loss/root_pos": 0.00012136927398387343, "Loss/root_ori": 0.00012725744454655796, "Loss/joint_pos": 0.0015152724226936698, "Loss/joint_vel": 3.7045094966888428, "Policy/reward": 7.282480239868164, "Policy/grad_norm": 1.8332996368408203, "Policy/value_function": 0.0553210973739624, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 22.46, "gpu_peak_allocated_gib": 4.593193531036377}
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+{"status": "training", "training_seconds": 2456.197138166579, "collection_steps": 4680, "environment_transitions": 4792320, "learner_updates": 3739, "losses": {"Loss/state": 0.28098422288894653, "Loss/root_pos": 0.00011409146100049838, "Loss/root_ori": 0.0001258801930816844, "Loss/joint_pos": 0.0014871854800730944, "Loss/joint_vel": 3.71002197265625, "Policy/reward": 7.05796480178833, "Policy/grad_norm": 1.7914584875106812, "Policy/value_function": 0.07413164526224136, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 20.49, "gpu_peak_allocated_gib": 4.593193531036377}
+{"status": "training", "training_seconds": 2472.1115662695665, "collection_steps": 4709, "environment_transitions": 4822016, "learner_updates": 3762, "losses": {"Loss/state": 0.28538045287132263, "Loss/root_pos": 0.00010985200060531497, "Loss/root_ori": 0.0001390280231134966, "Loss/joint_pos": 0.0015266772825270891, "Loss/joint_vel": 3.7431259155273438, "Policy/reward": 7.061595439910889, "Policy/grad_norm": 2.3172991275787354, "Policy/value_function": 0.07766098529100418, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 27.86, "gpu_peak_allocated_gib": 4.593193531036377}
+CHECKPOINT {"status": "completed", "training_seconds": 2472.1115662695665, "collection_steps": 4709, "environment_transitions": 4822016, "learner_updates": 3762, "losses": {"Loss/state": 0.28538045287132263, "Loss/root_pos": 0.00010985200060531497, "Loss/root_ori": 0.0001390280231134966, "Loss/joint_pos": 0.0015266772825270891, "Loss/joint_vel": 3.7431259155273438, "Policy/reward": 7.061595439910889, "Policy/grad_norm": 2.3172991275787354, "Policy/value_function": 0.07766098529100418, "Policy/bc_loss": 0.0}, "mean_recent_episode_steps": 27.86, "gpu_peak_allocated_gib": 4.593193531036377, "target_minutes": 41.2, "budget_overshoot_seconds": 0.11156626956653781, "all_parameters_finite": true, "checkpoint_sha256": {"actor.pt": "0a7647cd6b697627e2d5923d7b07fc1d701ab51548bc3333903838a6b5540eb2", "world_model.pt": "a7f5b1687512bd7a6b0b4740fa88f3a2e611a465879156340aaeebd413b149fe", "critic.pt": "7c56b43803f33a7a4666385a309a5c840efe8c84f554de054be3f502a742ae6f"}}

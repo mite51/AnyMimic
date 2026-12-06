@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-06",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "upstream": {
+    "supermimic": "5fb92297ab4fe3d86629d9f0c635334791bb0d5f",
+    "mjlab_research": "379c55e88b1dec73f93943e524a879b2ebbf45c5",
+    "python": "3.13",
+    "task": "SuperMimic-GenCoord-Spineback",
+    "simulator": "MuJoCo-Warp",
+    "control_hz": 30,
+    "physics_hz": 120
+  },
+  "validation": {
+    "status": "passed",
+    "bodies": 27,
+    "joints": 78,
+    "mass_kg": 1303.9824,
+    "frames": 712,
+    "clips": [
+      "walk",
+      "run",
+      "stalk",
+      "jump"
+    ],
+    "physics_hz": 120,
+    "control_hz": 30,
+    "native_reference_check": {
+      "quaternion_order": "wxyz",
+      "clips": {
+        "walk": {
+          "frames": 217,
+          "fps": 30,
+          "max_fk_error_m": 1.6686857726710969e-06,
+          "source_sha256": "df359fe47364f0888a00335381e570da08da9069e0b340db884129ad0600c71e",
+          "export_sha256": "e2dc18bf12a6c54edcb9f903a946170ad60dc5d8045144d83c4aadb9d4a9172a"
+        },
+        "run": {
+          "frames": 190,
+          "fps": 30,
+          "max_fk_error_m": 3.6009871493547507e-06,
+          "source_sha256": "c6e4e8711c1c5e5a3d051596e893dfa05e8d2ed9215435f40273aa5c53a9231e",
+          "export_sha256": "7da7281e48fae1da48929b90a7424606757dc7b68dd23f1f84d65879fdc25ab8"
+        },
+        "stalk": {
+          "frames": 209,
+          "fps": 30,
+          "max_fk_error_m": 1.0070541929252386e-06,
+          "source_sha256": "72e18e0b009d03b14813fc6992764c590e49a2a474b48a0a51de49567e1c1432",
+          "export_sha256": "095fd4777b316fe9a625a8d96d35dce68006c14deb8eda693b9465e3327146d8"
+        },
+        "jump": {
+          "frames": 96,
+          "fps": 30,
+          "max_fk_error_m": 5.34143843378132e-07,
+          "source_sha256": "78f0a95d98af8f9e02ac989f666959c74e72bd22e6e2858105ca4d4628afc4fa",
+          "export_sha256": "15bb87e180e259985506920b989fa66e0753347df7e976da637c041d8e3152ce"
+        }
+      }
+    },
+    "packages": {
+      "supermimic": "0.1.0",
+      "mjlab": "1.6.0",
+      "torch": "2.15.0",
+      "mujoco-core": "4.0.1",
+      "mujoco-warp": "4.0.1",
+      "warp-lang": "1.19.0"
+    },
+    "comparison_eligible": false,
+    "differentiable_fk_max_error_m": 1.7856143159633575e-06,
+    "actuator_calibration": "passed: stiffness, damping, effort and armature for all 78 hinges"
+  },
+  "smoke": {
+    "status": "completed",
+    "iterations": 12,
+    "num_envs": 16,
+    "environment_transitions": 192,
+    "learner_loop_seconds": 3.4426469689933583,
+    "actor_changed_tensors": 20,
+    "dynamics_changed_tensors": 10,
+    "all_parameters_finite": true,
+    "actor_reload": "passed",
+    "comparison_eligible": false
+  },
+  "pilot": {
+    "status": "completed",
+    "iterations": 640,
+    "num_envs": 64,
+    "environment_transitions": 40960,
+    "learner_loop_seconds": 67.86674480501097,
+    "actor_changed_tensors": 20,
+    "dynamics_changed_tensors": 10,
+    "all_parameters_finite": true,
+    "actor_reload": "passed",
+    "comparison_eligible": false,
+    "timing_scope": "Learner run, final checkpoint save and actor reload; excludes environment setup"
+  },
+  "scores": {
+    "comparison_eligible": false,
+    "simulator": "MuJoCo-Warp",
+    "checkpoint_sha256": "3166618475785c0bb73fb257bef4b11989fe39f98798cb72cd5a9021b1dca246",
+    "actions": {
+      "walk": {
+        "upright": 6,
+        "trials": 16,
+        "tracking_pass": 0,
+        "mean_link_error_m": 4.386179447174072,
+        "control_steps_per_trial": 203
+      },
+      "run": {
+        "upright": 1,
+        "trials": 16,
+        "tracking_pass": 0,
+        "mean_link_error_m": 8.560020446777344,
+        "control_steps_per_trial": 176
+      },
+      "stalk": {
+        "upright": 6,
+        "trials": 16,
+        "tracking_pass": 0,
+        "mean_link_error_m": 2.386819839477539,
+        "control_steps_per_trial": 195
+      },
+      "jump": {
+        "upright": 4,
+        "trials": 16,
+        "tracking_pass": 0,
+        "mean_link_error_m": 1.5758867263793945,
+        "control_steps_per_trial": 91
+      }
+    }
+  },
+  "checkpoint_sha256": {
+    "actor.pt": "3166618475785c0bb73fb257bef4b11989fe39f98798cb72cd5a9021b1dca246",
+    "world_model.pt": "8b8a8111fc16bb7dcee1e8337e700c218b775ec1f17cdfa079eb17cd277db946"
+  },
+  "config": "../../pretrained/supermimic-pilot/run.json",
+  "commands": [
+    "./run supermimic setup",
+    "./run supermimic export",
+    "./run supermimic check",
+    "./run supermimic smoke --iterations 640 --num-envs 64 --output ../../runs/supermimic/pilot",
+    "./run supermimic score --run pretrained/supermimic-pilot --checkpoint pretrained/supermimic-pilot --output ../../runs/supermimic/portable-score"
+  ],
+  "limitations": [
+    "Small 128-unit networks, short horizon, seed 0 only",
+    "40960 transitions versus 5242880 in the earlier 160-update PPO pilot",
+    "Different simulator, sampling distribution, actuation and rewards",
+    "No sphere-impact evaluation or convergence claim",
+    "PyTorch compilation disabled; timings exclude environment setup"
+  ],
+  "evaluation_seed": 0,
+  "checkpoint_portability": "Saved actor and world model reloaded from pretrained/supermimic-pilot with reference location overridden"
+}

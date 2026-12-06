@@ -1,0 +1,13 @@
+{
+  "frames": 334,
+  "fps": 15,
+  "trial": 0,
+  "source_trace_sha256": {
+    "walk": "3858b03ce11fb7c907f4ab433f819b6c9420ed1488572366ed6c27718c1105c0",
+    "run": "9d588c9c574294e1a47e10b045d67d65fa50efdef6831296c896e61eb3dafeec",
+    "stalk": "59d06c952cedd73962aae99ed1c0b3ed5b13374fc1bb0f54d3fdece1f77d75a7",
+    "jump": "90c2a27cc9fbdd139317eed974e3d790d67e361849417fde1ae099d48c0d6f90"
+  },
+  "video_sha256": "19170c6ecf9c9b3153f41b185e33dc6ba0d6befcdd6b5e7710c00d1a4be1010e",
+  "note": "Authored and simulated collision geometry; no sphere impacts; cameras follow each pelvis"
+}

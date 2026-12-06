@@ -1,0 +1,68 @@
+#!/usr/bin/env bash
+set -euo pipefail
+character=$(cd -- "$(dirname -- "$0")/.." && pwd)
+repo=$(cd -- "$character/../.." && pwd)
+workspace=${SUPERMIMIC_WORKSPACE:-$repo/runs/supermimic}
+python_bin=${SUPERMIMIC_PYTHON:-$workspace/upstream/.venv/bin/python}
+export PYTHONPATH="$character${PYTHONPATH:+:$PYTHONPATH}"
+export WANDB_MODE=${WANDB_MODE:-disabled} OMP_NUM_THREADS=${OMP_NUM_THREADS:-2}
+export PYTHONUNBUFFERED=1
+command=${1:-help}
+if (( $# )); then shift; fi
+case "$command" in
+  setup)
+    mkdir -p "$workspace"
+    for name in upstream mjlab_research; do
+      upstream_repo=$name
+      [[ $name != upstream ]] || upstream_repo=supermimic
+      revision=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])' "$character/supermimic_adapter/runtime.lock" "$upstream_repo")
+      if [[ ! -d $workspace/$name ]]; then
+        git clone "https://github.com/HybridRobotics/$upstream_repo.git" "$workspace/$name"
+      fi
+      actual=$(git -C "$workspace/$name" rev-parse HEAD)
+      if [[ $actual != "$revision" ]]; then
+        git -C "$workspace/$name" diff --quiet
+        git -C "$workspace/$name" diff --cached --quiet
+        git -C "$workspace/$name" checkout --detach "$revision"
+      fi
+    done
+    cp "$character/supermimic_adapter/uv.lock" "$workspace/upstream/uv.lock"
+    packaged="$character/pretrained/supermimic-clean/motions"
+    if [[ -d $packaged ]]; then
+      mkdir -p "$workspace/motions"
+      for file in "$packaged"/*.npz "$packaged/manifest.json"; do
+        if [[ -f $file && ! -e $workspace/motions/${file##*/} ]]; then
+          cp "$file" "$workspace/motions/${file##*/}"
+        fi
+      done
+    fi
+    export UV_CACHE_DIR="$workspace/uv-cache"
+    exec uv sync --project "$workspace/upstream" --frozen --no-dev ;;
+  export)
+    proto_python=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
+    export PYTHONPATH="${PROTOMOTIONS_ROOT:-$HOME/Dev/ProtoMotions}:$PYTHONPATH"
+    exec "$proto_python" "$character/supermimic_adapter/export.py" --out "$workspace/motions" "$@" ;;
+  train|smoke)
+    extra=()
+    if [[ $command == smoke ]]; then
+      extra=(--smoke --num-envs 16 --iterations 12)
+      export TORCH_COMPILE_DISABLE=1
+    fi
+    exec "$python_bin" -m supermimic_adapter.train --motions "$workspace/motions" \
+      --output "$workspace/$command" "${extra[@]}" "$@" ;;
+  check)
+    exec "$python_bin" -m supermimic_adapter.check --motions "$workspace/motions" \
+      --output "$workspace/check.json" "$@" ;;
+  timed)
+    export TORCH_COMPILE_DISABLE=${TORCH_COMPILE_DISABLE:-1}
+    exec "$python_bin" -m supermimic_adapter.timed --motions "$workspace/motions" \
+      --output "$workspace/time-budget" "$@" ;;
+  score)
+    export TORCH_COMPILE_DISABLE=${TORCH_COMPILE_DISABLE:-1}
+    exec "$python_bin" -m supermimic_adapter.score --motions "$workspace/motions" "$@" ;;
+  video)
+    proto_python=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
+    exec "$proto_python" -m supermimic_adapter.video --motions "$workspace/motions" \
+      --traces "$workspace/portable-score" --output "$repo/docs/anymimic/supermimic-pilot.mp4" "$@" ;;
+  *) echo "Usage: ./run supermimic {setup|export|check|smoke|train|timed|score|video} [options]" >&2; exit 2 ;;
+esac

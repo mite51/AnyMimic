@@ -13,6 +13,7 @@ export OPENBLAS_NUM_THREADS=1
 command=${1:-help}
 if (( $# )); then shift; fi
 case "$command" in
+    supermimic) exec bash supermimic_adapter/job "$@" ;;
     build) exec "$python_bin" build.py "$@" ;;
     check) exec "$python_bin" check_rig.py "$@" ;;
     train|resume)
@@ -40,5 +41,5 @@ case "$command" in
             "simulator.projectile.density=$density" simulator.projectile.hide_delay=60 ;;
     render) exec "${BLENDER:-blender}" --factory-startup -b source/rigged.blend \
             --python-exit-code 1 -P render.py -- "$@" ;;
-    *) echo "Usage: ./run {build|check|train|resume|play|score|impacts|render} [options]" >&2; exit 2 ;;
+    *) echo "Usage: ./run {build|check|train|resume|play|score|impacts|render|supermimic} [options]" >&2; exit 2 ;;
 esac

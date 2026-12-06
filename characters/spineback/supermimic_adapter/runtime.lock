@@ -1,0 +1,9 @@
+{
+  "supermimic": "5fb92297ab4fe3d86629d9f0c635334791bb0d5f",
+  "mjlab_research": "379c55e88b1dec73f93943e524a879b2ebbf45c5",
+  "python": "3.13",
+  "task": "SuperMimic-GenCoord-Spineback",
+  "simulator": "MuJoCo-Warp",
+  "control_hz": 30,
+  "physics_hz": 120
+}

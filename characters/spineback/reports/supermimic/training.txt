@@ -1,0 +1,3206 @@
+[INFO] Starting training loop for 640 iterations...
+################################################################################
+                            Learning iteration 0/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 64 
+                       Steps per second: 356 
+                        Collection time: 0.179s 
+                       WM Learning time: 0.000s 
+                   Policy Learning time: 0.000s 
+  Episode_Reward/motion_global_root_pos: 0.0015
+  Episode_Reward/motion_global_root_ori: 0.0016
+         Episode_Reward/motion_body_pos: 0.0029
+         Episode_Reward/motion_body_ori: 0.0021
+     Episode_Reward/motion_body_lin_vel: 0.0000
+     Episode_Reward/motion_body_ang_vel: 0.0000
+          Episode_Reward/action_rate_l2: -0.0039
+             Episode_Reward/joint_limit: -0.0019
+        Metrics/motion/error_anchor_pos: 0.0420
+        Metrics/motion/error_anchor_rot: 0.0822
+    Metrics/motion/error_anchor_lin_vel: 0.4408
+    Metrics/motion/error_anchor_ang_vel: 0.6557
+          Metrics/motion/error_body_pos: 4.9862
+          Metrics/motion/error_body_rot: 0.3245
+         Metrics/motion/error_joint_pos: 0.5040
+         Metrics/motion/error_joint_vel: 0.0000
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 0.7850
+      Metrics/motion/error_body_ang_vel: 0.6489
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 2.0000
+         Episode_Termination/anchor_pos: 0.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.18s
+                           Time elapsed: 00:00:00
+                                    ETA: 00:00:11
+
+################################################################################
+                            Learning iteration 1/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 704 
+                       Steps per second: 145 
+                        Collection time: 0.628s 
+                       WM Learning time: 0.298s 
+                   Policy Learning time: 3.478s 
+                             Loss/state: 8.0098
+                          Loss/root_pos: 0.0010
+                          Loss/root_ori: 0.0022
+                         Loss/joint_pos: 0.0686
+                         Loss/joint_vel: 92.3029
+                          Policy/reward: -7.9812
+                       Policy/grad_norm: 1.9954
+                  Policy/value_function: 0.4796
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.05
+                    Mean episode length: 4.15
+  Episode_Reward/motion_global_root_pos: 0.0041
+  Episode_Reward/motion_global_root_ori: 0.0052
+         Episode_Reward/motion_body_pos: 0.0065
+         Episode_Reward/motion_body_ori: 0.0048
+     Episode_Reward/motion_body_lin_vel: 0.0000
+     Episode_Reward/motion_body_ang_vel: 0.0001
+          Episode_Reward/action_rate_l2: -0.0127
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.2463
+        Metrics/motion/error_anchor_rot: 0.1943
+    Metrics/motion/error_anchor_lin_vel: 3.0186
+    Metrics/motion/error_anchor_ang_vel: 3.9788
+          Metrics/motion/error_body_pos: 0.2591
+          Metrics/motion/error_body_rot: 0.3669
+         Metrics/motion/error_joint_pos: 2.2300
+         Metrics/motion/error_joint_vel: 75.3475
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.9357
+      Metrics/motion/error_body_ang_vel: 9.6195
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.1000
+         Episode_Termination/anchor_pos: 13.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 4.40s
+                           Time elapsed: 00:00:04
+                                    ETA: 00:02:22
+
+################################################################################
+                            Learning iteration 2/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 1344 
+                       Steps per second: 645 
+                        Collection time: 0.339s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.642s 
+                             Loss/state: 5.8662
+                          Loss/root_pos: 0.0009
+                          Loss/root_ori: 0.0012
+                         Loss/joint_pos: 0.0643
+                         Loss/joint_vel: 54.4449
+                          Policy/reward: -3.7986
+                       Policy/grad_norm: 4.9994
+                  Policy/value_function: 0.1013
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 4.27
+  Episode_Reward/motion_global_root_pos: 0.0045
+  Episode_Reward/motion_global_root_ori: 0.0055
+         Episode_Reward/motion_body_pos: 0.0069
+         Episode_Reward/motion_body_ori: 0.0053
+     Episode_Reward/motion_body_lin_vel: 0.0000
+     Episode_Reward/motion_body_ang_vel: 0.0002
+          Episode_Reward/action_rate_l2: -0.0116
+             Episode_Reward/joint_limit: -0.0039
+        Metrics/motion/error_anchor_pos: 0.2473
+        Metrics/motion/error_anchor_rot: 0.1955
+    Metrics/motion/error_anchor_lin_vel: 3.0133
+    Metrics/motion/error_anchor_ang_vel: 4.1759
+          Metrics/motion/error_body_pos: 0.2534
+          Metrics/motion/error_body_rot: 0.3658
+         Metrics/motion/error_joint_pos: 2.1642
+         Metrics/motion/error_joint_vel: 68.5810
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6754
+      Metrics/motion/error_body_ang_vel: 9.0550
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 12.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:05
+                                    ETA: 00:01:53
+
+################################################################################
+                            Learning iteration 3/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 1984 
+                       Steps per second: 637 
+                        Collection time: 0.343s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 5.8711
+                          Loss/root_pos: 0.0006
+                          Loss/root_ori: 0.0013
+                         Loss/joint_pos: 0.0622
+                         Loss/joint_vel: 57.5737
+                          Policy/reward: -1.8930
+                       Policy/grad_norm: 0.4256
+                  Policy/value_function: 0.1283
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.08
+                    Mean episode length: 4.73
+  Episode_Reward/motion_global_root_pos: 0.0046
+  Episode_Reward/motion_global_root_ori: 0.0057
+         Episode_Reward/motion_body_pos: 0.0068
+         Episode_Reward/motion_body_ori: 0.0053
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0003
+          Episode_Reward/action_rate_l2: -0.0118
+             Episode_Reward/joint_limit: -0.0039
+        Metrics/motion/error_anchor_pos: 0.2434
+        Metrics/motion/error_anchor_rot: 0.1820
+    Metrics/motion/error_anchor_lin_vel: 3.0944
+    Metrics/motion/error_anchor_ang_vel: 3.4487
+          Metrics/motion/error_body_pos: 0.4219
+          Metrics/motion/error_body_rot: 0.3650
+         Metrics/motion/error_joint_pos: 2.1313
+         Metrics/motion/error_joint_vel: 68.1666
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7226
+      Metrics/motion/error_body_ang_vel: 8.7453
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 10.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:06
+                                    ETA: 00:01:38
+
+################################################################################
+                            Learning iteration 4/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 2624 
+                       Steps per second: 639 
+                        Collection time: 0.342s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.648s 
+                             Loss/state: 5.2925
+                          Loss/root_pos: 0.0004
+                          Loss/root_ori: 0.0014
+                         Loss/joint_pos: 0.0558
+                         Loss/joint_vel: 51.6338
+                          Policy/reward: -4.9892
+                       Policy/grad_norm: 1.8011
+                  Policy/value_function: 0.5856
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.09
+                    Mean episode length: 5.62
+  Episode_Reward/motion_global_root_pos: 0.0049
+  Episode_Reward/motion_global_root_ori: 0.0060
+         Episode_Reward/motion_body_pos: 0.0073
+         Episode_Reward/motion_body_ori: 0.0058
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0015
+          Episode_Reward/action_rate_l2: -0.0127
+             Episode_Reward/joint_limit: -0.0038
+        Metrics/motion/error_anchor_pos: 0.3022
+        Metrics/motion/error_anchor_rot: 0.2501
+    Metrics/motion/error_anchor_lin_vel: 2.9264
+    Metrics/motion/error_anchor_ang_vel: 3.8606
+          Metrics/motion/error_body_pos: 0.2757
+          Metrics/motion/error_body_rot: 0.3991
+         Metrics/motion/error_joint_pos: 2.1549
+         Metrics/motion/error_joint_vel: 68.1066
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6061
+      Metrics/motion/error_body_ang_vel: 8.9366
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 9.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:07
+                                    ETA: 00:01:29
+
+################################################################################
+                            Learning iteration 5/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 3264 
+                       Steps per second: 636 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.654s 
+                             Loss/state: 4.3924
+                          Loss/root_pos: 0.0005
+                          Loss/root_ori: 0.0021
+                         Loss/joint_pos: 0.0459
+                         Loss/joint_vel: 40.3626
+                          Policy/reward: -3.7823
+                       Policy/grad_norm: 0.5515
+                  Policy/value_function: 0.3505
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.11
+                    Mean episode length: 6.39
+  Episode_Reward/motion_global_root_pos: 0.0052
+  Episode_Reward/motion_global_root_ori: 0.0067
+         Episode_Reward/motion_body_pos: 0.0076
+         Episode_Reward/motion_body_ori: 0.0061
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0020
+          Episode_Reward/action_rate_l2: -0.0132
+             Episode_Reward/joint_limit: -0.0044
+        Metrics/motion/error_anchor_pos: 0.3220
+        Metrics/motion/error_anchor_rot: 0.2535
+    Metrics/motion/error_anchor_lin_vel: 2.9304
+    Metrics/motion/error_anchor_ang_vel: 3.8559
+          Metrics/motion/error_body_pos: 0.4038
+          Metrics/motion/error_body_rot: 0.4240
+         Metrics/motion/error_joint_pos: 2.1738
+         Metrics/motion/error_joint_vel: 64.2591
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6282
+      Metrics/motion/error_body_ang_vel: 8.4514
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 9.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:08
+                                    ETA: 00:01:22
+
+################################################################################
+                            Learning iteration 6/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 3904 
+                       Steps per second: 637 
+                        Collection time: 0.342s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 5.1802
+                          Loss/root_pos: 0.0005
+                          Loss/root_ori: 0.0009
+                         Loss/joint_pos: 0.0437
+                         Loss/joint_vel: 62.4392
+                          Policy/reward: -2.2735
+                       Policy/grad_norm: 0.3251
+                  Policy/value_function: 0.0982
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.16
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0063
+         Episode_Reward/motion_body_pos: 0.0077
+         Episode_Reward/motion_body_ori: 0.0063
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0013
+          Episode_Reward/action_rate_l2: -0.0132
+             Episode_Reward/joint_limit: -0.0047
+        Metrics/motion/error_anchor_pos: 0.2789
+        Metrics/motion/error_anchor_rot: 0.2134
+    Metrics/motion/error_anchor_lin_vel: 2.8685
+    Metrics/motion/error_anchor_ang_vel: 4.1533
+          Metrics/motion/error_body_pos: 0.2676
+          Metrics/motion/error_body_rot: 0.3671
+         Metrics/motion/error_joint_pos: 2.1814
+         Metrics/motion/error_joint_vel: 70.2455
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6146
+      Metrics/motion/error_body_ang_vel: 8.6816
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 8.7000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:09
+                                    ETA: 00:01:18
+
+################################################################################
+                            Learning iteration 7/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 4544 
+                       Steps per second: 643 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.643s 
+                             Loss/state: 4.8877
+                          Loss/root_pos: 0.0003
+                          Loss/root_ori: 0.0016
+                         Loss/joint_pos: 0.0449
+                         Loss/joint_vel: 54.0014
+                          Policy/reward: -2.9192
+                       Policy/grad_norm: 0.5295
+                  Policy/value_function: 0.2075
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.16
+                    Mean episode length: 7.72
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0081
+         Episode_Reward/motion_body_pos: 0.0092
+         Episode_Reward/motion_body_ori: 0.0078
+     Episode_Reward/motion_body_lin_vel: 0.0004
+     Episode_Reward/motion_body_ang_vel: 0.0057
+          Episode_Reward/action_rate_l2: -0.0144
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.3741
+        Metrics/motion/error_anchor_rot: 0.2590
+    Metrics/motion/error_anchor_lin_vel: 2.9816
+    Metrics/motion/error_anchor_ang_vel: 4.2230
+          Metrics/motion/error_body_pos: 0.2940
+          Metrics/motion/error_body_rot: 0.4312
+         Metrics/motion/error_joint_pos: 2.3111
+         Metrics/motion/error_joint_vel: 66.6807
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6271
+      Metrics/motion/error_body_ang_vel: 8.7366
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 9.6000
+         Episode_Termination/anchor_ori: 0.1000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:10
+                                    ETA: 00:01:14
+
+################################################################################
+                            Learning iteration 8/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 5184 
+                       Steps per second: 642 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.648s 
+                             Loss/state: 5.6520
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0017
+                         Loss/joint_pos: 0.0592
+                         Loss/joint_vel: 55.9119
+                          Policy/reward: -1.9526
+                       Policy/grad_norm: 0.2119
+                  Policy/value_function: 0.1337
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.56
+  Episode_Reward/motion_global_root_pos: 0.0050
+  Episode_Reward/motion_global_root_ori: 0.0058
+         Episode_Reward/motion_body_pos: 0.0066
+         Episode_Reward/motion_body_ori: 0.0050
+     Episode_Reward/motion_body_lin_vel: 0.0000
+     Episode_Reward/motion_body_ang_vel: 0.0005
+          Episode_Reward/action_rate_l2: -0.0134
+             Episode_Reward/joint_limit: -0.0050
+        Metrics/motion/error_anchor_pos: 0.2703
+        Metrics/motion/error_anchor_rot: 0.2534
+    Metrics/motion/error_anchor_lin_vel: 2.9661
+    Metrics/motion/error_anchor_ang_vel: 4.3272
+          Metrics/motion/error_body_pos: 0.2935
+          Metrics/motion/error_body_rot: 0.4258
+         Metrics/motion/error_joint_pos: 2.3065
+         Metrics/motion/error_joint_vel: 70.0588
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7575
+      Metrics/motion/error_body_ang_vel: 9.2101
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 8.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:11
+                                    ETA: 00:01:10
+
+################################################################################
+                            Learning iteration 9/64                              
+
+                               Run name: anymimic-spineback
+                            Total steps: 5824 
+                       Steps per second: 636 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.654s 
+                             Loss/state: 2.6335
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0011
+                         Loss/joint_pos: 0.0334
+                         Loss/joint_vel: 19.2638
+                          Policy/reward: -0.7919
+                       Policy/grad_norm: 0.2064
+                  Policy/value_function: 0.0373
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.17
+                    Mean episode length: 6.91
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0081
+         Episode_Reward/motion_body_pos: 0.0093
+         Episode_Reward/motion_body_ori: 0.0080
+     Episode_Reward/motion_body_lin_vel: 0.0004
+     Episode_Reward/motion_body_ang_vel: 0.0051
+          Episode_Reward/action_rate_l2: -0.0127
+             Episode_Reward/joint_limit: -0.0040
+        Metrics/motion/error_anchor_pos: 0.3298
+        Metrics/motion/error_anchor_rot: 0.2374
+    Metrics/motion/error_anchor_lin_vel: 2.6823
+    Metrics/motion/error_anchor_ang_vel: 3.7381
+          Metrics/motion/error_body_pos: 0.6414
+          Metrics/motion/error_body_rot: 0.3970
+         Metrics/motion/error_joint_pos: 2.2534
+         Metrics/motion/error_joint_vel: 63.1992
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4319
+      Metrics/motion/error_body_ang_vel: 8.3564
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 7.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:12
+                                    ETA: 00:01:07
+
+################################################################################
+                            Learning iteration 10/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 6464 
+                       Steps per second: 642 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.648s 
+                             Loss/state: 4.6200
+                          Loss/root_pos: 0.0004
+                          Loss/root_ori: 0.0013
+                         Loss/joint_pos: 0.0394
+                         Loss/joint_vel: 53.9485
+                          Policy/reward: -1.4358
+                       Policy/grad_norm: 0.4314
+                  Policy/value_function: 0.0469
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.15
+                    Mean episode length: 6.39
+  Episode_Reward/motion_global_root_pos: 0.0055
+  Episode_Reward/motion_global_root_ori: 0.0074
+         Episode_Reward/motion_body_pos: 0.0085
+         Episode_Reward/motion_body_ori: 0.0067
+     Episode_Reward/motion_body_lin_vel: 0.0004
+     Episode_Reward/motion_body_ang_vel: 0.0026
+          Episode_Reward/action_rate_l2: -0.0132
+             Episode_Reward/joint_limit: -0.0047
+        Metrics/motion/error_anchor_pos: 0.2899
+        Metrics/motion/error_anchor_rot: 0.2493
+    Metrics/motion/error_anchor_lin_vel: 2.7610
+    Metrics/motion/error_anchor_ang_vel: 4.0260
+          Metrics/motion/error_body_pos: 0.4296
+          Metrics/motion/error_body_rot: 0.3984
+         Metrics/motion/error_joint_pos: 2.1969
+         Metrics/motion/error_joint_vel: 64.2069
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5595
+      Metrics/motion/error_body_ang_vel: 8.5832
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 8.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:13
+                                    ETA: 00:01:05
+
+################################################################################
+                            Learning iteration 11/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 7104 
+                       Steps per second: 640 
+                        Collection time: 0.337s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 2.9761
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0016
+                         Loss/joint_pos: 0.0328
+                         Loss/joint_vel: 25.8833
+                          Policy/reward: -2.0071
+                       Policy/grad_norm: 0.5399
+                  Policy/value_function: 0.0586
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.18
+                    Mean episode length: 7.70
+  Episode_Reward/motion_global_root_pos: 0.0055
+  Episode_Reward/motion_global_root_ori: 0.0079
+         Episode_Reward/motion_body_pos: 0.0091
+         Episode_Reward/motion_body_ori: 0.0079
+     Episode_Reward/motion_body_lin_vel: 0.0005
+     Episode_Reward/motion_body_ang_vel: 0.0047
+          Episode_Reward/action_rate_l2: -0.0134
+             Episode_Reward/joint_limit: -0.0032
+        Metrics/motion/error_anchor_pos: 0.3621
+        Metrics/motion/error_anchor_rot: 0.2616
+    Metrics/motion/error_anchor_lin_vel: 2.8466
+    Metrics/motion/error_anchor_ang_vel: 3.4271
+          Metrics/motion/error_body_pos: 0.7657
+          Metrics/motion/error_body_rot: 0.4215
+         Metrics/motion/error_joint_pos: 2.2510
+         Metrics/motion/error_joint_vel: 59.4307
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.3732
+      Metrics/motion/error_body_ang_vel: 7.7715
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 8.4000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:14
+                                    ETA: 00:01:03
+
+################################################################################
+                            Learning iteration 12/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 7744 
+                       Steps per second: 641 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.647s 
+                             Loss/state: 5.4745
+                          Loss/root_pos: 0.0003
+                          Loss/root_ori: 0.0018
+                         Loss/joint_pos: 0.0579
+                         Loss/joint_vel: 53.0307
+                          Policy/reward: -2.3196
+                       Policy/grad_norm: 0.2987
+                  Policy/value_function: 0.1059
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.14
+                    Mean episode length: 7.51
+  Episode_Reward/motion_global_root_pos: 0.0052
+  Episode_Reward/motion_global_root_ori: 0.0067
+         Episode_Reward/motion_body_pos: 0.0082
+         Episode_Reward/motion_body_ori: 0.0067
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0036
+          Episode_Reward/action_rate_l2: -0.0134
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.3416
+        Metrics/motion/error_anchor_rot: 0.2750
+    Metrics/motion/error_anchor_lin_vel: 3.0736
+    Metrics/motion/error_anchor_ang_vel: 4.2626
+          Metrics/motion/error_body_pos: 0.2939
+          Metrics/motion/error_body_rot: 0.4358
+         Metrics/motion/error_joint_pos: 2.2479
+         Metrics/motion/error_joint_vel: 66.7184
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6968
+      Metrics/motion/error_body_ang_vel: 8.6821
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 10.8000
+         Episode_Termination/anchor_ori: 0.1000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:15
+                                    ETA: 00:01:01
+
+################################################################################
+                            Learning iteration 13/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 8384 
+                       Steps per second: 630 
+                        Collection time: 0.342s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.662s 
+                             Loss/state: 3.6169
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0012
+                         Loss/joint_pos: 0.0424
+                         Loss/joint_vel: 30.9659
+                          Policy/reward: -1.3525
+                       Policy/grad_norm: 0.2381
+                  Policy/value_function: 0.0564
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.14
+                    Mean episode length: 6.45
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0062
+         Episode_Reward/motion_body_pos: 0.0082
+         Episode_Reward/motion_body_ori: 0.0065
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0010
+          Episode_Reward/action_rate_l2: -0.0137
+             Episode_Reward/joint_limit: -0.0035
+        Metrics/motion/error_anchor_pos: 0.2653
+        Metrics/motion/error_anchor_rot: 0.2685
+    Metrics/motion/error_anchor_lin_vel: 2.8421
+    Metrics/motion/error_anchor_ang_vel: 4.0982
+          Metrics/motion/error_body_pos: 0.2696
+          Metrics/motion/error_body_rot: 0.3851
+         Metrics/motion/error_joint_pos: 2.2280
+         Metrics/motion/error_joint_vel: 65.3537
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5650
+      Metrics/motion/error_body_ang_vel: 8.4185
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.1000
+         Episode_Termination/anchor_pos: 8.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:16
+                                    ETA: 00:00:59
+
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+################################################################################
+                            Learning iteration 14/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 9024 
+                       Steps per second: 635 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.656s 
+                             Loss/state: 4.7437
+                          Loss/root_pos: 0.0003
+                          Loss/root_ori: 0.0016
+                         Loss/joint_pos: 0.0422
+                         Loss/joint_vel: 53.5272
+                          Policy/reward: -0.7659
+                       Policy/grad_norm: 0.4995
+                  Policy/value_function: 0.0614
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.17
+                    Mean episode length: 7.57
+  Episode_Reward/motion_global_root_pos: 0.0058
+  Episode_Reward/motion_global_root_ori: 0.0072
+         Episode_Reward/motion_body_pos: 0.0092
+         Episode_Reward/motion_body_ori: 0.0078
+     Episode_Reward/motion_body_lin_vel: 0.0005
+     Episode_Reward/motion_body_ang_vel: 0.0054
+          Episode_Reward/action_rate_l2: -0.0141
+             Episode_Reward/joint_limit: -0.0038
+        Metrics/motion/error_anchor_pos: 0.3541
+        Metrics/motion/error_anchor_rot: 0.2560
+    Metrics/motion/error_anchor_lin_vel: 2.9294
+    Metrics/motion/error_anchor_ang_vel: 3.5728
+          Metrics/motion/error_body_pos: 0.3859
+          Metrics/motion/error_body_rot: 0.4102
+         Metrics/motion/error_joint_pos: 2.1423
+         Metrics/motion/error_joint_vel: 59.3570
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4449
+      Metrics/motion/error_body_ang_vel: 7.7076
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 10.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:17
+                                    ETA: 00:00:57
+
+################################################################################
+                            Learning iteration 15/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 9664 
+                       Steps per second: 643 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.644s 
+                             Loss/state: 4.2632
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0008
+                         Loss/joint_pos: 0.0470
+                         Loss/joint_vel: 41.3425
+                          Policy/reward: -1.9444
+                       Policy/grad_norm: 0.6424
+                  Policy/value_function: 0.1862
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.17
+                    Mean episode length: 7.50
+  Episode_Reward/motion_global_root_pos: 0.0053
+  Episode_Reward/motion_global_root_ori: 0.0076
+         Episode_Reward/motion_body_pos: 0.0089
+         Episode_Reward/motion_body_ori: 0.0073
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0039
+          Episode_Reward/action_rate_l2: -0.0138
+             Episode_Reward/joint_limit: -0.0049
+        Metrics/motion/error_anchor_pos: 0.3471
+        Metrics/motion/error_anchor_rot: 0.2370
+    Metrics/motion/error_anchor_lin_vel: 2.9625
+    Metrics/motion/error_anchor_ang_vel: 3.8215
+          Metrics/motion/error_body_pos: 0.3261
+          Metrics/motion/error_body_rot: 0.4161
+         Metrics/motion/error_joint_pos: 2.2487
+         Metrics/motion/error_joint_vel: 67.0036
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6353
+      Metrics/motion/error_body_ang_vel: 8.6964
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.8000
+         Episode_Termination/anchor_pos: 11.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:18
+                                    ETA: 00:00:55
+
+################################################################################
+                            Learning iteration 16/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 10304 
+                       Steps per second: 638 
+                        Collection time: 0.341s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 3.4028
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0011
+                         Loss/joint_pos: 0.0422
+                         Loss/joint_vel: 27.0110
+                          Policy/reward: -5.7821
+                       Policy/grad_norm: 0.9077
+                  Policy/value_function: 0.5836
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.12
+                    Mean episode length: 5.52
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0065
+         Episode_Reward/motion_body_pos: 0.0078
+         Episode_Reward/motion_body_ori: 0.0063
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0017
+          Episode_Reward/action_rate_l2: -0.0137
+             Episode_Reward/joint_limit: -0.0039
+        Metrics/motion/error_anchor_pos: 0.2750
+        Metrics/motion/error_anchor_rot: 0.2032
+    Metrics/motion/error_anchor_lin_vel: 2.8306
+    Metrics/motion/error_anchor_ang_vel: 3.7242
+          Metrics/motion/error_body_pos: 0.3646
+          Metrics/motion/error_body_rot: 0.3783
+         Metrics/motion/error_joint_pos: 2.1515
+         Metrics/motion/error_joint_vel: 68.6774
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5176
+      Metrics/motion/error_body_ang_vel: 8.6969
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 1.2000
+         Episode_Termination/anchor_pos: 10.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:19
+                                    ETA: 00:00:54
+
+################################################################################
+                            Learning iteration 17/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 10944 
+                       Steps per second: 631 
+                        Collection time: 0.345s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.657s 
+                             Loss/state: 4.7689
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0017
+                         Loss/joint_pos: 0.0549
+                         Loss/joint_vel: 41.5697
+                          Policy/reward: -1.3337
+                       Policy/grad_norm: 0.4831
+                  Policy/value_function: 0.0704
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.15
+                    Mean episode length: 6.96
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0080
+         Episode_Reward/motion_body_pos: 0.0094
+         Episode_Reward/motion_body_ori: 0.0082
+     Episode_Reward/motion_body_lin_vel: 0.0005
+     Episode_Reward/motion_body_ang_vel: 0.0048
+          Episode_Reward/action_rate_l2: -0.0146
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.3452
+        Metrics/motion/error_anchor_rot: 0.2396
+    Metrics/motion/error_anchor_lin_vel: 2.9249
+    Metrics/motion/error_anchor_ang_vel: 3.4963
+          Metrics/motion/error_body_pos: 0.3498
+          Metrics/motion/error_body_rot: 0.4073
+         Metrics/motion/error_joint_pos: 2.2451
+         Metrics/motion/error_joint_vel: 62.0174
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5441
+      Metrics/motion/error_body_ang_vel: 8.2870
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:20
+                                    ETA: 00:00:52
+
+################################################################################
+                            Learning iteration 18/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 11584 
+                       Steps per second: 641 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 4.3770
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0012
+                         Loss/joint_pos: 0.0495
+                         Loss/joint_vel: 40.0964
+                          Policy/reward: -4.2289
+                       Policy/grad_norm: 0.8954
+                  Policy/value_function: 0.1965
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.08
+                    Mean episode length: 5.66
+  Episode_Reward/motion_global_root_pos: 0.0053
+  Episode_Reward/motion_global_root_ori: 0.0062
+         Episode_Reward/motion_body_pos: 0.0073
+         Episode_Reward/motion_body_ori: 0.0057
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0015
+          Episode_Reward/action_rate_l2: -0.0144
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.2835
+        Metrics/motion/error_anchor_rot: 0.2505
+    Metrics/motion/error_anchor_lin_vel: 2.9167
+    Metrics/motion/error_anchor_ang_vel: 3.7676
+          Metrics/motion/error_body_pos: 0.2728
+          Metrics/motion/error_body_rot: 0.3946
+         Metrics/motion/error_joint_pos: 2.0842
+         Metrics/motion/error_joint_vel: 63.9275
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5876
+      Metrics/motion/error_body_ang_vel: 8.4534
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 10.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:21
+                                    ETA: 00:00:51
+
+################################################################################
+                            Learning iteration 19/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 12224 
+                       Steps per second: 640 
+                        Collection time: 0.339s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 6.3909
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0015
+                         Loss/joint_pos: 0.0720
+                         Loss/joint_vel: 59.7700
+                          Policy/reward: -6.9200
+                       Policy/grad_norm: 0.7370
+                  Policy/value_function: 1.7280
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.20
+                    Mean episode length: 7.48
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0102
+         Episode_Reward/motion_body_pos: 0.0107
+         Episode_Reward/motion_body_ori: 0.0099
+     Episode_Reward/motion_body_lin_vel: 0.0006
+     Episode_Reward/motion_body_ang_vel: 0.0082
+          Episode_Reward/action_rate_l2: -0.0143
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.4068
+        Metrics/motion/error_anchor_rot: 0.2330
+    Metrics/motion/error_anchor_lin_vel: 2.9474
+    Metrics/motion/error_anchor_ang_vel: 3.8045
+          Metrics/motion/error_body_pos: 0.2980
+          Metrics/motion/error_body_rot: 0.3873
+         Metrics/motion/error_joint_pos: 2.1502
+         Metrics/motion/error_joint_vel: 64.4348
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5527
+      Metrics/motion/error_body_ang_vel: 8.1745
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 10.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:22
+                                    ETA: 00:00:49
+
+################################################################################
+                            Learning iteration 20/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 12864 
+                       Steps per second: 646 
+                        Collection time: 0.336s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.644s 
+                             Loss/state: 4.4048
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0016
+                         Loss/joint_pos: 0.0528
+                         Loss/joint_vel: 36.2869
+                          Policy/reward: -3.6434
+                       Policy/grad_norm: 0.5248
+                  Policy/value_function: 0.1588
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.12
+                    Mean episode length: 6.93
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0068
+         Episode_Reward/motion_body_pos: 0.0078
+         Episode_Reward/motion_body_ori: 0.0062
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0023
+          Episode_Reward/action_rate_l2: -0.0144
+             Episode_Reward/joint_limit: -0.0046
+        Metrics/motion/error_anchor_pos: 0.3093
+        Metrics/motion/error_anchor_rot: 0.2339
+    Metrics/motion/error_anchor_lin_vel: 3.0900
+    Metrics/motion/error_anchor_ang_vel: 3.6414
+          Metrics/motion/error_body_pos: 0.5045
+          Metrics/motion/error_body_rot: 0.4052
+         Metrics/motion/error_joint_pos: 2.2819
+         Metrics/motion/error_joint_vel: 70.3675
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7051
+      Metrics/motion/error_body_ang_vel: 8.8444
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 11.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:23
+                                    ETA: 00:00:48
+
+################################################################################
+                            Learning iteration 21/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 13504 
+                       Steps per second: 633 
+                        Collection time: 0.345s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.655s 
+                             Loss/state: 4.0996
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0009
+                         Loss/joint_pos: 0.0465
+                         Loss/joint_vel: 38.1337
+                          Policy/reward: -2.4420
+                       Policy/grad_norm: 0.6087
+                  Policy/value_function: 0.0815
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.90
+  Episode_Reward/motion_global_root_pos: 0.0052
+  Episode_Reward/motion_global_root_ori: 0.0065
+         Episode_Reward/motion_body_pos: 0.0075
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0019
+          Episode_Reward/action_rate_l2: -0.0148
+             Episode_Reward/joint_limit: -0.0046
+        Metrics/motion/error_anchor_pos: 0.2905
+        Metrics/motion/error_anchor_rot: 0.2235
+    Metrics/motion/error_anchor_lin_vel: 2.9547
+    Metrics/motion/error_anchor_ang_vel: 3.7402
+          Metrics/motion/error_body_pos: 0.2836
+          Metrics/motion/error_body_rot: 0.4003
+         Metrics/motion/error_joint_pos: 2.1905
+         Metrics/motion/error_joint_vel: 67.5495
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6591
+      Metrics/motion/error_body_ang_vel: 8.5556
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 11.1000
+         Episode_Termination/anchor_ori: 0.1000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:24
+                                    ETA: 00:00:46
+
+################################################################################
+                            Learning iteration 22/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 14144 
+                       Steps per second: 638 
+                        Collection time: 0.348s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.644s 
+                             Loss/state: 4.1272
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0010
+                         Loss/joint_pos: 0.0504
+                         Loss/joint_vel: 34.2122
+                          Policy/reward: -2.4893
+                       Policy/grad_norm: 0.9792
+                  Policy/value_function: 0.2206
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.06
+                    Mean episode length: 5.10
+  Episode_Reward/motion_global_root_pos: 0.0053
+  Episode_Reward/motion_global_root_ori: 0.0060
+         Episode_Reward/motion_body_pos: 0.0075
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0008
+          Episode_Reward/action_rate_l2: -0.0140
+             Episode_Reward/joint_limit: -0.0041
+        Metrics/motion/error_anchor_pos: 0.2423
+        Metrics/motion/error_anchor_rot: 0.2095
+    Metrics/motion/error_anchor_lin_vel: 2.9169
+    Metrics/motion/error_anchor_ang_vel: 3.8804
+          Metrics/motion/error_body_pos: 0.3808
+          Metrics/motion/error_body_rot: 0.3788
+         Metrics/motion/error_joint_pos: 2.1140
+         Metrics/motion/error_joint_vel: 64.6472
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5126
+      Metrics/motion/error_body_ang_vel: 8.1568
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 9.7000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:25
+                                    ETA: 00:00:45
+
+################################################################################
+                            Learning iteration 23/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 14784 
+                       Steps per second: 632 
+                        Collection time: 0.352s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 3.7003
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0008
+                         Loss/joint_pos: 0.0359
+                         Loss/joint_vel: 40.4748
+                          Policy/reward: -3.6229
+                       Policy/grad_norm: 0.4947
+                  Policy/value_function: 0.1320
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.09
+                    Mean episode length: 5.76
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0063
+         Episode_Reward/motion_body_pos: 0.0074
+         Episode_Reward/motion_body_ori: 0.0056
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0015
+          Episode_Reward/action_rate_l2: -0.0148
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.2644
+        Metrics/motion/error_anchor_rot: 0.2292
+    Metrics/motion/error_anchor_lin_vel: 3.0266
+    Metrics/motion/error_anchor_ang_vel: 3.9286
+          Metrics/motion/error_body_pos: 0.3548
+          Metrics/motion/error_body_rot: 0.4052
+         Metrics/motion/error_joint_pos: 2.2359
+         Metrics/motion/error_joint_vel: 65.3931
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6434
+      Metrics/motion/error_body_ang_vel: 8.6132
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 10.8000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:26
+                                    ETA: 00:00:44
+
+################################################################################
+                            Learning iteration 24/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 15424 
+                       Steps per second: 631 
+                        Collection time: 0.351s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 5.0095
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0015
+                         Loss/joint_pos: 0.0494
+                         Loss/joint_vel: 52.6189
+                          Policy/reward: -3.1224
+                       Policy/grad_norm: 0.4362
+                  Policy/value_function: 0.2842
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.18
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0060
+         Episode_Reward/motion_body_pos: 0.0070
+         Episode_Reward/motion_body_ori: 0.0054
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0015
+          Episode_Reward/action_rate_l2: -0.0142
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.2639
+        Metrics/motion/error_anchor_rot: 0.2164
+    Metrics/motion/error_anchor_lin_vel: 2.9525
+    Metrics/motion/error_anchor_ang_vel: 4.0802
+          Metrics/motion/error_body_pos: 0.2779
+          Metrics/motion/error_body_rot: 0.3939
+         Metrics/motion/error_joint_pos: 2.2719
+         Metrics/motion/error_joint_vel: 70.1715
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7249
+      Metrics/motion/error_body_ang_vel: 9.2103
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.7000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:27
+                                    ETA: 00:00:43
+
+################################################################################
+                            Learning iteration 25/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 16064 
+                       Steps per second: 628 
+                        Collection time: 0.351s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.655s 
+                             Loss/state: 5.7812
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0013
+                         Loss/joint_pos: 0.0608
+                         Loss/joint_vel: 58.4408
+                          Policy/reward: -5.5765
+                       Policy/grad_norm: 0.7298
+                  Policy/value_function: 0.3587
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.11
+                    Mean episode length: 6.73
+  Episode_Reward/motion_global_root_pos: 0.0053
+  Episode_Reward/motion_global_root_ori: 0.0070
+         Episode_Reward/motion_body_pos: 0.0084
+         Episode_Reward/motion_body_ori: 0.0066
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0029
+          Episode_Reward/action_rate_l2: -0.0152
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.3241
+        Metrics/motion/error_anchor_rot: 0.2550
+    Metrics/motion/error_anchor_lin_vel: 3.0471
+    Metrics/motion/error_anchor_ang_vel: 4.0378
+          Metrics/motion/error_body_pos: 0.3171
+          Metrics/motion/error_body_rot: 0.4048
+         Metrics/motion/error_joint_pos: 2.2602
+         Metrics/motion/error_joint_vel: 68.0024
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6882
+      Metrics/motion/error_body_ang_vel: 8.6698
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.02s
+                           Time elapsed: 00:00:28
+                                    ETA: 00:00:41
+
+################################################################################
+                            Learning iteration 26/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 16704 
+                       Steps per second: 628 
+                        Collection time: 0.352s 
+                       WM Learning time: 0.012s 
+                   Policy Learning time: 0.654s 
+                             Loss/state: 4.2713
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0011
+                         Loss/joint_pos: 0.0450
+                         Loss/joint_vel: 42.7562
+                          Policy/reward: -6.6090
+                       Policy/grad_norm: 1.0843
+                  Policy/value_function: 0.5724
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.05
+                    Mean episode length: 5.17
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0064
+         Episode_Reward/motion_body_pos: 0.0074
+         Episode_Reward/motion_body_ori: 0.0057
+     Episode_Reward/motion_body_lin_vel: 0.0000
+     Episode_Reward/motion_body_ang_vel: 0.0007
+          Episode_Reward/action_rate_l2: -0.0152
+             Episode_Reward/joint_limit: -0.0043
+        Metrics/motion/error_anchor_pos: 0.2592
+        Metrics/motion/error_anchor_rot: 0.2206
+    Metrics/motion/error_anchor_lin_vel: 2.8593
+    Metrics/motion/error_anchor_ang_vel: 3.7966
+          Metrics/motion/error_body_pos: 0.4185
+          Metrics/motion/error_body_rot: 0.3925
+         Metrics/motion/error_joint_pos: 2.2488
+         Metrics/motion/error_joint_vel: 70.7231
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6860
+      Metrics/motion/error_body_ang_vel: 8.9935
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 11.4000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.02s
+                           Time elapsed: 00:00:29
+                                    ETA: 00:00:40
+
+################################################################################
+                            Learning iteration 27/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 17344 
+                       Steps per second: 638 
+                        Collection time: 0.346s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.645s 
+                             Loss/state: 5.7956
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0017
+                         Loss/joint_pos: 0.0627
+                         Loss/joint_vel: 55.5645
+                          Policy/reward: -7.5232
+                       Policy/grad_norm: 1.4265
+                  Policy/value_function: 0.2489
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.06
+                    Mean episode length: 5.19
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0057
+         Episode_Reward/motion_body_pos: 0.0069
+         Episode_Reward/motion_body_ori: 0.0055
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0010
+          Episode_Reward/action_rate_l2: -0.0149
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.2699
+        Metrics/motion/error_anchor_rot: 0.2417
+    Metrics/motion/error_anchor_lin_vel: 3.0518
+    Metrics/motion/error_anchor_ang_vel: 4.3136
+          Metrics/motion/error_body_pos: 0.2766
+          Metrics/motion/error_body_rot: 0.4036
+         Metrics/motion/error_joint_pos: 2.3065
+         Metrics/motion/error_joint_vel: 69.8498
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7455
+      Metrics/motion/error_body_ang_vel: 9.1011
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 10.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:30
+                                    ETA: 00:00:39
+
+################################################################################
+                            Learning iteration 28/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 17984 
+                       Steps per second: 641 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.647s 
+                             Loss/state: 6.3970
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0014
+                         Loss/joint_pos: 0.0739
+                         Loss/joint_vel: 58.3601
+                          Policy/reward: -4.5535
+                       Policy/grad_norm: 0.5239
+                  Policy/value_function: 0.1657
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.10
+                    Mean episode length: 5.87
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0066
+         Episode_Reward/motion_body_pos: 0.0077
+         Episode_Reward/motion_body_ori: 0.0061
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0021
+          Episode_Reward/action_rate_l2: -0.0149
+             Episode_Reward/joint_limit: -0.0039
+        Metrics/motion/error_anchor_pos: 0.2778
+        Metrics/motion/error_anchor_rot: 0.2206
+    Metrics/motion/error_anchor_lin_vel: 2.7934
+    Metrics/motion/error_anchor_ang_vel: 3.6653
+          Metrics/motion/error_body_pos: 0.2753
+          Metrics/motion/error_body_rot: 0.3989
+         Metrics/motion/error_joint_pos: 2.3115
+         Metrics/motion/error_joint_vel: 65.7178
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4970
+      Metrics/motion/error_body_ang_vel: 8.6055
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 11.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:31
+                                    ETA: 00:00:38
+
+################################################################################
+                            Learning iteration 29/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 18624 
+                       Steps per second: 634 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.657s 
+                             Loss/state: 4.8397
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0007
+                         Loss/joint_pos: 0.0445
+                         Loss/joint_vel: 56.4371
+                          Policy/reward: -3.8458
+                       Policy/grad_norm: 0.9004
+                  Policy/value_function: 0.4862
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.11
+                    Mean episode length: 6.28
+  Episode_Reward/motion_global_root_pos: 0.0046
+  Episode_Reward/motion_global_root_ori: 0.0073
+         Episode_Reward/motion_body_pos: 0.0083
+         Episode_Reward/motion_body_ori: 0.0067
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0028
+          Episode_Reward/action_rate_l2: -0.0148
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.3150
+        Metrics/motion/error_anchor_rot: 0.2155
+    Metrics/motion/error_anchor_lin_vel: 3.0319
+    Metrics/motion/error_anchor_ang_vel: 4.0943
+          Metrics/motion/error_body_pos: 0.2629
+          Metrics/motion/error_body_rot: 0.3759
+         Metrics/motion/error_joint_pos: 2.1236
+         Metrics/motion/error_joint_vel: 66.7166
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6378
+      Metrics/motion/error_body_ang_vel: 8.6956
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 11.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:32
+                                    ETA: 00:00:37
+
+################################################################################
+                            Learning iteration 30/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 19264 
+                       Steps per second: 643 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.644s 
+                             Loss/state: 3.1636
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0004
+                         Loss/joint_pos: 0.0275
+                         Loss/joint_vel: 38.2886
+                          Policy/reward: -7.1668
+                       Policy/grad_norm: 0.8489
+                  Policy/value_function: 1.5033
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.06
+                    Mean episode length: 5.55
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0083
+         Episode_Reward/motion_body_pos: 0.0088
+         Episode_Reward/motion_body_ori: 0.0072
+     Episode_Reward/motion_body_lin_vel: 0.0005
+     Episode_Reward/motion_body_ang_vel: 0.0037
+          Episode_Reward/action_rate_l2: -0.0156
+             Episode_Reward/joint_limit: -0.0051
+        Metrics/motion/error_anchor_pos: 0.3226
+        Metrics/motion/error_anchor_rot: 0.2075
+    Metrics/motion/error_anchor_lin_vel: 2.8684
+    Metrics/motion/error_anchor_ang_vel: 4.0807
+          Metrics/motion/error_body_pos: 0.3249
+          Metrics/motion/error_body_rot: 0.4005
+         Metrics/motion/error_joint_pos: 2.3424
+         Metrics/motion/error_joint_vel: 70.7060
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7285
+      Metrics/motion/error_body_ang_vel: 9.1874
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 10.2000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:33
+                                    ETA: 00:00:35
+
+################################################################################
+                            Learning iteration 31/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 19904 
+                       Steps per second: 641 
+                        Collection time: 0.337s 
+                       WM Learning time: 0.010s 
+                   Policy Learning time: 0.650s 
+                             Loss/state: 5.4529
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0016
+                         Loss/joint_pos: 0.0592
+                         Loss/joint_vel: 52.3225
+                          Policy/reward: -2.3141
+                       Policy/grad_norm: 0.4978
+                  Policy/value_function: 0.0946
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.12
+                    Mean episode length: 5.82
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0058
+         Episode_Reward/motion_body_pos: 0.0072
+         Episode_Reward/motion_body_ori: 0.0053
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0009
+          Episode_Reward/action_rate_l2: -0.0146
+             Episode_Reward/joint_limit: -0.0043
+        Metrics/motion/error_anchor_pos: 0.2556
+        Metrics/motion/error_anchor_rot: 0.2180
+    Metrics/motion/error_anchor_lin_vel: 2.8805
+    Metrics/motion/error_anchor_ang_vel: 3.5799
+          Metrics/motion/error_body_pos: 0.3786
+          Metrics/motion/error_body_rot: 0.3933
+         Metrics/motion/error_joint_pos: 2.2179
+         Metrics/motion/error_joint_vel: 70.4859
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6267
+      Metrics/motion/error_body_ang_vel: 8.9968
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.4000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:34
+                                    ETA: 00:00:34
+
+################################################################################
+                            Learning iteration 32/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 20544 
+                       Steps per second: 640 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.648s 
+                             Loss/state: 4.8812
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0015
+                         Loss/joint_pos: 0.0499
+                         Loss/joint_vel: 49.3192
+                          Policy/reward: -6.0461
+                       Policy/grad_norm: 0.7343
+                  Policy/value_function: 0.1614
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.10
+                    Mean episode length: 6.88
+  Episode_Reward/motion_global_root_pos: 0.0053
+  Episode_Reward/motion_global_root_ori: 0.0067
+         Episode_Reward/motion_body_pos: 0.0083
+         Episode_Reward/motion_body_ori: 0.0065
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0030
+          Episode_Reward/action_rate_l2: -0.0160
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.3258
+        Metrics/motion/error_anchor_rot: 0.2427
+    Metrics/motion/error_anchor_lin_vel: 2.8367
+    Metrics/motion/error_anchor_ang_vel: 4.0015
+          Metrics/motion/error_body_pos: 0.2811
+          Metrics/motion/error_body_rot: 0.4054
+         Metrics/motion/error_joint_pos: 2.2293
+         Metrics/motion/error_joint_vel: 63.3735
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5300
+      Metrics/motion/error_body_ang_vel: 8.4333
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 10.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:35
+                                    ETA: 00:00:33
+
+################################################################################
+                            Learning iteration 33/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 21184 
+                       Steps per second: 633 
+                        Collection time: 0.344s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.655s 
+                             Loss/state: 4.6802
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0009
+                         Loss/joint_pos: 0.0420
+                         Loss/joint_vel: 54.9410
+                          Policy/reward: 0.1665
+                       Policy/grad_norm: 0.3282
+                  Policy/value_function: 0.0874
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.14
+                    Mean episode length: 6.63
+  Episode_Reward/motion_global_root_pos: 0.0049
+  Episode_Reward/motion_global_root_ori: 0.0073
+         Episode_Reward/motion_body_pos: 0.0085
+         Episode_Reward/motion_body_ori: 0.0071
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0035
+          Episode_Reward/action_rate_l2: -0.0148
+             Episode_Reward/joint_limit: -0.0041
+        Metrics/motion/error_anchor_pos: 0.3134
+        Metrics/motion/error_anchor_rot: 0.2063
+    Metrics/motion/error_anchor_lin_vel: 2.8991
+    Metrics/motion/error_anchor_ang_vel: 4.1994
+          Metrics/motion/error_body_pos: 0.2677
+          Metrics/motion/error_body_rot: 0.3772
+         Metrics/motion/error_joint_pos: 2.1628
+         Metrics/motion/error_joint_vel: 65.4079
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5721
+      Metrics/motion/error_body_ang_vel: 8.4450
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 10.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:36
+                                    ETA: 00:00:32
+
+################################################################################
+                            Learning iteration 34/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 21824 
+                       Steps per second: 640 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 3.5751
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0012
+                         Loss/joint_pos: 0.0404
+                         Loss/joint_vel: 32.2097
+                          Policy/reward: -7.2063
+                       Policy/grad_norm: 1.0978
+                  Policy/value_function: 0.2564
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.09
+                    Mean episode length: 6.28
+  Episode_Reward/motion_global_root_pos: 0.0058
+  Episode_Reward/motion_global_root_ori: 0.0072
+         Episode_Reward/motion_body_pos: 0.0089
+         Episode_Reward/motion_body_ori: 0.0074
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0038
+          Episode_Reward/action_rate_l2: -0.0158
+             Episode_Reward/joint_limit: -0.0033
+        Metrics/motion/error_anchor_pos: 0.3355
+        Metrics/motion/error_anchor_rot: 0.2587
+    Metrics/motion/error_anchor_lin_vel: 2.7160
+    Metrics/motion/error_anchor_ang_vel: 3.4741
+          Metrics/motion/error_body_pos: 0.4107
+          Metrics/motion/error_body_rot: 0.4142
+         Metrics/motion/error_joint_pos: 2.1734
+         Metrics/motion/error_joint_vel: 58.5141
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.3723
+      Metrics/motion/error_body_ang_vel: 7.7534
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 9.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:37
+                                    ETA: 00:00:31
+
+################################################################################
+                            Learning iteration 35/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 22464 
+                       Steps per second: 642 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.646s 
+                             Loss/state: 4.7324
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0013
+                         Loss/joint_pos: 0.0525
+                         Loss/joint_vel: 44.3834
+                          Policy/reward: -3.6513
+                       Policy/grad_norm: 0.3102
+                  Policy/value_function: 0.1425
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.88
+  Episode_Reward/motion_global_root_pos: 0.0055
+  Episode_Reward/motion_global_root_ori: 0.0062
+         Episode_Reward/motion_body_pos: 0.0077
+         Episode_Reward/motion_body_ori: 0.0062
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0014
+          Episode_Reward/action_rate_l2: -0.0156
+             Episode_Reward/joint_limit: -0.0038
+        Metrics/motion/error_anchor_pos: 0.2859
+        Metrics/motion/error_anchor_rot: 0.2627
+    Metrics/motion/error_anchor_lin_vel: 2.9418
+    Metrics/motion/error_anchor_ang_vel: 3.8515
+          Metrics/motion/error_body_pos: 0.2880
+          Metrics/motion/error_body_rot: 0.4031
+         Metrics/motion/error_joint_pos: 2.2543
+         Metrics/motion/error_joint_vel: 63.2231
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5531
+      Metrics/motion/error_body_ang_vel: 8.2869
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.2000
+         Episode_Termination/anchor_pos: 10.3000
+         Episode_Termination/anchor_ori: 0.1000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:38
+                                    ETA: 00:00:30
+
+################################################################################
+                            Learning iteration 36/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 23104 
+                       Steps per second: 640 
+                        Collection time: 0.336s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.653s 
+                             Loss/state: 4.5529
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0007
+                         Loss/joint_pos: 0.0415
+                         Loss/joint_vel: 53.0561
+                          Policy/reward: -2.7615
+                       Policy/grad_norm: 0.4997
+                  Policy/value_function: 0.1662
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.20
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0062
+         Episode_Reward/motion_body_pos: 0.0084
+         Episode_Reward/motion_body_ori: 0.0071
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0033
+          Episode_Reward/action_rate_l2: -0.0159
+             Episode_Reward/joint_limit: -0.0040
+        Metrics/motion/error_anchor_pos: 0.3024
+        Metrics/motion/error_anchor_rot: 0.2190
+    Metrics/motion/error_anchor_lin_vel: 2.9579
+    Metrics/motion/error_anchor_ang_vel: 3.9916
+          Metrics/motion/error_body_pos: 0.3507
+          Metrics/motion/error_body_rot: 0.3815
+         Metrics/motion/error_joint_pos: 2.1737
+         Metrics/motion/error_joint_vel: 66.8560
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6341
+      Metrics/motion/error_body_ang_vel: 8.7746
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 10.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:39
+                                    ETA: 00:00:28
+
+################################################################################
+                            Learning iteration 37/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 23744 
+                       Steps per second: 633 
+                        Collection time: 0.344s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.657s 
+                             Loss/state: 3.5879
+                          Loss/root_pos: 0.0003
+                          Loss/root_ori: 0.0006
+                         Loss/joint_pos: 0.0265
+                         Loss/joint_vel: 47.0327
+                          Policy/reward: -5.0042
+                       Policy/grad_norm: 0.6337
+                  Policy/value_function: 1.1863
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.08
+                    Mean episode length: 6.03
+  Episode_Reward/motion_global_root_pos: 0.0052
+  Episode_Reward/motion_global_root_ori: 0.0066
+         Episode_Reward/motion_body_pos: 0.0077
+         Episode_Reward/motion_body_ori: 0.0061
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0015
+          Episode_Reward/action_rate_l2: -0.0156
+             Episode_Reward/joint_limit: -0.0043
+        Metrics/motion/error_anchor_pos: 0.2766
+        Metrics/motion/error_anchor_rot: 0.2234
+    Metrics/motion/error_anchor_lin_vel: 2.8053
+    Metrics/motion/error_anchor_ang_vel: 3.9521
+          Metrics/motion/error_body_pos: 0.5046
+          Metrics/motion/error_body_rot: 0.3910
+         Metrics/motion/error_joint_pos: 2.1791
+         Metrics/motion/error_joint_vel: 65.5088
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6055
+      Metrics/motion/error_body_ang_vel: 8.4238
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.9000
+         Episode_Termination/anchor_pos: 9.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:40
+                                    ETA: 00:00:27
+
+################################################################################
+                            Learning iteration 38/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 24384 
+                       Steps per second: 636 
+                        Collection time: 0.345s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 4.0178
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0019
+                         Loss/joint_pos: 0.0359
+                         Loss/joint_vel: 43.7430
+                          Policy/reward: -3.1805
+                       Policy/grad_norm: 0.4252
+                  Policy/value_function: 0.1050
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.04
+                    Mean episode length: 5.12
+  Episode_Reward/motion_global_root_pos: 0.0053
+  Episode_Reward/motion_global_root_ori: 0.0067
+         Episode_Reward/motion_body_pos: 0.0078
+         Episode_Reward/motion_body_ori: 0.0064
+     Episode_Reward/motion_body_lin_vel: 0.0004
+     Episode_Reward/motion_body_ang_vel: 0.0028
+          Episode_Reward/action_rate_l2: -0.0165
+             Episode_Reward/joint_limit: -0.0044
+        Metrics/motion/error_anchor_pos: 0.3068
+        Metrics/motion/error_anchor_rot: 0.2465
+    Metrics/motion/error_anchor_lin_vel: 2.8778
+    Metrics/motion/error_anchor_ang_vel: 3.8022
+          Metrics/motion/error_body_pos: 0.4299
+          Metrics/motion/error_body_rot: 0.4188
+         Metrics/motion/error_joint_pos: 2.2837
+         Metrics/motion/error_joint_vel: 66.4669
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5457
+      Metrics/motion/error_body_ang_vel: 8.6305
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 11.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:41
+                                    ETA: 00:00:26
+
+################################################################################
+                            Learning iteration 39/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 25024 
+                       Steps per second: 637 
+                        Collection time: 0.343s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 4.0472
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0008
+                         Loss/joint_pos: 0.0465
+                         Loss/joint_vel: 36.9804
+                          Policy/reward: -5.3421
+                       Policy/grad_norm: 0.5351
+                  Policy/value_function: 0.5386
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.11
+                    Mean episode length: 6.39
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0060
+         Episode_Reward/motion_body_pos: 0.0073
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0011
+          Episode_Reward/action_rate_l2: -0.0155
+             Episode_Reward/joint_limit: -0.0040
+        Metrics/motion/error_anchor_pos: 0.2610
+        Metrics/motion/error_anchor_rot: 0.2274
+    Metrics/motion/error_anchor_lin_vel: 3.0064
+    Metrics/motion/error_anchor_ang_vel: 3.6241
+          Metrics/motion/error_body_pos: 0.4707
+          Metrics/motion/error_body_rot: 0.3871
+         Metrics/motion/error_joint_pos: 2.1635
+         Metrics/motion/error_joint_vel: 63.5586
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5049
+      Metrics/motion/error_body_ang_vel: 7.9706
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 10.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:42
+                                    ETA: 00:00:25
+
+################################################################################
+                            Learning iteration 40/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 25664 
+                       Steps per second: 643 
+                        Collection time: 0.341s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.643s 
+                             Loss/state: 6.7467
+                          Loss/root_pos: 0.0003
+                          Loss/root_ori: 0.0016
+                         Loss/joint_pos: 0.0610
+                         Loss/joint_vel: 77.5972
+                          Policy/reward: -1.0774
+                       Policy/grad_norm: 0.6230
+                  Policy/value_function: 0.1635
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.03
+                    Mean episode length: 4.64
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0070
+         Episode_Reward/motion_body_pos: 0.0085
+         Episode_Reward/motion_body_ori: 0.0071
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0037
+          Episode_Reward/action_rate_l2: -0.0162
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.3166
+        Metrics/motion/error_anchor_rot: 0.2092
+    Metrics/motion/error_anchor_lin_vel: 2.9517
+    Metrics/motion/error_anchor_ang_vel: 3.9046
+          Metrics/motion/error_body_pos: 0.2616
+          Metrics/motion/error_body_rot: 0.3754
+         Metrics/motion/error_joint_pos: 2.1693
+         Metrics/motion/error_joint_vel: 64.2704
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6909
+      Metrics/motion/error_body_ang_vel: 8.5907
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.2000
+         Episode_Termination/anchor_pos: 11.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:43
+                                    ETA: 00:00:24
+
+################################################################################
+                            Learning iteration 41/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 26304 
+                       Steps per second: 634 
+                        Collection time: 0.346s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 4.7035
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0008
+                         Loss/joint_pos: 0.0471
+                         Loss/joint_vel: 50.5924
+                          Policy/reward: -2.9692
+                       Policy/grad_norm: 0.3669
+                  Policy/value_function: 0.1846
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.17
+                    Mean episode length: 7.65
+  Episode_Reward/motion_global_root_pos: 0.0052
+  Episode_Reward/motion_global_root_ori: 0.0075
+         Episode_Reward/motion_body_pos: 0.0086
+         Episode_Reward/motion_body_ori: 0.0073
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0045
+          Episode_Reward/action_rate_l2: -0.0156
+             Episode_Reward/joint_limit: -0.0044
+        Metrics/motion/error_anchor_pos: 0.3260
+        Metrics/motion/error_anchor_rot: 0.2236
+    Metrics/motion/error_anchor_lin_vel: 3.0886
+    Metrics/motion/error_anchor_ang_vel: 4.2321
+          Metrics/motion/error_body_pos: 0.4364
+          Metrics/motion/error_body_rot: 0.3906
+         Metrics/motion/error_joint_pos: 2.2109
+         Metrics/motion/error_joint_vel: 68.6521
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7503
+      Metrics/motion/error_body_ang_vel: 8.7519
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 10.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:44
+                                    ETA: 00:00:23
+
+################################################################################
+                            Learning iteration 42/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 26944 
+                       Steps per second: 642 
+                        Collection time: 0.336s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 4.5469
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0017
+                         Loss/joint_pos: 0.0495
+                         Loss/joint_vel: 42.0114
+                          Policy/reward: -2.4225
+                       Policy/grad_norm: 0.3460
+                  Policy/value_function: 0.2244
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.05
+                    Mean episode length: 5.57
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0060
+         Episode_Reward/motion_body_pos: 0.0073
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0020
+          Episode_Reward/action_rate_l2: -0.0165
+             Episode_Reward/joint_limit: -0.0045
+        Metrics/motion/error_anchor_pos: 0.2777
+        Metrics/motion/error_anchor_rot: 0.2290
+    Metrics/motion/error_anchor_lin_vel: 2.9074
+    Metrics/motion/error_anchor_ang_vel: 3.6828
+          Metrics/motion/error_body_pos: 0.3174
+          Metrics/motion/error_body_rot: 0.3886
+         Metrics/motion/error_joint_pos: 2.2057
+         Metrics/motion/error_joint_vel: 68.2367
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6218
+      Metrics/motion/error_body_ang_vel: 8.6797
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 9.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:45
+                                    ETA: 00:00:22
+
+################################################################################
+                            Learning iteration 43/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 27584 
+                       Steps per second: 641 
+                        Collection time: 0.339s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.647s 
+                             Loss/state: 4.8014
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0011
+                         Loss/joint_pos: 0.0406
+                         Loss/joint_vel: 58.1323
+                          Policy/reward: -0.0234
+                       Policy/grad_norm: 0.4411
+                  Policy/value_function: 0.0573
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.28
+  Episode_Reward/motion_global_root_pos: 0.0055
+  Episode_Reward/motion_global_root_ori: 0.0064
+         Episode_Reward/motion_body_pos: 0.0079
+         Episode_Reward/motion_body_ori: 0.0062
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0007
+          Episode_Reward/action_rate_l2: -0.0164
+             Episode_Reward/joint_limit: -0.0035
+        Metrics/motion/error_anchor_pos: 0.2567
+        Metrics/motion/error_anchor_rot: 0.2145
+    Metrics/motion/error_anchor_lin_vel: 2.6158
+    Metrics/motion/error_anchor_ang_vel: 3.6507
+          Metrics/motion/error_body_pos: 0.3648
+          Metrics/motion/error_body_rot: 0.3736
+         Metrics/motion/error_joint_pos: 2.1205
+         Metrics/motion/error_joint_vel: 61.1057
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.2938
+      Metrics/motion/error_body_ang_vel: 7.9917
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 8.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:46
+                                    ETA: 00:00:21
+
+################################################################################
+                            Learning iteration 44/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 28224 
+                       Steps per second: 642 
+                        Collection time: 0.335s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 4.1758
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0010
+                         Loss/joint_pos: 0.0428
+                         Loss/joint_vel: 43.1750
+                          Policy/reward: -0.6684
+                       Policy/grad_norm: 0.4477
+                  Policy/value_function: 0.0902
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.08
+                    Mean episode length: 6.07
+  Episode_Reward/motion_global_root_pos: 0.0056
+  Episode_Reward/motion_global_root_ori: 0.0073
+         Episode_Reward/motion_body_pos: 0.0083
+         Episode_Reward/motion_body_ori: 0.0068
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0043
+          Episode_Reward/action_rate_l2: -0.0165
+             Episode_Reward/joint_limit: -0.0051
+        Metrics/motion/error_anchor_pos: 0.3137
+        Metrics/motion/error_anchor_rot: 0.2426
+    Metrics/motion/error_anchor_lin_vel: 2.9000
+    Metrics/motion/error_anchor_ang_vel: 3.5454
+          Metrics/motion/error_body_pos: 0.4355
+          Metrics/motion/error_body_rot: 0.4047
+         Metrics/motion/error_joint_pos: 2.2165
+         Metrics/motion/error_joint_vel: 67.6447
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7234
+      Metrics/motion/error_body_ang_vel: 8.7475
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 8.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:47
+                                    ETA: 00:00:20
+
+################################################################################
+                            Learning iteration 45/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 28864 
+                       Steps per second: 637 
+                        Collection time: 0.342s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 4.4355
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0012
+                         Loss/joint_pos: 0.0480
+                         Loss/joint_vel: 42.7997
+                          Policy/reward: 1.3811
+                       Policy/grad_norm: 0.4837
+                  Policy/value_function: 0.0920
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.12
+                    Mean episode length: 6.88
+  Episode_Reward/motion_global_root_pos: 0.0050
+  Episode_Reward/motion_global_root_ori: 0.0066
+         Episode_Reward/motion_body_pos: 0.0076
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0019
+          Episode_Reward/action_rate_l2: -0.0165
+             Episode_Reward/joint_limit: -0.0046
+        Metrics/motion/error_anchor_pos: 0.2995
+        Metrics/motion/error_anchor_rot: 0.2186
+    Metrics/motion/error_anchor_lin_vel: 2.9026
+    Metrics/motion/error_anchor_ang_vel: 3.9792
+          Metrics/motion/error_body_pos: 0.3341
+          Metrics/motion/error_body_rot: 0.3973
+         Metrics/motion/error_joint_pos: 2.2520
+         Metrics/motion/error_joint_vel: 67.0320
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6087
+      Metrics/motion/error_body_ang_vel: 8.5626
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 8.9000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:48
+                                    ETA: 00:00:19
+
+################################################################################
+                            Learning iteration 46/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 29504 
+                       Steps per second: 641 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.010s 
+                   Policy Learning time: 0.650s 
+                             Loss/state: 2.2238
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0003
+                         Loss/joint_pos: 0.0286
+                         Loss/joint_vel: 17.7348
+                          Policy/reward: -0.3381
+                       Policy/grad_norm: 0.6862
+                  Policy/value_function: 0.1509
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.06
+                    Mean episode length: 5.51
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0073
+         Episode_Reward/motion_body_pos: 0.0080
+         Episode_Reward/motion_body_ori: 0.0069
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0036
+          Episode_Reward/action_rate_l2: -0.0156
+             Episode_Reward/joint_limit: -0.0038
+        Metrics/motion/error_anchor_pos: 0.3269
+        Metrics/motion/error_anchor_rot: 0.2313
+    Metrics/motion/error_anchor_lin_vel: 3.0372
+    Metrics/motion/error_anchor_ang_vel: 3.7837
+          Metrics/motion/error_body_pos: 0.3683
+          Metrics/motion/error_body_rot: 0.3874
+         Metrics/motion/error_joint_pos: 2.0768
+         Metrics/motion/error_joint_vel: 62.4961
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6066
+      Metrics/motion/error_body_ang_vel: 8.0197
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:49
+                                    ETA: 00:00:17
+
+################################################################################
+                            Learning iteration 47/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 30144 
+                       Steps per second: 646 
+                        Collection time: 0.332s 
+                       WM Learning time: 0.010s 
+                   Policy Learning time: 0.647s 
+                             Loss/state: 4.6744
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0006
+                         Loss/joint_pos: 0.0410
+                         Loss/joint_vel: 56.6429
+                          Policy/reward: -1.3791
+                       Policy/grad_norm: 0.3437
+                  Policy/value_function: 0.4146
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.14
+                    Mean episode length: 6.60
+  Episode_Reward/motion_global_root_pos: 0.0048
+  Episode_Reward/motion_global_root_ori: 0.0064
+         Episode_Reward/motion_body_pos: 0.0076
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0015
+          Episode_Reward/action_rate_l2: -0.0163
+             Episode_Reward/joint_limit: -0.0040
+        Metrics/motion/error_anchor_pos: 0.2861
+        Metrics/motion/error_anchor_rot: 0.2082
+    Metrics/motion/error_anchor_lin_vel: 2.6691
+    Metrics/motion/error_anchor_ang_vel: 3.9281
+          Metrics/motion/error_body_pos: 0.4794
+          Metrics/motion/error_body_rot: 0.3917
+         Metrics/motion/error_joint_pos: 2.2120
+         Metrics/motion/error_joint_vel: 66.5376
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5386
+      Metrics/motion/error_body_ang_vel: 8.3997
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 8.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:50
+                                    ETA: 00:00:16
+
+################################################################################
+                            Learning iteration 48/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 30784 
+                       Steps per second: 640 
+                        Collection time: 0.339s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 4.9731
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0012
+                         Loss/joint_pos: 0.0566
+                         Loss/joint_vel: 45.8573
+                          Policy/reward: -0.5285
+                       Policy/grad_norm: 0.8761
+                  Policy/value_function: 0.1426
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.07
+                    Mean episode length: 5.71
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0064
+         Episode_Reward/motion_body_pos: 0.0078
+         Episode_Reward/motion_body_ori: 0.0060
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0013
+          Episode_Reward/action_rate_l2: -0.0162
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.2843
+        Metrics/motion/error_anchor_rot: 0.2233
+    Metrics/motion/error_anchor_lin_vel: 3.0944
+    Metrics/motion/error_anchor_ang_vel: 4.0019
+          Metrics/motion/error_body_pos: 0.2692
+          Metrics/motion/error_body_rot: 0.3892
+         Metrics/motion/error_joint_pos: 2.2488
+         Metrics/motion/error_joint_vel: 67.7656
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5926
+      Metrics/motion/error_body_ang_vel: 8.7335
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.2000
+         Episode_Termination/anchor_pos: 9.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:51
+                                    ETA: 00:00:15
+
+################################################################################
+                            Learning iteration 49/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 31424 
+                       Steps per second: 632 
+                        Collection time: 0.343s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.657s 
+                             Loss/state: 3.3147
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0011
+                         Loss/joint_pos: 0.0341
+                         Loss/joint_vel: 33.2462
+                          Policy/reward: 0.0882
+                       Policy/grad_norm: 0.7412
+                  Policy/value_function: 0.0932
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.03
+                    Mean episode length: 6.09
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0084
+         Episode_Reward/motion_body_pos: 0.0089
+         Episode_Reward/motion_body_ori: 0.0075
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0042
+          Episode_Reward/action_rate_l2: -0.0182
+             Episode_Reward/joint_limit: -0.0048
+        Metrics/motion/error_anchor_pos: 0.3532
+        Metrics/motion/error_anchor_rot: 0.2449
+    Metrics/motion/error_anchor_lin_vel: 2.7399
+    Metrics/motion/error_anchor_ang_vel: 3.6149
+          Metrics/motion/error_body_pos: 0.4856
+          Metrics/motion/error_body_rot: 0.4038
+         Metrics/motion/error_joint_pos: 2.1942
+         Metrics/motion/error_joint_vel: 62.3443
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4776
+      Metrics/motion/error_body_ang_vel: 8.1925
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.8000
+         Episode_Termination/anchor_pos: 9.0000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:52
+                                    ETA: 00:00:14
+
+################################################################################
+                            Learning iteration 50/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 32064 
+                       Steps per second: 644 
+                        Collection time: 0.341s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.641s 
+                             Loss/state: 3.7382
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0006
+                         Loss/joint_pos: 0.0476
+                         Loss/joint_vel: 30.1776
+                          Policy/reward: 1.5128
+                       Policy/grad_norm: 0.6123
+                  Policy/value_function: 0.0755
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.11
+                    Mean episode length: 6.26
+  Episode_Reward/motion_global_root_pos: 0.0050
+  Episode_Reward/motion_global_root_ori: 0.0070
+         Episode_Reward/motion_body_pos: 0.0083
+         Episode_Reward/motion_body_ori: 0.0069
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0035
+          Episode_Reward/action_rate_l2: -0.0172
+             Episode_Reward/joint_limit: -0.0040
+        Metrics/motion/error_anchor_pos: 0.3101
+        Metrics/motion/error_anchor_rot: 0.1999
+    Metrics/motion/error_anchor_lin_vel: 3.1807
+    Metrics/motion/error_anchor_ang_vel: 4.3072
+          Metrics/motion/error_body_pos: 0.4010
+          Metrics/motion/error_body_rot: 0.3737
+         Metrics/motion/error_joint_pos: 2.2358
+         Metrics/motion/error_joint_vel: 66.3170
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6732
+      Metrics/motion/error_body_ang_vel: 8.4716
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.3000
+         Episode_Termination/anchor_pos: 9.2000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:53
+                                    ETA: 00:00:13
+
+################################################################################
+                            Learning iteration 51/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 32704 
+                       Steps per second: 640 
+                        Collection time: 0.336s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.651s 
+                             Loss/state: 4.6226
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0004
+                         Loss/joint_pos: 0.0356
+                         Loss/joint_vel: 61.4173
+                          Policy/reward: -3.3952
+                       Policy/grad_norm: 0.4608
+                  Policy/value_function: 0.3854
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.06
+                    Mean episode length: 5.93
+  Episode_Reward/motion_global_root_pos: 0.0047
+  Episode_Reward/motion_global_root_ori: 0.0058
+         Episode_Reward/motion_body_pos: 0.0074
+         Episode_Reward/motion_body_ori: 0.0058
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0014
+          Episode_Reward/action_rate_l2: -0.0183
+             Episode_Reward/joint_limit: -0.0046
+        Metrics/motion/error_anchor_pos: 0.2813
+        Metrics/motion/error_anchor_rot: 0.2178
+    Metrics/motion/error_anchor_lin_vel: 2.9214
+    Metrics/motion/error_anchor_ang_vel: 4.3769
+          Metrics/motion/error_body_pos: 0.2698
+          Metrics/motion/error_body_rot: 0.3841
+         Metrics/motion/error_joint_pos: 2.2065
+         Metrics/motion/error_joint_vel: 72.8243
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.8092
+      Metrics/motion/error_body_ang_vel: 9.2438
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 9.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:54
+                                    ETA: 00:00:12
+
+################################################################################
+                            Learning iteration 52/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 33344 
+                       Steps per second: 640 
+                        Collection time: 0.339s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.650s 
+                             Loss/state: 4.2376
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0010
+                         Loss/joint_pos: 0.0459
+                         Loss/joint_vel: 41.2910
+                          Policy/reward: -0.2992
+                       Policy/grad_norm: 0.7655
+                  Policy/value_function: 0.4260
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.23
+                    Mean episode length: 9.76
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0091
+         Episode_Reward/motion_body_pos: 0.0109
+         Episode_Reward/motion_body_ori: 0.0103
+     Episode_Reward/motion_body_lin_vel: 0.0008
+     Episode_Reward/motion_body_ang_vel: 0.0114
+          Episode_Reward/action_rate_l2: -0.0189
+             Episode_Reward/joint_limit: -0.0046
+        Metrics/motion/error_anchor_pos: 0.4898
+        Metrics/motion/error_anchor_rot: 0.2547
+    Metrics/motion/error_anchor_lin_vel: 2.9379
+    Metrics/motion/error_anchor_ang_vel: 3.6691
+          Metrics/motion/error_body_pos: 0.4092
+          Metrics/motion/error_body_rot: 0.4241
+         Metrics/motion/error_joint_pos: 2.1926
+         Metrics/motion/error_joint_vel: 63.2448
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4876
+      Metrics/motion/error_body_ang_vel: 8.2096
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.9000
+         Episode_Termination/anchor_pos: 8.3000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:55
+                                    ETA: 00:00:11
+
+################################################################################
+                            Learning iteration 53/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 33984 
+                       Steps per second: 634 
+                        Collection time: 0.344s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.654s 
+                             Loss/state: 3.5102
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0009
+                         Loss/joint_pos: 0.0342
+                         Loss/joint_vel: 37.9488
+                          Policy/reward: -0.6221
+                       Policy/grad_norm: 0.4691
+                  Policy/value_function: 0.4082
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.05
+                    Mean episode length: 6.34
+  Episode_Reward/motion_global_root_pos: 0.0057
+  Episode_Reward/motion_global_root_ori: 0.0069
+         Episode_Reward/motion_body_pos: 0.0077
+         Episode_Reward/motion_body_ori: 0.0063
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0026
+          Episode_Reward/action_rate_l2: -0.0199
+             Episode_Reward/joint_limit: -0.0044
+        Metrics/motion/error_anchor_pos: 0.3001
+        Metrics/motion/error_anchor_rot: 0.2505
+    Metrics/motion/error_anchor_lin_vel: 2.9492
+    Metrics/motion/error_anchor_ang_vel: 3.9106
+          Metrics/motion/error_body_pos: 0.3013
+          Metrics/motion/error_body_rot: 0.4121
+         Metrics/motion/error_joint_pos: 2.1985
+         Metrics/motion/error_joint_vel: 65.7459
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5857
+      Metrics/motion/error_body_ang_vel: 8.4019
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 9.1000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.01s
+                           Time elapsed: 00:00:56
+                                    ETA: 00:00:10
+
+################################################################################
+                            Learning iteration 54/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 34624 
+                       Steps per second: 639 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.010s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 3.3240
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0007
+                         Loss/joint_pos: 0.0436
+                         Loss/joint_vel: 25.4114
+                          Policy/reward: 5.5357
+                       Policy/grad_norm: 1.1423
+                  Policy/value_function: 0.1963
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.06
+                    Mean episode length: 5.76
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0092
+         Episode_Reward/motion_body_pos: 0.0101
+         Episode_Reward/motion_body_ori: 0.0089
+     Episode_Reward/motion_body_lin_vel: 0.0006
+     Episode_Reward/motion_body_ang_vel: 0.0074
+          Episode_Reward/action_rate_l2: -0.0176
+             Episode_Reward/joint_limit: -0.0041
+        Metrics/motion/error_anchor_pos: 0.3921
+        Metrics/motion/error_anchor_rot: 0.2103
+    Metrics/motion/error_anchor_lin_vel: 2.8510
+    Metrics/motion/error_anchor_ang_vel: 3.5691
+          Metrics/motion/error_body_pos: 0.3125
+          Metrics/motion/error_body_rot: 0.3919
+         Metrics/motion/error_joint_pos: 2.2119
+         Metrics/motion/error_joint_vel: 61.4382
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5439
+      Metrics/motion/error_body_ang_vel: 8.1329
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 8.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:57
+                                    ETA: 00:00:09
+
+################################################################################
+                            Learning iteration 55/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 35264 
+                       Steps per second: 646 
+                        Collection time: 0.336s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.643s 
+                             Loss/state: 2.6766
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0003
+                         Loss/joint_pos: 0.0274
+                         Loss/joint_vel: 28.3859
+                          Policy/reward: -0.4491
+                       Policy/grad_norm: 0.9031
+                  Policy/value_function: 0.8930
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.30
+                    Mean episode length: 10.54
+  Episode_Reward/motion_global_root_pos: 0.0050
+  Episode_Reward/motion_global_root_ori: 0.0092
+         Episode_Reward/motion_body_pos: 0.0092
+         Episode_Reward/motion_body_ori: 0.0084
+     Episode_Reward/motion_body_lin_vel: 0.0005
+     Episode_Reward/motion_body_ang_vel: 0.0071
+          Episode_Reward/action_rate_l2: -0.0174
+             Episode_Reward/joint_limit: -0.0043
+        Metrics/motion/error_anchor_pos: 0.3826
+        Metrics/motion/error_anchor_rot: 0.2314
+    Metrics/motion/error_anchor_lin_vel: 3.0876
+    Metrics/motion/error_anchor_ang_vel: 3.8039
+          Metrics/motion/error_body_pos: 0.3448
+          Metrics/motion/error_body_rot: 0.3901
+         Metrics/motion/error_joint_pos: 2.1315
+         Metrics/motion/error_joint_vel: 65.0871
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7331
+      Metrics/motion/error_body_ang_vel: 8.4359
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 10.2000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:00:58
+                                    ETA: 00:00:08
+
+linesearch iterations limit reached - please increase ls_iterations beyond 20
+To disable the print warning: m.opt.warn_overflow &= ~mjw.OverflowType.LS_ITERATIONS (or = 0 for all)
+################################################################################
+                            Learning iteration 56/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 35904 
+                       Steps per second: 639 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 3.2081
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0005
+                         Loss/joint_pos: 0.0383
+                         Loss/joint_vel: 28.4291
+                          Policy/reward: 3.6893
+                       Policy/grad_norm: 0.9713
+                  Policy/value_function: 0.0834
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.05
+                    Mean episode length: 5.42
+  Episode_Reward/motion_global_root_pos: 0.0047
+  Episode_Reward/motion_global_root_ori: 0.0061
+         Episode_Reward/motion_body_pos: 0.0071
+         Episode_Reward/motion_body_ori: 0.0058
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0020
+          Episode_Reward/action_rate_l2: -0.0176
+             Episode_Reward/joint_limit: -0.0036
+        Metrics/motion/error_anchor_pos: 0.2731
+        Metrics/motion/error_anchor_rot: 0.2230
+    Metrics/motion/error_anchor_lin_vel: 2.9436
+    Metrics/motion/error_anchor_ang_vel: 4.0064
+          Metrics/motion/error_body_pos: 0.3254
+          Metrics/motion/error_body_rot: 0.3767
+         Metrics/motion/error_joint_pos: 2.2169
+         Metrics/motion/error_joint_vel: 70.1725
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.7541
+      Metrics/motion/error_body_ang_vel: 8.9114
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.7000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:00:59
+                                    ETA: 00:00:07
+
+################################################################################
+                            Learning iteration 57/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 36544 
+                       Steps per second: 637 
+                        Collection time: 0.339s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.654s 
+                             Loss/state: 4.5378
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0009
+                         Loss/joint_pos: 0.0489
+                         Loss/joint_vel: 44.9205
+                          Policy/reward: 0.7751
+                       Policy/grad_norm: 0.5256
+                  Policy/value_function: 0.0804
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.02
+                    Mean episode length: 5.82
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0062
+         Episode_Reward/motion_body_pos: 0.0075
+         Episode_Reward/motion_body_ori: 0.0059
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0008
+          Episode_Reward/action_rate_l2: -0.0209
+             Episode_Reward/joint_limit: -0.0043
+        Metrics/motion/error_anchor_pos: 0.2528
+        Metrics/motion/error_anchor_rot: 0.2215
+    Metrics/motion/error_anchor_lin_vel: 2.6518
+    Metrics/motion/error_anchor_ang_vel: 3.6632
+          Metrics/motion/error_body_pos: 0.3936
+          Metrics/motion/error_body_rot: 0.3892
+         Metrics/motion/error_joint_pos: 2.1719
+         Metrics/motion/error_joint_vel: 66.0956
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.3652
+      Metrics/motion/error_body_ang_vel: 8.4115
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.7000
+         Episode_Termination/anchor_pos: 8.7000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:01:00
+                                    ETA: 00:00:06
+
+################################################################################
+                            Learning iteration 58/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 37184 
+                       Steps per second: 641 
+                        Collection time: 0.341s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.647s 
+                             Loss/state: 3.6986
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0010
+                         Loss/joint_pos: 0.0381
+                         Loss/joint_vel: 37.6482
+                          Policy/reward: 1.4371
+                       Policy/grad_norm: 0.8595
+                  Policy/value_function: 0.0774
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.10
+                    Mean episode length: 7.31
+  Episode_Reward/motion_global_root_pos: 0.0050
+  Episode_Reward/motion_global_root_ori: 0.0084
+         Episode_Reward/motion_body_pos: 0.0090
+         Episode_Reward/motion_body_ori: 0.0079
+     Episode_Reward/motion_body_lin_vel: 0.0004
+     Episode_Reward/motion_body_ang_vel: 0.0062
+          Episode_Reward/action_rate_l2: -0.0198
+             Episode_Reward/joint_limit: -0.0043
+        Metrics/motion/error_anchor_pos: 0.3702
+        Metrics/motion/error_anchor_rot: 0.2335
+    Metrics/motion/error_anchor_lin_vel: 2.8871
+    Metrics/motion/error_anchor_ang_vel: 3.6014
+          Metrics/motion/error_body_pos: 0.2850
+          Metrics/motion/error_body_rot: 0.4025
+         Metrics/motion/error_joint_pos: 2.2231
+         Metrics/motion/error_joint_vel: 67.1713
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5705
+      Metrics/motion/error_body_ang_vel: 8.6733
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 10.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:01:01
+                                    ETA: 00:00:05
+
+################################################################################
+                            Learning iteration 59/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 37824 
+                       Steps per second: 638 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 2.9362
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0005
+                         Loss/joint_pos: 0.0367
+                         Loss/joint_vel: 24.4127
+                          Policy/reward: -0.8383
+                       Policy/grad_norm: 1.0714
+                  Policy/value_function: 0.5949
+                         Policy/bc_loss: 0.0000
+                            Mean reward: -0.00
+                    Mean episode length: 4.47
+  Episode_Reward/motion_global_root_pos: 0.0051
+  Episode_Reward/motion_global_root_ori: 0.0083
+         Episode_Reward/motion_body_pos: 0.0086
+         Episode_Reward/motion_body_ori: 0.0073
+     Episode_Reward/motion_body_lin_vel: 0.0003
+     Episode_Reward/motion_body_ang_vel: 0.0044
+          Episode_Reward/action_rate_l2: -0.0192
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.3255
+        Metrics/motion/error_anchor_rot: 0.2017
+    Metrics/motion/error_anchor_lin_vel: 2.8165
+    Metrics/motion/error_anchor_ang_vel: 3.8449
+          Metrics/motion/error_body_pos: 0.4239
+          Metrics/motion/error_body_rot: 0.3829
+         Metrics/motion/error_joint_pos: 2.2749
+         Metrics/motion/error_joint_vel: 66.3773
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5396
+      Metrics/motion/error_body_ang_vel: 8.6539
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 8.8000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:01:02
+                                    ETA: 00:00:04
+
+################################################################################
+                            Learning iteration 60/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 38464 
+                       Steps per second: 644 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.644s 
+                             Loss/state: 3.9677
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0008
+                         Loss/joint_pos: 0.0412
+                         Loss/joint_vel: 40.8064
+                          Policy/reward: 0.3967
+                       Policy/grad_norm: 0.6163
+                  Policy/value_function: 0.2992
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.17
+                    Mean episode length: 7.87
+  Episode_Reward/motion_global_root_pos: 0.0054
+  Episode_Reward/motion_global_root_ori: 0.0063
+         Episode_Reward/motion_body_pos: 0.0079
+         Episode_Reward/motion_body_ori: 0.0061
+     Episode_Reward/motion_body_lin_vel: 0.0001
+     Episode_Reward/motion_body_ang_vel: 0.0005
+          Episode_Reward/action_rate_l2: -0.0198
+             Episode_Reward/joint_limit: -0.0042
+        Metrics/motion/error_anchor_pos: 0.2565
+        Metrics/motion/error_anchor_rot: 0.2184
+    Metrics/motion/error_anchor_lin_vel: 2.7688
+    Metrics/motion/error_anchor_ang_vel: 4.1805
+          Metrics/motion/error_body_pos: 0.2712
+          Metrics/motion/error_body_rot: 0.3895
+         Metrics/motion/error_joint_pos: 2.2810
+         Metrics/motion/error_joint_vel: 68.6819
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.5716
+      Metrics/motion/error_body_ang_vel: 8.7368
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.4000
+         Episode_Termination/anchor_pos: 9.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 0.99s
+                           Time elapsed: 00:01:03
+                                    ETA: 00:00:03
+
+################################################################################
+                            Learning iteration 61/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 39104 
+                       Steps per second: 638 
+                        Collection time: 0.340s 
+                       WM Learning time: 0.010s 
+                   Policy Learning time: 0.652s 
+                             Loss/state: 3.7637
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0007
+                         Loss/joint_pos: 0.0384
+                         Loss/joint_vel: 39.5547
+                          Policy/reward: -0.4985
+                       Policy/grad_norm: 0.5561
+                  Policy/value_function: 0.1006
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.05
+                    Mean episode length: 6.07
+  Episode_Reward/motion_global_root_pos: 0.0049
+  Episode_Reward/motion_global_root_ori: 0.0069
+         Episode_Reward/motion_body_pos: 0.0077
+         Episode_Reward/motion_body_ori: 0.0061
+     Episode_Reward/motion_body_lin_vel: 0.0002
+     Episode_Reward/motion_body_ang_vel: 0.0033
+          Episode_Reward/action_rate_l2: -0.0197
+             Episode_Reward/joint_limit: -0.0037
+        Metrics/motion/error_anchor_pos: 0.3078
+        Metrics/motion/error_anchor_rot: 0.2232
+    Metrics/motion/error_anchor_lin_vel: 3.0095
+    Metrics/motion/error_anchor_ang_vel: 3.5302
+          Metrics/motion/error_body_pos: 0.2773
+          Metrics/motion/error_body_rot: 0.3971
+         Metrics/motion/error_joint_pos: 2.1883
+         Metrics/motion/error_joint_vel: 66.6899
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.6242
+      Metrics/motion/error_body_ang_vel: 8.6744
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.5000
+         Episode_Termination/anchor_pos: 9.6000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:01:04
+                                    ETA: 00:00:02
+
+################################################################################
+                            Learning iteration 62/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 39744 
+                       Steps per second: 638 
+                        Collection time: 0.336s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.656s 
+                             Loss/state: 3.7031
+                          Loss/root_pos: 0.0002
+                          Loss/root_ori: 0.0004
+                         Loss/joint_pos: 0.0438
+                         Loss/joint_vel: 33.6357
+                          Policy/reward: 2.5253
+                       Policy/grad_norm: 0.8336
+                  Policy/value_function: 0.0851
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.01
+                    Mean episode length: 6.02
+  Episode_Reward/motion_global_root_pos: 0.0057
+  Episode_Reward/motion_global_root_ori: 0.0088
+         Episode_Reward/motion_body_pos: 0.0101
+         Episode_Reward/motion_body_ori: 0.0089
+     Episode_Reward/motion_body_lin_vel: 0.0005
+     Episode_Reward/motion_body_ang_vel: 0.0071
+          Episode_Reward/action_rate_l2: -0.0224
+             Episode_Reward/joint_limit: -0.0039
+        Metrics/motion/error_anchor_pos: 0.3708
+        Metrics/motion/error_anchor_rot: 0.2376
+    Metrics/motion/error_anchor_lin_vel: 2.8600
+    Metrics/motion/error_anchor_ang_vel: 4.0113
+          Metrics/motion/error_body_pos: 0.2767
+          Metrics/motion/error_body_rot: 0.3987
+         Metrics/motion/error_joint_pos: 2.2291
+         Metrics/motion/error_joint_vel: 65.0787
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4540
+      Metrics/motion/error_body_ang_vel: 8.2754
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 1.0000
+         Episode_Termination/anchor_pos: 8.5000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:01:05
+                                    ETA: 00:00:01
+
+################################################################################
+                            Learning iteration 63/64                             
+
+                               Run name: anymimic-spineback
+                            Total steps: 40384 
+                       Steps per second: 641 
+                        Collection time: 0.338s 
+                       WM Learning time: 0.011s 
+                   Policy Learning time: 0.649s 
+                             Loss/state: 3.2845
+                          Loss/root_pos: 0.0001
+                          Loss/root_ori: 0.0008
+                         Loss/joint_pos: 0.0394
+                         Loss/joint_vel: 28.4599
+                          Policy/reward: 0.3167
+                       Policy/grad_norm: 0.7445
+                  Policy/value_function: 0.0683
+                         Policy/bc_loss: 0.0000
+                            Mean reward: 0.24
+                    Mean episode length: 9.90
+  Episode_Reward/motion_global_root_pos: 0.0058
+  Episode_Reward/motion_global_root_ori: 0.0133
+         Episode_Reward/motion_body_pos: 0.0128
+         Episode_Reward/motion_body_ori: 0.0119
+     Episode_Reward/motion_body_lin_vel: 0.0011
+     Episode_Reward/motion_body_ang_vel: 0.0137
+          Episode_Reward/action_rate_l2: -0.0222
+             Episode_Reward/joint_limit: -0.0038
+        Metrics/motion/error_anchor_pos: 0.5013
+        Metrics/motion/error_anchor_rot: 0.2477
+    Metrics/motion/error_anchor_lin_vel: 2.8384
+    Metrics/motion/error_anchor_ang_vel: 3.8247
+          Metrics/motion/error_body_pos: 0.2875
+          Metrics/motion/error_body_rot: 0.3945
+         Metrics/motion/error_joint_pos: 2.1699
+         Metrics/motion/error_joint_vel: 61.6162
+        Metrics/motion/sampling_entropy: 1.0000
+      Metrics/motion/sampling_top1_prob: 0.0084
+       Metrics/motion/sampling_top1_bin: 0.5000
+      Metrics/motion/error_body_lin_vel: 3.4196
+      Metrics/motion/error_body_ang_vel: 7.8124
+           Episode_Termination/time_out: 0.0000
+         Episode_Termination/motion_end: 0.6000
+         Episode_Termination/anchor_pos: 7.8000
+         Episode_Termination/anchor_ori: 0.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.00s
+                           Time elapsed: 00:01:06
+                                    ETA: 00:00:00
+
+{
+  "status": "completed",
+  "iterations": 640,
+  "num_envs": 64,
+  "environment_transitions": 40960,
+  "learner_loop_seconds": 67.86674480501097,
+  "actor_changed_tensors": 20,
+  "dynamics_changed_tensors": 10,
+  "all_parameters_finite": true,
+  "actor_reload": "passed",
+  "comparison_eligible": false
+}

@@ -1,0 +1,28 @@
+{
+  "frames": 331,
+  "fps": 15,
+  "trial": 0,
+  "seed": 0,
+  "panel_labels": [
+    "Authored reference",
+    "ProtoMotions Mimic | 35.63 min",
+    "Mini-Brain v5 | 41.33 min",
+    "SuperMimic | 41.20 min"
+  ],
+  "source_trace_sha256": {
+    "walk/0": "cf15c832577e4b1bb383584ef5ca5afad240279884b1c4f4f0007a6d50f5dd43",
+    "walk/1": "3087025c64e9f668483bd12b1b9f06c98a654067d043c3701cf2a8afbf2dfc61",
+    "walk/2": "53651f9769c714b749c9b23a5c8b34e4c5aabebc52347f388d8e44ce25cccb6c",
+    "run/0": "a9e8aa59146b71d52cc93c438becfcec1e42a1d2f303ba67a96071d487a419d4",
+    "run/1": "b62629104f0085633075a419933caf634d11bd584382b21955a1b42202db8d03",
+    "run/2": "9c04c2337ea62493ac51100e5ee38aebbcd0442a658fd249c4e97941500c4a97",
+    "stalk/0": "78c0efe5334f03a7925ae67b46289c7f985b8d614a04f22d155e2379e290f5cd",
+    "stalk/1": "77020bef3b26f74ec425be86f189e911be760a6c78368fdbc361b8d57e6ea4a8",
+    "stalk/2": "52515e382ceb99326cb1c27e1b101c9ad148dbf5d8b64c2d1e1522bf3ae633c6",
+    "jump/0": "9184c178d4825583e5042194faea42f87eb3fa66f36d754f98f60461c92a6ed2",
+    "jump/1": "c8620ec2c991444a52ef819db298e67f9a8f77841e6074b9bdcaf396da284cc2",
+    "jump/2": "8890ca39d37bc9f03b2ecabc96f88eadc1e2c2c6d0ebca6efa604df240cdebd9"
+  },
+  "video_sha256": "cf1855f26ae387a399ba0d0d7043deeee9fc1cc2b7afcd94c67fe4bd426c6fb7",
+  "note": "Baselines are their existing seed-zero 1280-update checkpoints; SuperMimic uses the fixed 41.2-minute checkpoint. Panel labels show each run's actual training time, not the three-seed mean."
+}

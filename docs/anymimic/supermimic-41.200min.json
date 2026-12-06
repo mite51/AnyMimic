@@ -1,0 +1,42 @@
+{
+  "frames": 331,
+  "fps": 15,
+  "trial": 0,
+  "source_trace_sha256": {
+    "walk": "53651f9769c714b749c9b23a5c8b34e4c5aabebc52347f388d8e44ce25cccb6c",
+    "run": "9c04c2337ea62493ac51100e5ee38aebbcd0442a658fd249c4e97941500c4a97",
+    "stalk": "52515e382ceb99326cb1c27e1b101c9ad148dbf5d8b64c2d1e1522bf3ae633c6",
+    "jump": "8890ca39d37bc9f03b2ecabc96f88eadc1e2c2c6d0ebca6efa604df240cdebd9"
+  },
+  "video_sha256": "4f5797d6f99152bcc29eccc4f207d55a65129dc82ac3e7eb07c9cba1d2bdd446",
+  "note": "Authored and simulated collision geometry; no sphere impacts; cameras follow each pelvis; display XY origins are rebased to the first recorded pelvis position",
+  "label": "SuperMimic 41.2 min",
+  "training": {
+    "status": "completed",
+    "training_seconds": 2472.1115662695665,
+    "collection_steps": 4709,
+    "environment_transitions": 4822016,
+    "learner_updates": 3762,
+    "losses": {
+      "Loss/state": 0.28538045287132263,
+      "Loss/root_pos": 0.00010985200060531497,
+      "Loss/root_ori": 0.0001390280231134966,
+      "Loss/joint_pos": 0.0015266772825270891,
+      "Loss/joint_vel": 3.7431259155273438,
+      "Policy/reward": 7.061595439910889,
+      "Policy/grad_norm": 2.3172991275787354,
+      "Policy/value_function": 0.07766098529100418,
+      "Policy/bc_loss": 0.0
+    },
+    "mean_recent_episode_steps": 27.86,
+    "gpu_peak_allocated_gib": 4.593193531036377,
+    "target_minutes": 41.2,
+    "budget_overshoot_seconds": 0.11156626956653781,
+    "all_parameters_finite": true,
+    "checkpoint_sha256": {
+      "actor.pt": "0a7647cd6b697627e2d5923d7b07fc1d701ab51548bc3333903838a6b5540eb2",
+      "world_model.pt": "a7f5b1687512bd7a6b0b4740fa88f3a2e611a465879156340aaeebd413b149fe",
+      "critic.pt": "7c56b43803f33a7a4666385a309a5c840efe8c84f554de054be3f502a742ae6f"
+    }
+  }
+}

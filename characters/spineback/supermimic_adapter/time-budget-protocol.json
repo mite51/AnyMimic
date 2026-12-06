@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "purpose": "Equal elapsed training time to the reported clean ProtoMotions Mimic and Mini-Brain v5 recipes",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "seed": 0,
+  "fresh_initialization": true,
+  "budgets_minutes": [
+    5.18,
+    5.77,
+    36.9,
+    41.2
+  ],
+  "checkpoint_rule": "Save at the first synchronized collection/learning cycle at or after each fixed budget. No checkpoint selection by evaluation score.",
+  "baseline_source": "runs/physics-session/data/long-study.json",
+  "baseline_source_sha256": "a333936911476b5419e2942567096c773f7a07aa2db64d7799dbc7d0960e4d81",
+  "network_recipe": "Official generalized-coordinate model, actor-critic learner, full network widths, eight-step world-model horizon, 32-step policy horizon, return-based resets and replay ratio 16",
+  "adaptations": {
+    "num_envs": 1024,
+    "wm_batch": 256,
+    "policy_batch": 256,
+    "sampling": "return",
+    "torch_compile_disabled": true
+  },
+  "preflight": "Full-size 30-second check completed with finite weights; peak allocated GPU memory 4.6 GiB",
+  "timing": "Collection and learner cycles synchronized with CUDA. Includes learner warm-up and graph capture. Excludes environment/model setup, checkpoint I/O and evaluation.",
+  "evaluation": "All four fixed checkpoints; 16 starts per motion; deterministic actions; seed 0; nominal properties; no fall resets; all-link 0.5 m tolerance; final upright above 0.85 m and below 60 degrees tilt.",
+  "comparison_limits": [
+    "One SuperMimic seed versus three baseline training seeds",
+    "MuJoCo-Warp versus Isaac Lab/PhysX",
+    "Different training rewards, randomization, sampling and actuator details",
+    "Starts rounded to the native 30 Hz grid; no perturbation comparison in this extension"
+  ],
+  "baselines": {
+    "default-clean": {
+      "label": "ProtoMotions Mimic",
+      "final_mean_minutes": 36.89782145023346,
+      "final_mean_error_m": 0.09184327349066734,
+      "final_mean_clean_pass": 64.0,
+      "final_mean_jump_m": 0.5515777493881122,
+      "seed0_minutes": 35.63022616306941
+    },
+    "v5-clean": {
+      "label": "Mini-Brain v5, live loads",
+      "final_mean_minutes": 41.17431950834062,
+      "final_mean_error_m": 0.074096806657811,
+      "final_mean_clean_pass": 64.0,
+      "final_mean_jump_m": 0.616440032489039,
+      "seed0_minutes": 41.3348335703214
+    },
+    "anymove-clean": {
+      "label": "AnyMimic residual",
+      "final_mean_minutes": 36.85496407879723,
+      "final_mean_error_m": 0.08879333517203729,
+      "final_mean_clean_pass": 64.0,
+      "final_mean_jump_m": 0.6555628619936756,
+      "seed0_minutes": 37.520477497577666
+    }
+  },
+  "local_driver_sha256": "f5985323e3e3041bc03c4f35301ed789b3e7c378f55f7d0ca91e9c86f00ca3bf",
+  "evaluation_horizon_steps": {
+    "walk": 201,
+    "run": 175,
+    "stalk": 194,
+    "jump": 90
+  },
+  "evaluation_horizon_source": "Recorded seed-zero 1280-update ProtoMotions clean traces; fixed before SuperMimic checkpoint evaluation"
+}

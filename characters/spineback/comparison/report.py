@@ -368,6 +368,12 @@ def main():
         )
     )
     downloads = [
+        (ROOT / "docs/anymimic/study-curves.png", "media/study-curves.png", "Training-time comparison including SuperMimic"),
+        (ROOT / "docs/anymimic/study-curves.json", "data/study-curves.json", "Training-time chart data"),
+        (ROOT / "docs/anymimic/supermimic-pilot.mp4", "media/supermimic-pilot.mp4", "SuperMimic pilot replay"),
+        (SPINE / "reports/supermimic/pilot.json", "data/supermimic-pilot.json", "SuperMimic pilot measurements"),
+        (SPINE / "reports/supermimic/training.txt", "data/supermimic-training.txt", "SuperMimic training log"),
+        (SPINE / "supermimic_adapter/runtime.lock", "data/supermimic-runtime.json", "SuperMimic runtime revisions"),
         (
             BASE / "measurements.json",
             "data/comparison.json",
@@ -392,6 +398,30 @@ def main():
             "Spineback bundle with all five controllers",
         ),
     ]
+    timed = SPINE / "reports/supermimic/time-budget.json"
+    if timed.exists():
+        downloads.extend([
+            (timed, "data/supermimic-time-budget.json", "SuperMimic time-budget results"),
+            (SPINE / "reports/supermimic/portable-check.json", "data/supermimic-portable-check.json", "SuperMimic portable replay check"),
+            (SPINE / "reports/supermimic/time-budget-metrics.jsonl", "data/supermimic-time-budget-metrics.jsonl", "SuperMimic training metrics"),
+            (SPINE / "reports/supermimic/time-budget-training.txt", "data/supermimic-time-budget-training.txt", "SuperMimic full training log"),
+            (SPINE / "supermimic_adapter/time-budget-protocol.json", "data/supermimic-time-budget-protocol.json", "SuperMimic time-budget protocol"),
+            (SPINE / "supermimic_adapter/README.md", "data/supermimic-setup.md", "SuperMimic setup and replay commands"),
+            (ROOT / "docs/anymimic/supermimic-learning.png", "media/supermimic-learning.png", "SuperMimic learning curves"),
+        ])
+        for minutes in json.loads(timed.read_text())["checkpoints"]:
+            name = f"supermimic-{float(minutes):06.3f}min.mp4"
+            downloads.append((ROOT / "docs/anymimic" / name, "media/" + name,
+                              f"SuperMimic replay at {float(minutes):g} minutes"))
+        for name in ("actor.pt", "world_model.pt", "run.json", "result.json"):
+            downloads.append((SPINE / "pretrained/supermimic-clean" / name,
+                              "models/supermimic-clean/" + name, "SuperMimic " + name))
+        if json.loads(timed.read_text()).get("comparison_video"):
+            movie = json.loads(timed.read_text())["comparison_video"].get("file", "supermimic-comparison.mp4")
+            for suffix in ("mp4", "jpg"):
+                name = str(Path(movie).with_suffix("." + suffix))
+                downloads.append((ROOT / "docs/anymimic" / name, "media/" + name,
+                                  "SuperMimic controller comparison " + suffix))
     for skill in ["rig", "physics-rig", "motion-library", "physics-train"]:
         downloads.append(
             (
