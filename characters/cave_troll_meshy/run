@@ -15,6 +15,7 @@ if (( $# )); then shift; fi
 case "$command" in
     build) exec "$python_bin" build.py "$@" ;;
     check) exec "$python_bin" check_rig.py "$@" ;;
+    colliders) exec "$python_bin" render_colliders.py "$@" ;;
     train|resume)
         if [[ $command == resume && ! -f results/walk/last.ckpt ]]; then
             echo "Missing results/walk/last.ckpt for resume" >&2
@@ -35,5 +36,5 @@ case "$command" in
             --headless --num-envs 13 --checkpoint results/walk/validated_100.ckpt "$@" ;;
     render) exec "${BLENDER:-blender}" --factory-startup -b source/rigged.blend \
             --python-exit-code 1 -P render_walk.py -- "$@" ;;
-    *) echo "Usage: ./run {build|check|train|resume|play|score|render} [options]" >&2; exit 2 ;;
+    *) echo "Usage: ./run {build|check|train|resume|play|score|render|colliders} [options]" >&2; exit 2 ;;
 esac

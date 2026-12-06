@@ -1,0 +1,9 @@
+{
+  "width": 800,
+  "height": 560,
+  "lens_mm": 40.0,
+  "sensor_width_mm": 36.0,
+  "offset": [5.8, -3.1, 1.55],
+  "target_height": 1.55,
+  "smoothing_half_window": 5
+}

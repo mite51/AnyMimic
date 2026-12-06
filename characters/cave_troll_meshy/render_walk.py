@@ -1,6 +1,7 @@
 """Render measured simulator link transforms on the original Meshy skin in Blender."""
 
 import argparse
+import json
 import subprocess
 import sys
 import tempfile
@@ -148,13 +149,16 @@ def main():
     cam = bpy.data.objects.new("Walk camera", bpy.data.cameras.new("Walk camera"))
     scene.collection.objects.link(cam)
     scene.camera = cam
-    cam.data.lens = 40
-    offset = Vector((5.8, -3.1, 1.55))
+    camera = json.loads(Path(__file__).with_name("render_camera.json").read_text())
+    cam.data.lens = camera["lens_mm"]
+    cam.data.sensor_width = camera["sensor_width_mm"]
+    offset = Vector(camera["offset"])
     cam.rotation_euler = (-offset).to_track_quat("-Z", "Y").to_euler()
     # Follow a smooth horizontal track. Preserve all measured vertical motion.
     for f in range(len(idx)):
-        xy = pos[max(0, f - 5) : min(len(idx), f + 6), 0, :2].mean(0)
-        cam.location = Vector((xy[0], xy[1], 1.55)) + offset
+        window = camera["smoothing_half_window"]
+        xy = pos[max(0, f - window) : min(len(idx), f + window + 1), 0, :2].mean(0)
+        cam.location = Vector((xy[0], xy[1], camera["target_height"])) + offset
         cam.keyframe_insert("location", frame=f)
     scene.render.engine = "BLENDER_WORKBENCH"
     scene.display.shading.color_type = "TEXTURE"
@@ -165,7 +169,7 @@ def main():
     scene.world = scene.world or bpy.data.worlds.new("Walk studio")
     scene.world.color = (0.13, 0.17, 0.21)
     scene.render.film_transparent = False
-    scene.render.resolution_x, scene.render.resolution_y = 800, 560
+    scene.render.resolution_x, scene.render.resolution_y = camera["width"], camera["height"]
     scene.render.resolution_percentage = 100
     scene.render.image_settings.file_format = "PNG"
     movie = args.movie.resolve()

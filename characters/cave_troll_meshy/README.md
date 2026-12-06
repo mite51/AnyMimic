@@ -5,6 +5,7 @@ This bundle runs the original Meshy troll in gravity and ground contact with a f
 **Play the scored controller** from this directory with `./run play`. The Kit viewport attaches the original textured skin to the simulated links on environment zero. Run `TROLL_LIVE_SKIN=0 ./run play` to inspect the physical primitives. Exit the viewer with Ctrl+C.
 
 - [Normal-speed walk](reports/troll_walk.mp4), [contact and reference overlay](reports/troll_contacts.mp4), and [skinned GLB](reports/troll_walk.glb) use measured simulator transforms. Cyan markers indicate reference joints and green markers indicate measured foot or toe contact. The [live Isaac viewport](reports/live_view.png) uses the same policy and original textured skin.
+- [Physics collider reel](https://github.com/user-attachments/assets/e12fa073-99c8-4b63-ba83-fb822653682a) overlays the actual capsule colliders (cyan) and foot/toe boxes (amber) on the measured update-100 walk, using the same recorded transforms and perspective camera. [Local MP4](reports/troll_walk_colliders.mp4) · [Render provenance](reports/troll_walk_colliders.json).
 - [Scored rollouts](reports/check100.json) include continuous walks, reference PD alone, disabled drives and a lateral push. The trace in `reports/check100.npz` contains the positions, rotations and contact flags.
 - [Physics calibration](reports/calibration.json), [segment inertials](reports/inertials.json), [Blender comparison](reports/blender_fk.json) and [relocation proof](reports/portability.json) record the input and runtime checks.
 
@@ -55,7 +56,10 @@ The following commands use the same asset and native motion library as the recor
 "$BLENDER" --factory-startup -b source/rigged.blend --python-exit-code 1 -P source/check_blender_pose.py -- .
 ./run render reports/walk.npz reports/walk.mp4 --glb reports/walk.glb
 ./run render reports/walk.npz reports/contacts.mp4 --overlay
+./run colliders
 ```
+
+`./run colliders` overlays the shipped `reports/check100.npz` trial zero on its matching `reports/troll_walk.mp4`. For another rollout, pass `--trajectory`, `--video`, and `--output`; the skin video must use the same trial, stride and camera settings. The compositor uses NumPy, SciPy, MuJoCo, OpenCV and FFmpeg.
 
 The rigid model uses disjoint 4 cm voxels of the filled mesh, assigned to bones via the nearest weighted surface, at an assumed uniform density of 985 kg/m³. The resulting mass is 4,271 kg. Segment centers and principal inertias come from those voxels. Joint torque caps use gravity lever arms, estimated stance loads and a 2.4 strength margin. Mass, strength and friction are modeling assumptions for a fictional creature. The XML’s 3-axis joint order differs from Blender’s Euler representation. Per-clip maximum reference limit excess is recorded in `character.json`. Policy targets are clamped to the physical limits.
 

@@ -1,0 +1,13 @@
+{
+  "frames": 238,
+  "fps": 15.0,
+  "trial": 0,
+  "stride": 2,
+  "colliders": 22,
+  "source_trace_sha256": "9f15524f895e97ad5e43693c85360ba09bf2ddb4184508c01c963f1bbf4b0d63",
+  "source_video_sha256": "929aa15763a035a7a208476c95145edcef878d2c8dbcfd3e6398d6eb8cd08f71",
+  "collision_model_sha256": "aac4d5f5c8ae25cac7f6bdf1136e30c3e133ff6a099a26b1f4a96ce70b9549ad",
+  "camera_sha256": "cc5d5f619c1a21f9588f5e9e44d0adc1bf2e0ba2a6fab75de2cfca399031272c",
+  "video_sha256": "7554d27abda6daee174cb459bdfedf67a0debe51583b0bc7583f6239155456a7",
+  "note": "Actual MJCF capsules (cyan) and foot/toe boxes (amber), projected through the same perspective camera as the measured skinned rollout"
+}

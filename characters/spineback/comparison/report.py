@@ -230,6 +230,11 @@ def main():
                     "Pose-reader training samples",
                 ),
                 (
+                    TROLL / "reports/troll_walk_colliders.mp4",
+                    "media/troll-colliders.mp4",
+                    "Physics collider reel",
+                ),
+                (
                     TROLL / "reports/troll_contacts.mp4",
                     "media/troll-contacts.mp4",
                     "Contact and reference overlay",
