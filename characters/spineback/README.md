@@ -8,22 +8,22 @@ The four named actions are `walk`, `run`, `stalk` and `jump`. The walk uses a fo
 
 The [repository quick start](../../README.md#quick-start) scores the included Mini-Brain v5 model. Its inference weights come from the clean-trained Spineback run, seed 0, at update 1,280. The optimizer state stays in the full training archive. The commands below use the original residual pilot.
 
-## SuperMimic time-budget result
+## SuperMimic three-hour result
 
-The full-size experimental port trained for 41.2 minutes, collecting 4,822,016 real transitions. It passed 0/64 tracking trials and finished upright in 54/64; walking reached 0.98 m/s. [Watch the controller comparison](../../docs/anymimic/all-controllers-comparison.mp4) · [Full findings](../../docs/full-mimic-report.md#supermimic-at-the-same-training-time) · [Measurements](reports/supermimic/time-budget.json)
-
-The included model and converted reference clips replay through the isolated SuperMimic runtime:
+The revised Spineback controller trained for **180 minutes on the RTX 5090**, collecting **38,989,824 real transitions**. At the final checkpoint it passed **48/64 strict continuous tracking trials**, finished upright in **64/64**, and measured **0.198 m tracking error**. Running reached **3.44 m/s**. Walk, stalk and jump each passed 16/16; running passed 0/16. [Controller comparison](https://github.com/user-attachments/assets/e980c0db-977d-4459-b902-a0b8ee0cf77d) · [Full findings](../../docs/full-mimic-report.md#supermimic-training-progress) · [Measurements](reports/supermimic/three-hour.json)
 
 ```bash
 ./run supermimic setup
-./run supermimic score --run pretrained/supermimic-clean \
-  --checkpoint pretrained/supermimic-clean --horizon study \
-  --output ../../runs/supermimic/replay
+./run supermimic score --run pretrained/supermimic-v2 \
+  --checkpoint pretrained/supermimic-v2 --motions pretrained/supermimic-v2/motions \
+  --horizon study --output ../../runs/supermimic/v2-replay
 ```
+
+The package includes inference weights and converted clips; it does not include optimizer/replay resume state. SuperMimic required additional training time to approach similar walking, stalking and jumping behavior. Running still lagged behind the reference. [Setup and training recipe](supermimic_adapter/README.md)
 
 ## Physics and playback
 
-An experimental [SuperMimic controller setup](supermimic_adapter/README.md) provides a separate MuJoCo-Warp training route for the same rig and four motions. Start with `./run supermimic setup`, `./run supermimic export`, `./run supermimic check` and `./run supermimic smoke`. The [Full Mimic Report](../../docs/full-mimic-report.md#supermimic-at-the-same-training-time) records its time-budget extension separately from the Isaac Lab comparison.
+An experimental [SuperMimic controller setup](supermimic_adapter/README.md) provides a separate MuJoCo-Warp training route for the same rig and four motions. Start with `./run supermimic setup`, `./run supermimic export`, `./run supermimic check` and `./run supermimic smoke`. The [Full Mimic Report](../../docs/full-mimic-report.md#supermimic-training-progress) records its time-budget extension separately from the Isaac Lab comparison.
 
 Use the pinned runtime in [runtime.lock](runtime.lock). Set `PROTOMOTIONS_ROOT` to a matching ProtoMotions checkout and `PROTO_PYTHON` to its Isaac Lab Python. A fresh checkout at the pinned revision needs the generic external robot loader in [external-robot.patch](external-robot.patch). The development checkout already has this patch. From this character directory, apply it to a clean checkout with the following commands.
 

@@ -99,6 +99,20 @@ def main():
         if evidence.get("comparison_video"):
             movie = evidence["comparison_video"].get("file", "supermimic-comparison.mp4")
             assert manifest["media/" + movie]["sha256"] == evidence["comparison_video"]["video_sha256"]
+    v2 = ROOT / "data/supermimic-v2-three-hour.json"
+    if v2.exists():
+        evidence = json.loads(v2.read_text())
+        final = evidence["checkpoints"][str(max(map(float, evidence["checkpoints"])))]
+        for name in ("actor.pt", "world_model.pt"):
+            assert manifest["models/supermimic-v2/" + name]["sha256"] == final["training"]["checkpoint_sha256"][name]
+        for record in evidence["checkpoints"].values():
+            assert record["training"]["all_parameters_finite"]
+            assert record["training"]["training_seconds"] >= record["training"]["target_minutes"] * 60
+            assert record["scores"]["bounded_actions"] and record["scores"]["reset_observations_refreshed"]
+            assert record["scores"]["physics_hz"] == 240
+            assert manifest["media/" + record["video"]]["sha256"] == record["video_manifest"]["video_sha256"]
+        movie = evidence["comparison_video"]
+        assert manifest["media/" + movie["file"]]["sha256"] == movie["video_sha256"]
     (ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2))
     print(
         f"Verified {len(manifest)} report assets, {sum('video' in v for v in manifest.values())} videos and {len(hashes)} checkpoint hashes."

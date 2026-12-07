@@ -19,6 +19,7 @@ def main():
     parser.add_argument("--motions", type=Path, required=True)
     parser.add_argument("--training-result", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--supermimic-label", default="SuperMimic")
     args = parser.parse_args()
     training = json.loads(args.training_result.read_text())
     protocol = json.loads(
@@ -32,7 +33,7 @@ def main():
         f"AnyMimic residual | {residual_minutes:.2f} min",
         f"ProtoMotions Mimic | {proto_minutes:.2f} min",
         f"Mini-Brain v5 | {v5_minutes:.2f} min",
-        f"SuperMimic | {training['training_seconds'] / 60:.2f} min",
+        f"{args.supermimic_label} | {training['training_seconds'] / 60:.2f} min",
     ]
     model = mujoco.MjModel.from_xml_path(str(CHARACTER / "assets/spineback.xml"))
     data = mujoco.MjData(model)
@@ -204,7 +205,7 @@ def main():
                 },
                 "source_trace_sha256": sources,
                 "video_sha256": hashlib.sha256(args.output.read_bytes()).hexdigest(),
-                "note": "Baselines are their existing seed-zero 1280-update checkpoints; SuperMimic uses the fixed 41.2-minute checkpoint. Panel labels show each run's actual training time, not the three-seed mean.",
+                "note": f"Baselines are their existing seed-zero 1280-update checkpoints; SuperMimic uses the fixed {training['training_seconds'] / 60:g}-minute checkpoint. Panel labels show each run's actual training time, not the three-seed mean.",
             },
             indent=2,
         )

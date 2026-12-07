@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "recipe": "spineback-v2",
+  "solver_iterations": 50,
+  "line_search_iterations": 50,
+  "bodies": 27,
+  "joints": 78,
+  "mass_kg": 1303.9824,
+  "frames": 712,
+  "clips": [
+    "walk",
+    "run",
+    "stalk",
+    "jump"
+  ],
+  "physics_hz": 240,
+  "control_hz": 30,
+  "native_reference_check": {
+    "quaternion_order": "wxyz",
+    "clips": {
+      "walk": {
+        "frames": 217,
+        "fps": 30,
+        "max_fk_error_m": 1.6686857726710969e-06,
+        "source_sha256": "df359fe47364f0888a00335381e570da08da9069e0b340db884129ad0600c71e",
+        "export_sha256": "e2dc18bf12a6c54edcb9f903a946170ad60dc5d8045144d83c4aadb9d4a9172a"
+      },
+      "run": {
+        "frames": 190,
+        "fps": 30,
+        "max_fk_error_m": 3.6009871493547507e-06,
+        "source_sha256": "c6e4e8711c1c5e5a3d051596e893dfa05e8d2ed9215435f40273aa5c53a9231e",
+        "export_sha256": "7da7281e48fae1da48929b90a7424606757dc7b68dd23f1f84d65879fdc25ab8"
+      },
+      "stalk": {
+        "frames": 209,
+        "fps": 30,
+        "max_fk_error_m": 1.0070541929252386e-06,
+        "source_sha256": "72e18e0b009d03b14813fc6992764c590e49a2a474b48a0a51de49567e1c1432",
+        "export_sha256": "095fd4777b316fe9a625a8d96d35dce68006c14deb8eda693b9465e3327146d8"
+      },
+      "jump": {
+        "frames": 96,
+        "fps": 30,
+        "max_fk_error_m": 5.34143843378132e-07,
+        "source_sha256": "78f0a95d98af8f9e02ac989f666959c74e72bd22e6e2858105ca4d4628afc4fa",
+        "export_sha256": "15bb87e180e259985506920b989fa66e0753347df7e976da637c041d8e3152ce"
+      }
+    }
+  },
+  "packages": {
+    "supermimic": "0.1.0",
+    "mjlab": "1.6.0",
+    "torch": "2.15.0",
+    "mujoco-core": "4.0.1",
+    "mujoco-warp": "4.0.1",
+    "warp-lang": "1.19.0"
+  },
+  "comparison_eligible": false,
+  "differentiable_fk_max_error_m": 1.7856143159633575e-06,
+  "actuator_calibration": "passed: stiffness, damping, effort and armature for all 78 hinges"
+}

@@ -60,9 +60,12 @@ case "$command" in
   score)
     export TORCH_COMPILE_DISABLE=${TORCH_COMPILE_DISABLE:-1}
     exec "$python_bin" -m supermimic_adapter.score --motions "$workspace/motions" "$@" ;;
+  audit)
+    export TORCH_COMPILE_DISABLE=${TORCH_COMPILE_DISABLE:-1}
+    exec "$python_bin" -m supermimic_adapter.audit --motions "$workspace/motions" "$@" ;;
   video)
     proto_python=${PROTO_PYTHON:-$HOME/anaconda3/envs/protomotion_isaaclab_12/bin/python}
     exec "$proto_python" -m supermimic_adapter.video --motions "$workspace/motions" \
       --traces "$workspace/portable-score" --output "$repo/docs/anymimic/supermimic-pilot.mp4" "$@" ;;
-  *) echo "Usage: ./run supermimic {setup|export|check|smoke|train|timed|score|video} [options]" >&2; exit 2 ;;
+  *) echo "Usage: ./run supermimic {setup|export|check|smoke|train|timed|score|audit|video} [options]" >&2; exit 2 ;;
 esac

@@ -1,0 +1,137 @@
+{
+  "seed": 0,
+  "recipe_version": "spineback-v2",
+  "reference_init_steps": 500,
+  "bounded_actions": true,
+  "check_finite_each_cycle": true,
+  "solver_iterations": 50,
+  "physics_substeps": 8,
+  "line_search_iterations": 50,
+  "num_envs": 1024,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "smoke": false,
+  "runner": {
+    "wandb_project": "supermimic",
+    "run_name": "anymimic-time-budget",
+    "wandb_run_path": null,
+    "headless": true,
+    "buffer_size": 1000,
+    "representation": "gencoord",
+    "actor_obs": "proprio",
+    "log_interval": 10,
+    "save_interval": 1000,
+    "history_length": 10,
+    "termination_softness": 0.05,
+    "dynamics_hidden_dims": [
+      2048,
+      2048,
+      2048
+    ],
+    "wm": {
+      "lr": 0.0002,
+      "num_batches": 10,
+      "batch_size": 512,
+      "horizon": 8,
+      "nominal_error_root_pose_pos": 0.01,
+      "nominal_error_root_pose_ori": 0.02,
+      "nominal_error_joint_pos": 0.1,
+      "nominal_error_joint_vel": 3.14,
+      "nominal_error_body_pos": 0.05,
+      "nominal_error_body_rot": 0.1,
+      "nominal_error_body_vel": 1.0,
+      "nominal_error_body_avel": 3.14
+    },
+    "max_iterations": 1000000,
+    "replay_ratio": 16,
+    "latent_dim": 32,
+    "actor_hidden_dims": [
+      2048,
+      1024,
+      512,
+      256
+    ],
+    "critic_hidden_dims": [
+      256,
+      128
+    ],
+    "latent_bc_weight": 0.1,
+    "tasks": {
+      "velocity": {
+        "lin_vel_x_range": [
+          -1.5,
+          1.5
+        ],
+        "lin_vel_y_range": [
+          -0.5,
+          0.5
+        ],
+        "ang_vel_z_range": [
+          -3.14,
+          3.14
+        ],
+        "window_frames": 25,
+        "command_noise": [
+          0.5,
+          0.5,
+          0.785
+        ]
+      }
+    },
+    "slot_mix": {
+      "motion": 1.0,
+      "velocity": 0.0
+    },
+    "policy": {
+      "lr": 0.0002,
+      "num_batches": 1,
+      "batch_size": 512,
+      "horizon": 32,
+      "gamma": 0.99,
+      "survival_masking": true,
+      "beta2": 0.95,
+      "grad_clip_value": 0.1,
+      "lam": 0.95
+    },
+    "sampling_mode": "return",
+    "return_sampler": {
+      "gamma": 0.99,
+      "horizon": 20,
+      "memory": 256,
+      "steepness": 25.0,
+      "explore": 0.5,
+      "keep": 0.1
+    }
+  },
+  "motion_files": [
+    "walk.npz",
+    "run.npz",
+    "stalk.npz",
+    "jump.npz"
+  ],
+  "budget_minutes": [
+    5.18,
+    15.0,
+    30.0,
+    41.2,
+    60.0,
+    120.0,
+    180.0
+  ],
+  "comparison_eligible": false,
+  "timing_scope": "Synchronized collection and learner cycles; excludes environment/model setup, checkpoint I/O and evaluation; includes reference-pose initialization if enabled, learner warm-up and CUDA graph capture",
+  "recipe": "Upstream network widths, horizons, return sampler and replay ratio; explicit action-unit recipe, observation settings, batches and optional reference-pose initialization",
+  "torch_compile_disabled": true,
+  "source_sha256": {
+    "timed.py": "b848003d608412244af6898aa9028550b93f7bd4b38de549c24ea288e5f2aac2",
+    "env.py": "fbd46db3fbf1e1273f76c98841215b3a07bd6dbaff093339b69cc27b78d690dd",
+    "reference_init.py": "69a7e9a55ad1d603d5bdc6819bad9f347cc65390a1f1533a27bf942b4197d747",
+    "control.py": "9831429d564ce335fa25a11103a29bb7a1a6245b8ccc8cc709b0d714fd7ba5e3",
+    "runtime.lock": "62242af3da24dafac6de1a8df11de8689d8b41e0c156e3a721775aa07400f146"
+  },
+  "motion_sha256": {
+    "walk.npz": "e2dc18bf12a6c54edcb9f903a946170ad60dc5d8045144d83c4aadb9d4a9172a",
+    "run.npz": "7da7281e48fae1da48929b90a7424606757dc7b68dd23f1f84d65879fdc25ab8",
+    "stalk.npz": "095fd4777b316fe9a625a8d96d35dce68006c14deb8eda693b9465e3327146d8",
+    "jump.npz": "15bb87e180e259985506920b989fa66e0753347df7e976da637c041d8e3152ce"
+  }
+}

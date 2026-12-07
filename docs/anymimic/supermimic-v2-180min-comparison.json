@@ -1,0 +1,70 @@
+{
+  "frames": 331,
+  "file": "supermimic-v2-180min-comparison.mp4",
+  "fps": 15,
+  "trial": 0,
+  "seed": 0,
+  "panel_labels": [
+    "Authored reference",
+    "AnyMimic residual | 37.52 min",
+    "ProtoMotions Mimic | 35.63 min",
+    "Mini-Brain v5 | 41.33 min",
+    "SuperMimic | 180.00 min"
+  ],
+  "layout": {
+    "canvas": [
+      1600,
+      1060
+    ],
+    "controller_panel": [
+      640,
+      480
+    ],
+    "reference_panel": [
+      320,
+      240
+    ],
+    "reference_position": [
+      640,
+      420
+    ],
+    "controller_positions": [
+      [
+        0,
+        60
+      ],
+      [
+        960,
+        60
+      ],
+      [
+        0,
+        540
+      ],
+      [
+        960,
+        540
+      ]
+    ]
+  },
+  "source_trace_sha256": {
+    "walk/0": "223b9c7dc22f55b82d3660238a2f0786d8c6e1a9d4dea5712b2e500b1b4febce",
+    "walk/1": "cf15c832577e4b1bb383584ef5ca5afad240279884b1c4f4f0007a6d50f5dd43",
+    "walk/2": "3087025c64e9f668483bd12b1b9f06c98a654067d043c3701cf2a8afbf2dfc61",
+    "walk/3": "7bfba59fc9116258580ef766b7674fbad157c587537d057a80ded2c6c5fc4649",
+    "run/0": "de7b2e709bf23d9205cbd089b8fb00588c459585710cc8f0bcbbd11687ca40c3",
+    "run/1": "a9e8aa59146b71d52cc93c438becfcec1e42a1d2f303ba67a96071d487a419d4",
+    "run/2": "b62629104f0085633075a419933caf634d11bd584382b21955a1b42202db8d03",
+    "run/3": "affd0e152ac32cf0e57bddd584d68c407a8fa8adc66b5dab0ecb396ac7ca4aab",
+    "stalk/0": "3812ad64775f66c18897c11ab5a119fd2b60a51f2b63e76e2519d65cd2c80e7b",
+    "stalk/1": "78c0efe5334f03a7925ae67b46289c7f985b8d614a04f22d155e2379e290f5cd",
+    "stalk/2": "77020bef3b26f74ec425be86f189e911be760a6c78368fdbc361b8d57e6ea4a8",
+    "stalk/3": "b91b14a0f8c2435e1441b4c6199a47442ebc0db921902a5e7585ee6df1a01b1c",
+    "jump/0": "7f3b494bb321e0e7d4cdcaaedc9a19ea6fced61434a931a4b4f8604c3c17cced",
+    "jump/1": "9184c178d4825583e5042194faea42f87eb3fa66f36d754f98f60461c92a6ed2",
+    "jump/2": "c8620ec2c991444a52ef819db298e67f9a8f77841e6074b9bdcaf396da284cc2",
+    "jump/3": "eb0cf8779d67cd395d6b60d9f904ff4236227fb8386df7a00fd7da8b025569fa"
+  },
+  "video_sha256": "726fa82d3a528612666eea63aa388b6d07c58f353efda8ea5b9ca6e0a3fb7b50",
+  "note": "Baselines are their existing seed-zero 1280-update checkpoints; SuperMimic uses the fixed 180-minute checkpoint. Panel labels show each run's actual training time, not the three-seed mean."
+}

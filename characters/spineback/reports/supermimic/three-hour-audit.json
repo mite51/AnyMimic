@@ -1,0 +1,140 @@
+{
+  "reset_observations_refreshed": true,
+  "recipe": "spineback-v2",
+  "actions": {
+    "walk": {
+      "steps": 96,
+      "reference_action_rate_penalty": {
+        "legacy": 3.7629306570289622,
+        "one_radian": 0.012023602612316608
+      },
+      "maximum_positive_tracking_reward": 5.0,
+      "real_vs_analytic_reward_abs_error_max": 0.027953729033470154,
+      "real_vs_analytic_reward_abs_error_mean": 0.00320062437094748,
+      "real_vs_differentiable_kinematics_max_error": {
+        "body_position_m": 2.384185791015625e-06,
+        "body_linear_velocity_m_s": 6.67572021484375e-06,
+        "body_angular_velocity_rad_s": 1.049041748046875e-05
+      },
+      "real_vs_synthesized_sensor_max_error": 1.1920928955078125e-07,
+      "open_loop_prediction": {
+        "1": {
+          "root_rmse_m": 0.0011031547328457236,
+          "joint_rmse_rad": 0.010752636007964611,
+          "body_distance_rms_m": 0.007163429167121649
+        },
+        "8": {
+          "root_rmse_m": 0.004159753676503897,
+          "joint_rmse_rad": 0.02063947543501854,
+          "body_distance_rms_m": 0.024360669776797295
+        },
+        "32": {
+          "root_rmse_m": 0.026690877974033356,
+          "joint_rmse_rad": 0.01120719499886036,
+          "body_distance_rms_m": 0.06613580137491226
+        }
+      }
+    },
+    "run": {
+      "steps": 96,
+      "reference_action_rate_penalty": {
+        "legacy": 22.461708089402954,
+        "one_radian": 0.07214979827404022
+      },
+      "maximum_positive_tracking_reward": 5.0,
+      "real_vs_analytic_reward_abs_error_max": 0.030393734574317932,
+      "real_vs_analytic_reward_abs_error_mean": 0.006233245600014925,
+      "real_vs_differentiable_kinematics_max_error": {
+        "body_position_m": 2.86102294921875e-06,
+        "body_linear_velocity_m_s": 1.52587890625e-05,
+        "body_angular_velocity_rad_s": 1.239776611328125e-05
+      },
+      "real_vs_synthesized_sensor_max_error": 7.152557373046875e-07,
+      "open_loop_prediction": {
+        "1": {
+          "root_rmse_m": 0.002397031057626009,
+          "joint_rmse_rad": 0.030349072068929672,
+          "body_distance_rms_m": 0.018838366493582726
+        },
+        "8": {
+          "root_rmse_m": 0.011006666347384453,
+          "joint_rmse_rad": 0.054952964186668396,
+          "body_distance_rms_m": 0.06089712306857109
+        },
+        "32": {
+          "root_rmse_m": 0.09391823410987854,
+          "joint_rmse_rad": 0.04939692094922066,
+          "body_distance_rms_m": 0.24685247242450714
+        }
+      }
+    },
+    "stalk": {
+      "steps": 96,
+      "reference_action_rate_penalty": {
+        "legacy": 1.324406085233846,
+        "one_radian": 0.0042243292555212975
+      },
+      "maximum_positive_tracking_reward": 5.0,
+      "real_vs_analytic_reward_abs_error_max": 0.019621863961219788,
+      "real_vs_analytic_reward_abs_error_mean": 0.0006090402603149414,
+      "real_vs_differentiable_kinematics_max_error": {
+        "body_position_m": 2.2649765014648438e-06,
+        "body_linear_velocity_m_s": 5.7220458984375e-06,
+        "body_angular_velocity_rad_s": 4.291534423828125e-06
+      },
+      "real_vs_synthesized_sensor_max_error": 8.940696716308594e-08,
+      "open_loop_prediction": {
+        "1": {
+          "root_rmse_m": 0.0011490501929074526,
+          "joint_rmse_rad": 0.005509180948138237,
+          "body_distance_rms_m": 0.004759209230542183
+        },
+        "8": {
+          "root_rmse_m": 0.006227890495210886,
+          "joint_rmse_rad": 0.005528504494577646,
+          "body_distance_rms_m": 0.018244842067360878
+        },
+        "32": {
+          "root_rmse_m": 0.02141215279698372,
+          "joint_rmse_rad": 0.005237052217125893,
+          "body_distance_rms_m": 0.05182874575257301
+        }
+      }
+    },
+    "jump": {
+      "steps": 91,
+      "reference_action_rate_penalty": {
+        "legacy": 1.758059257580827,
+        "one_radian": 0.005675552878528833
+      },
+      "maximum_positive_tracking_reward": 5.0,
+      "real_vs_analytic_reward_abs_error_max": 0.020138010382652283,
+      "real_vs_analytic_reward_abs_error_mean": 0.0013018585741519928,
+      "real_vs_differentiable_kinematics_max_error": {
+        "body_position_m": 2.0265579223632812e-06,
+        "body_linear_velocity_m_s": 5.0067901611328125e-06,
+        "body_angular_velocity_rad_s": 7.62939453125e-06
+      },
+      "real_vs_synthesized_sensor_max_error": 1.7881393432617188e-07,
+      "open_loop_prediction": {
+        "1": {
+          "root_rmse_m": 0.0014146617613732815,
+          "joint_rmse_rad": 0.005525654647499323,
+          "body_distance_rms_m": 0.004146810621023178
+        },
+        "8": {
+          "root_rmse_m": 0.008108469657599926,
+          "joint_rmse_rad": 0.011199148371815681,
+          "body_distance_rms_m": 0.022580675780773163
+        },
+        "32": {
+          "root_rmse_m": 0.05502636730670929,
+          "joint_rmse_rad": 0.009627082385122776,
+          "body_distance_rms_m": 0.11952919512987137
+        }
+      }
+    }
+  },
+  "actor_sha256": "b03a6d7ebe4653361e9fe5750b01a39e36a68e26d08ef80490de63a1197c27a6",
+  "prediction_protocol": "Same measured actions, open-loop predictions at 1/8/32 steps; windows start every 16 measured steps; four exact reset starts per clip; no fall resets"
+}

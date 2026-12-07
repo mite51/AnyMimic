@@ -35,6 +35,10 @@ def main():
     args = parser.parse_args()
     source = args.run.resolve()
     config = read(source / "run.json")
+    if config.get("recipe_version", "legacy") != "legacy":
+        parser.error(
+            "finish publishes the legacy time-budget study. For a revised recipe, use score and video with separate output paths to preserve the original results."
+        )
     if read(source / "result.json")["status"] != "completed":
         raise RuntimeError("Training has not completed all fixed time budgets")
     media = ROOT / "docs/anymimic"
@@ -230,7 +234,7 @@ def main():
             "--metrics",
             str(source / "metrics.jsonl"),
             "--output",
-            str(media / "supermimic-learning.png"),
+            str(media / "supermimic-initial-learning.png"),
         ],
         source / "plot.log",
     )

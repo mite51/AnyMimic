@@ -12,7 +12,6 @@ import zipfile
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 import torch
 from tensorboard.backend.event_processing.event_accumulator import EventAccumulator
@@ -159,14 +158,15 @@ def evaluate_fixed_policies(results, epoch):
 
 
 def figures(results, epochs):
-    from study.curves import chart_data, render
+    from study.curves import chart_data, render, render_clean
 
-    path = Path("reports/supermimic/time-budget.json")
+    path = Path("reports/supermimic/three-hour.json")
     supermimic = json.loads(path.read_text()) if path.exists() else None
     data = chart_data(results, epochs, supermimic)
     target = REPORT / "media/study-curves.png"
     render(data, target)
     canonical = Path("../../docs/anymimic/study-curves.png")
+    render_clean(data, canonical.with_name("controller-training.png"))
     canonical.write_bytes(target.read_bytes())
     canonical.with_suffix(".json").write_bytes(target.with_suffix(".json").read_bytes())
 
@@ -238,7 +238,7 @@ def write_results(results, epochs, gate):
         ]
     parts += [
         '<p class="note">Rows average three independent training seeds. Within a seed, clean error averages the four action medians of per-trial mean world-space link error. A clean tracking pass requires every link to stay within 0.5 m throughout. Upright requires pelvis height above 0.85 m and tilt below 60° at the common panel horizon. Upright finishes can include missed motion targets.</p>',
-        '<figure><img src="media/study-curves.png" alt="Clean tracking error, fixed and held-out balance, and jump clearance against elapsed training time, including SuperMimic"><figcaption>Solid lines use drop training; dashed lines use clean training. PPO points average three seeds; SuperMimic uses seed 0. Checkpoints share an elapsed-training-time axis, with logarithmic link error. SuperMimic has no drop-test measurements. Its early clearance includes uncontrolled launches, not successful tracked jumps.</figcaption></figure>',
+        '<figure><img src="media/study-curves.png" alt="Clean tracking error, fixed and held-out balance, and jump clearance against elapsed training time, including SuperMimic"><figcaption>Solid lines use drop training; dashed lines use clean training. PPO points average three seeds; SuperMimic uses one seed and up to three hours of training. SuperMimic has no impact-test measurements. Clearance alone does not establish successful tracking.</figcaption></figure>',
         "<h3>Do local loads help the shared reflex?</h3>",
     ]
     for regime in ("clean", "drops"):

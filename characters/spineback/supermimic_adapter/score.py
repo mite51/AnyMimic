@@ -12,8 +12,14 @@ from supermimic.runners.run_config import load_runner_cfg
 from supermimic.runners.supermimic_runner import build_actor, build_world_model
 from supermimic.scripts.train_utils import create_env, setup_device
 from supermimic.tasks.task_spec import build_actor_obs_td
+from supermimic.utils.helpers import extract_action_scale_offset
 
 from supermimic_adapter.env import CHARACTER, env_cfg
+from supermimic_adapter.control import (
+    bound_actor,
+    check_simulation,
+    refresh_after_frame_reset,
+)
 from supermimic_adapter.metrics import analyze
 
 
@@ -31,6 +37,21 @@ def main():
     )
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument(
+        "--physics-substeps",
+        type=int,
+        help="Explicit physics override for a diagnostic replay",
+    )
+    parser.add_argument(
+        "--line-search-iterations",
+        type=int,
+        help="Explicit solver override for a diagnostic replay",
+    )
+    parser.add_argument(
+        "--bound-actions",
+        action="store_true",
+        help="Explicit post-hoc bounded-action evaluation, or inferred from run.json",
+    )
+    parser.add_argument(
         "--horizon",
         choices=("clip", "study"),
         default="clip",
@@ -42,6 +63,11 @@ def main():
         help="Override reference location for a relocated checkpoint",
     )
     args = parser.parse_args()
+    if any(
+        v is not None and v < 1
+        for v in (args.physics_substeps, args.line_search_iterations)
+    ):
+        parser.error("Physics substeps and line-search iterations must be positive")
     run = json.loads((args.run / "run.json").read_text())
     collision_model = mujoco.MjModel.from_xml_path(
         str(CHARACTER / "assets/spineback.xml")
@@ -53,7 +79,15 @@ def main():
     motion_files = run["motion_files"]
     if args.motions is not None:
         motion_files = [str(args.motions / Path(f).name) for f in motion_files]
-    environment_cfg = env_cfg(motion_files, play=True)
+    environment_cfg = env_cfg(
+        motion_files,
+        play=True,
+        recipe=run.get("recipe_version", "legacy"),
+        solver_iterations=run.get("solver_iterations", 10),
+        physics_substeps=args.physics_substeps or run.get("physics_substeps", 4),
+        line_search_iterations=args.line_search_iterations
+        or run.get("line_search_iterations", 20),
+    )
     environment_cfg.seed = run["seed"]
     # All trials run to clip end after losing balance; no automatic fall resets.
     environment_cfg.terminations = {}
@@ -74,6 +108,9 @@ def main():
             )
         )
         wm.dynamics.eval()
+        action_scale, action_offset = extract_action_scale_offset(env)
+        torch.testing.assert_close(wm.dynamics.action_scale, action_scale)
+        torch.testing.assert_close(wm.dynamics.action_offset, action_offset)
         actor = build_actor(cfg, wm, device)
         actor.load_state_dict(
             torch.load(
@@ -81,13 +118,26 @@ def main():
             )
         )
         actor.eval()
+        bounded = run.get("bounded_actions", False) or args.bound_actions
+        if bounded:
+            bound_actor(actor, env)
         base = env.unwrapped
         command = base.command_manager.get_term("motion")
         results = {
             "comparison_eligible": False,
+            "recipe_version": run.get("recipe_version", "legacy"),
+            "actor_obs": cfg.actor_obs,
+            "history_length": cfg.history_length,
+            "bounded_actions": bounded,
+            "reset_observations_refreshed": True,
+            "physics_hz": round(1 / environment_cfg.sim.mujoco.timestep),
+            "line_search_iterations": environment_cfg.sim.mujoco.ls_iterations,
             "simulator": "MuJoCo-Warp",
             "checkpoint_sha256": hashlib.sha256(
                 (args.checkpoint / "actor.pt").read_bytes()
+            ).hexdigest(),
+            "world_model_sha256": hashlib.sha256(
+                (args.checkpoint / "world_model.pt").read_bytes()
             ).hexdigest(),
             "actions": {},
             "horizon": args.horizon,
@@ -102,10 +152,11 @@ def main():
                 command.reset_to_frame(
                     torch.tensor([i], device=device), first + int(offset)
                 )
-            base.sim.forward()
-            command.update_relative_body_poses()
+            refresh_after_frame_reset(env)
             history = None
-            traces = {k: [] for k in ("pos", "quat_wxyz", "reference")}
+            traces = {k: [] for k in ("pos", "quat_wxyz", "reference", "actions")}
+            max_target_violation = torch.zeros(env.num_envs, device=device)
+            target_limits = base.scene["robot"].data.joint_pos_limits[0]
             prediction_errors = []
             count = (
                 int(command.motion.motion_ends[clip]) - first - int(offsets.max()) - 2
@@ -114,13 +165,17 @@ def main():
                 count = min(
                     count, {"walk": 201, "run": 175, "stalk": 194, "jump": 90}[name]
                 )
-            for _ in range(count):
+            for control_step in range(count):
                 obs = env.get_observations()
                 full = obs["full_state"]
                 rep = wm.representation.represent(full)
                 aux = wm.representation.extract_aux_state(full)
                 sensor = wm.representation.compute_actor_sensor(
-                    rep, wm.sim_context.read(base), aux_state=aux, noisy=False
+                    rep,
+                    wm.sim_context.read(base),
+                    aux_state=aux,
+                    sim_actor_obs=obs["actor"] if cfg.actor_obs == "proprio" else None,
+                    noisy=False,
                 )
                 history = (
                     sensor[:, None].repeat(1, cfg.history_length, 1)
@@ -135,12 +190,22 @@ def main():
                     if cfg.slot_mix.get(s.name, 0) > 0
                 }
                 actions = actor(build_actor_obs_td(goals, history))
+                targets = actions * action_scale + action_offset
+                violation = (
+                    torch.maximum(
+                        target_limits[:, 0] - targets, targets - target_limits[:, 1]
+                    )
+                    .clamp(min=0)
+                    .amax(-1)
+                )
+                max_target_violation = torch.maximum(max_target_violation, violation)
                 pred_aux, pred_rep = wm.dynamics(
                     rep, actions, aux, wm.sim_context.read(base)
                 )
                 predicted = wm.representation.reconstruct_full_state(pred_aux, pred_rep)
                 next_obs, _, _, _ = env.step(actions)
                 actual = next_obs["full_state"]
+                check_simulation(actual, actions, args.output, name, control_step)
                 joints = env.num_actions
                 prediction_errors.append(
                     torch.stack(
@@ -161,6 +226,7 @@ def main():
                     ("pos", command.robot_body_pos_w - base.scene.env_origins[:, None]),
                     ("quat_wxyz", command.robot_body_quat_w),
                     ("reference", command.body_pos_w - base.scene.env_origins[:, None]),
+                    ("actions", actions),
                 ):
                     traces[key].append(tensor.cpu().numpy().copy())
             trace = {k: np.array(v) for k, v in traces.items()}
@@ -177,6 +243,13 @@ def main():
                 body_names=command.cfg.body_names,
             )
             results["actions"][name] = analyze(collision_model, trace)
+            results["actions"][name]["max_commanded_joint_limit_violation_rad"] = float(
+                max_target_violation.max()
+            )
+            if bounded and max_target_violation.max() > 1e-5:
+                raise RuntimeError(
+                    "Bounded actor commanded a target outside joint limits"
+                )
             rms = np.sqrt(np.mean(prediction_errors, axis=0))
             results["actions"][name]["one_step_dynamics_error"] = {
                 "root_position_rmse_m": float(rms[0]),
@@ -185,7 +258,9 @@ def main():
                 "note": "Frozen world-model prediction of the next measured state under the same actor action; nominal simulator parameters",
             }
             first = int(command.motion.motion_ends[clip])
-        (args.output / "summary.json").write_text(json.dumps(results, indent=2) + "\n")
+        (args.output / "summary.json").write_text(
+            json.dumps(results, indent=2, allow_nan=False) + "\n"
+        )
         print(json.dumps(results, indent=2))
     finally:
         env.close()

@@ -35,7 +35,16 @@ def get_spec():
     return spec
 
 
-def env_cfg(motion_files, play=False):
+def env_cfg(
+    motion_files,
+    play=False,
+    recipe="legacy",
+    solver_iterations=10,
+    physics_substeps=4,
+    line_search_iterations=20,
+):
+    if recipe not in {"legacy", "spineback-v2"}:
+        raise ValueError(f"Unknown training recipe: {recipe}")
     cfg = gencoord_env_cfg(play=play)
     drives = json.loads((CHARACTER / "assets/drives.json").read_text())
     model = mujoco.MjModel.from_xml_path(str(CHARACTER / "assets/spineback.xml"))
@@ -70,8 +79,17 @@ def env_cfg(motion_files, play=False):
         )
     }
     cfg.scene.sensors = ()
+    # Effort/stiffness scaling assumes low-gain robot servos. On this stiff rig
+    # it makes reference setpoints require raw outputs up to 83, with an
+    # action-change penalty larger than the entire tracking reward. V2 uses
+    # radians as action units; calibrated gains and torque ceilings are retained.
     cfg.actions["joint_pos"].scale = {
-        name: 0.25 * d["effort_limit"] / d["stiffness"] for name, d in drives.items()
+        name: (
+            1.0
+            if recipe == "spineback-v2"
+            else 0.25 * d["effort_limit"] / d["stiffness"]
+        )
+        for name, d in drives.items()
     }
     motion = cfg.commands["motion"]
     motion.anchor_body_name = "pelvis"
@@ -84,8 +102,10 @@ def env_cfg(motion_files, play=False):
     cfg.events["base_com"].params["asset_cfg"].body_names = ("chest",)
     cfg.viewer.body_name = "pelvis"
     cfg.viewer.distance = 7.0
-    cfg.sim.mujoco.timestep = 1 / 120
-    cfg.decimation = 4
+    cfg.sim.mujoco.timestep = 1 / (30 * physics_substeps)
+    cfg.decimation = physics_substeps
     cfg.sim.nconmax = 128
     cfg.sim.njmax = 1024
+    cfg.sim.mujoco.iterations = solver_iterations
+    cfg.sim.mujoco.ls_iterations = line_search_iterations
     return cfg

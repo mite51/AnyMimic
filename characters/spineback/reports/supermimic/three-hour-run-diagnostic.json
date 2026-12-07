@@ -1,0 +1,10 @@
+{
+  "motion": "run",
+  "protocol": "Same 16 final-checkpoint trials, no yaw alignment. Each pelvis is subtracted only for the relative-pose diagnostic; strict scores remain in world space.",
+  "median_trial_mean_pelvis_error_m": 0.574127197265625,
+  "median_final_pelvis_error_m": 1.1784069538116455,
+  "median_trial_mean_pelvis_relative_link_error_m": 0.08740527182817459,
+  "median_reference_forward_distance_m": 20.949600219726562,
+  "median_actual_forward_distance_m": 19.96564483642578,
+  "median_forward_distance_deficit_m": 0.983952522277832
+}

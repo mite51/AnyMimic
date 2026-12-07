@@ -19,9 +19,21 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--motions", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--recipe", choices=("legacy", "spineback-v2"), default="legacy"
+    )
+    parser.add_argument("--solver-iterations", type=int, default=10)
+    parser.add_argument("--physics-substeps", type=int, default=4)
+    parser.add_argument("--line-search-iterations", type=int, default=20)
     args = parser.parse_args()
     files = [args.motions / f"{a}.npz" for a in ("walk", "run", "stalk", "jump")]
-    cfg = env_cfg(files)
+    cfg = env_cfg(
+        files,
+        recipe=args.recipe,
+        solver_iterations=args.solver_iterations,
+        physics_substeps=args.physics_substeps,
+        line_search_iterations=args.line_search_iterations,
+    )
     model = Entity(cfg.scene.entities["robot"]).spec.compile()
     assert (model.nq, model.nv, model.nu) == (85, 84, 78)
     drives = json.loads((CHARACTER / "assets/drives.json").read_text())
@@ -71,12 +83,15 @@ def main():
     native = json.loads((args.motions / "manifest.json").read_text())
     result = {
         "status": "passed",
+        "recipe": args.recipe,
+        "solver_iterations": args.solver_iterations,
+        "line_search_iterations": args.line_search_iterations,
         "bodies": model.nbody - 1,
         "joints": model.nu,
         "mass_kg": float(model.body_mass.sum()),
         "frames": motion.time_step_total,
         "clips": motion.motion_names,
-        "physics_hz": 120,
+        "physics_hz": round(1 / cfg.sim.mujoco.timestep),
         "control_hz": 30,
         "native_reference_check": native,
         "packages": {

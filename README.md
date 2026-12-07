@@ -57,44 +57,21 @@ The original PPO study trained Spineback on four motions across three seeds, wit
 | AnyMimic residual | Corrects a prepared joint command. It reached the combined tracking and balance threshold by update 160 on every seed. |
 | ProtoMotions Mimic | Learns joint commands directly. Its clean-trained jump grew from 0.003 m at 640 updates to 0.55 m at 1,280. |
 | Mini-Brain v5 | The default for new characters. With clean training and live load estimates, it had the lowest mean tracking error, 0.074 m. |
-| SuperMimic · experimental | The full-size Spineback port trained for 41.2 minutes. It finished upright in 54/64 trials and passed 0/64 tracking trials; walking reached 0.98 m/s. |
+| SuperMimic · experimental | Needed additional training time: after three hours, 48/64 tracking passes, 64/64 upright and 0.198 m error. |
 
 Switching on local load estimates reduced paw slip in all six same-checkpoint tests under impact. Touchdown timing worsened, and upright finishes varied by seed. [Full Mimic report](docs/full-mimic-report.md)
 
 The [SuperMimic setup](characters/spineback/supermimic_adapter/README.md) reuses Spineback’s rig and motions with the official world-model learner. Its time-budget extension is separate from the 24-run PPO study.
 
-## SuperMimic experiment
+## SuperMimic
 
-We trained the [SuperMimic](https://github.com/HybridRobotics/supermimic) Spineback port for **41.2 minutes on the RTX 5090**, saving fixed checkpoints at 5.18, 5.77, 36.9 and 41.2 minutes. The full-size actor and world model started fresh. The final model collected **4,822,016 real transitions**. Balance and walking improved, while the run, stalk and jump still missed their references.
+SuperMimic required additional training time to reach similar walking, stalking and jumping behavior. After **180 minutes**, it passed **48/64 strict tracking trials** and finished upright in **64/64**. Running stayed upright at 3.44 m/s but fell behind the reference and failed the tracking threshold. This is one training seed; the PPO comparison averages three. [Full findings and training curves](docs/full-mimic-report.md#supermimic-training-progress) · [Replay and training setup](characters/spineback/supermimic_adapter/README.md)
 
-https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007
+https://github.com/user-attachments/assets/e980c0db-977d-4459-b902-a0b8ee0cf77d
 
-**[Watch the 22-second comparison](https://github.com/user-attachments/assets/ca9cd8bf-d3db-4258-a76c-ff1ed0b8c007)** · [5.18 min](https://github.com/user-attachments/assets/517906c1-ad4f-42c9-a0d8-a418e567eacc) · [5.77 min](https://github.com/user-attachments/assets/7d348bde-6727-483e-9d3a-f90921c688b6) · [36.9 min](https://github.com/user-attachments/assets/f649f3d4-49cd-4c65-93fa-44ff193ad000) · [41.2 min](https://github.com/user-attachments/assets/c1f13935-323d-4d79-a443-f7c10dc33d98)
+The comparison includes AnyMimic residual, ProtoMotions Mimic, Mini-Brain v5 and SuperMimic, with the reference at half size in the middle. Each panel shows its actual training time: about 36–41 minutes for the PPO policies and 180 minutes for SuperMimic.
 
-The collision-rig replay shows AnyMimic residual at upper left, ProtoMotions Mimic at upper right, Mini-Brain v5 at lower left and SuperMimic at lower right. The reference is centered at half the width and height of a controller panel, in its own column so it covers no controller. It uses seed 0 and phase-zero trial 0, with each panel labeled by its actual training time. Cameras follow each pelvis; forward travel starts at zero for each panel.
-
-| Clean training recipe | Training (min) | Training seeds | Tracking / 64 | Error (m) |
-| --- | --- | --- | --- | --- |
-| AnyMimic residual | 36.85 | 3 | 64.0 | 0.089 |
-| ProtoMotions Mimic | 36.90 | 3 | 64.0 | 0.092 |
-| SuperMimic port | 36.90 | 1 | 0 | 3.431 |
-| Mini-Brain v5 · live loads | 41.17 | 3 | 64.0 | 0.074 |
-| SuperMimic port | 41.20 | 1 | 0 | 3.185 |
-
-Baseline rows average three training seeds; SuperMimic is one seed. Error averages the four action medians of per-trial world-space link error. A pass requires every link to remain within 0.5 m throughout the motion. The time budgets are comparable, with different simulators, rewards, sampling and actuation. These are results for the current Spineback port.
-
-**Replay the included final model.** From `characters/spineback`, install the isolated runtime and score the packaged actor and world model. Converted reference clips are included, so this route does not require Isaac Lab or ProtoMotions.
-
-```bash
-./run supermimic setup
-./run supermimic score --run pretrained/supermimic-clean \
-  --checkpoint pretrained/supermimic-clean --horizon study \
-  --output ../../runs/supermimic/replay
-```
-
-[Training-time graph including SuperMimic](docs/anymimic/study-curves.png) · [Chart data](docs/anymimic/study-curves.json)
-
-Use `./run supermimic timed` for a fresh run through all four budgets. [Full time-budget findings and learning curves](docs/full-mimic-report.md#supermimic-at-the-same-training-time) · [Setup and training guide](characters/spineback/supermimic_adapter/README.md) · [Measurements, per-trial scores and checkpoint hashes](characters/spineback/reports/supermimic/time-budget.json) · [Fixed protocol](characters/spineback/supermimic_adapter/time-budget-protocol.json) · [Portable replay check](characters/spineback/reports/supermimic/portable-check.json)
+[Four-controller training graph](docs/anymimic/controller-training.png) · [Tracking and impact graphs](docs/anymimic/study-curves.png) · [Checkpoint measurements](characters/spineback/reports/supermimic/three-hour.json)
 
 ## Credits
 

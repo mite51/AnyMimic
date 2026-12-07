@@ -162,6 +162,54 @@
       "source_sha256": "7554d27abda6daee174cb459bdfedf67a0debe51583b0bc7583f6239155456a7",
       "upload_sha256": "7554d27abda6daee174cb459bdfedf67a0debe51583b0bc7583f6239155456a7",
       "upload_bytes": 6464002
+    },
+    "docs/anymimic/supermimic-v2-05.180min.mp4": {
+      "url": "https://github.com/user-attachments/assets/af3c82ff-78c0-44b3-9dfa-d7f1feccd9c2",
+      "source_sha256": "a571ab683da276df3bf26717b35aba0bde0d09f6bc6f9a1653bd25e4393361ee",
+      "upload_sha256": "a571ab683da276df3bf26717b35aba0bde0d09f6bc6f9a1653bd25e4393361ee",
+      "upload_bytes": 5749302
+    },
+    "docs/anymimic/supermimic-v2-15.000min.mp4": {
+      "url": "https://github.com/user-attachments/assets/44b8f4f1-05b0-4338-9067-b99facd0d23f",
+      "source_sha256": "68f6b694972b45ef379d1e9c55645874126512e85a0c41874c554c228b8c2621",
+      "upload_sha256": "68f6b694972b45ef379d1e9c55645874126512e85a0c41874c554c228b8c2621",
+      "upload_bytes": 5686056
+    },
+    "docs/anymimic/supermimic-v2-30.000min.mp4": {
+      "url": "https://github.com/user-attachments/assets/f088b2db-a4ac-4c78-934c-2aae19765d92",
+      "source_sha256": "fc9a3087a7bb1bf4132ab3f81809ac8c51d0101f5ebe93546d262e9ba55b55f2",
+      "upload_sha256": "fc9a3087a7bb1bf4132ab3f81809ac8c51d0101f5ebe93546d262e9ba55b55f2",
+      "upload_bytes": 5727610
+    },
+    "docs/anymimic/supermimic-v2-41.200min.mp4": {
+      "url": "https://github.com/user-attachments/assets/ea296ad7-930d-4587-aaf7-f3d729dfa8fe",
+      "source_sha256": "47d59565835a52dfa1947a412a3e28017306bd20e0d82455b5eef656936b2ff1",
+      "upload_sha256": "47d59565835a52dfa1947a412a3e28017306bd20e0d82455b5eef656936b2ff1",
+      "upload_bytes": 5729582
+    },
+    "docs/anymimic/supermimic-v2-60.000min.mp4": {
+      "url": "https://github.com/user-attachments/assets/f88174ca-ce24-425b-bf90-032a03778c28",
+      "source_sha256": "a6d5146d88cef55091791f3d14c2c170665f927abb23428ce9c8875b8cf90fd6",
+      "upload_sha256": "a6d5146d88cef55091791f3d14c2c170665f927abb23428ce9c8875b8cf90fd6",
+      "upload_bytes": 5710868
+    },
+    "docs/anymimic/supermimic-v2-120.000min.mp4": {
+      "url": "https://github.com/user-attachments/assets/8f18eacf-ec2c-4dbd-a43c-d85a84a19a8f",
+      "source_sha256": "5c4f6c46abdf683ea98c006b075f2618ad1df5b0065cb5143454b8a856c2a0d1",
+      "upload_sha256": "5c4f6c46abdf683ea98c006b075f2618ad1df5b0065cb5143454b8a856c2a0d1",
+      "upload_bytes": 5681322
+    },
+    "docs/anymimic/supermimic-v2-180.000min.mp4": {
+      "url": "https://github.com/user-attachments/assets/ce1dbc7f-7dbb-400b-a78c-17920edd2f79",
+      "source_sha256": "89eebfe1803f85ea5bdef8d12a66031de46f22df02b0a0dda73ad772825a9e5d",
+      "upload_sha256": "89eebfe1803f85ea5bdef8d12a66031de46f22df02b0a0dda73ad772825a9e5d",
+      "upload_bytes": 5689684
+    },
+    "docs/anymimic/supermimic-v2-180min-comparison.mp4": {
+      "url": "https://github.com/user-attachments/assets/e980c0db-977d-4459-b902-a0b8ee0cf77d",
+      "source_sha256": "726fa82d3a528612666eea63aa388b6d07c58f353efda8ea5b9ca6e0a3fb7b50",
+      "upload_sha256": "3fe7b38ddd581e20e4413d8076599775f8eed5053afff3741b17b503aa093b10",
+      "upload_bytes": 6648664
     }
   }
 }

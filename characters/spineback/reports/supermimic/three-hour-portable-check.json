@@ -1,0 +1,732 @@
+{
+  "comparison_eligible": false,
+  "recipe_version": "spineback-v2",
+  "actor_obs": "proprio",
+  "history_length": 10,
+  "bounded_actions": true,
+  "reset_observations_refreshed": true,
+  "physics_hz": 240,
+  "line_search_iterations": 50,
+  "simulator": "MuJoCo-Warp",
+  "checkpoint_sha256": "b03a6d7ebe4653361e9fe5750b01a39e36a68e26d08ef80490de63a1197c27a6",
+  "world_model_sha256": "5434057de8076434ab823e7065bf7a35794e282e3d1e635be3ec9da72a4c48ac",
+  "actions": {
+    "walk": {
+      "upright": 16,
+      "trials": 16,
+      "tracking_pass": 16,
+      "mean_link_error_m": 0.083120197057724,
+      "median_trial_mean_link_error_m": 0.08083422482013702,
+      "median_speed_m_s": 1.3510806560516357,
+      "median_peak_all_paw_clearance_m": -0.000335400732814628,
+      "control_steps_per_trial": 201,
+      "per_trial": [
+        {
+          "start_frame": 0,
+          "mean_link_error_m": 0.07392121851444244,
+          "max_link_error_m": 0.23608171939849854,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.0010127497649064787,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3480106592178345
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.06842648237943649,
+          "max_link_error_m": 0.22588959336280823,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0008311708832897391,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3483490943908691
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.07892707735300064,
+          "max_link_error_m": 0.2307262271642685,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.00015271450913306728,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3534694910049438
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.082741379737854,
+          "max_link_error_m": 0.23470869660377502,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.00015136855644973246,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.355237603187561
+        },
+        {
+          "start_frame": 3,
+          "mean_link_error_m": 0.10543274134397507,
+          "max_link_error_m": 0.2625221908092499,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0010046447795503677,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.355220079421997
+        },
+        {
+          "start_frame": 4,
+          "mean_link_error_m": 0.11502967774868011,
+          "max_link_error_m": 0.26946189999580383,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0010534793583631685,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3554117679595947
+        },
+        {
+          "start_frame": 5,
+          "mean_link_error_m": 0.10868268460035324,
+          "max_link_error_m": 0.2515600621700287,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0004049973662909323,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3560702800750732
+        },
+        {
+          "start_frame": 6,
+          "mean_link_error_m": 0.0708579421043396,
+          "max_link_error_m": 0.21525627374649048,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0010986907497059495,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3501911163330078
+        },
+        {
+          "start_frame": 6,
+          "mean_link_error_m": 0.07263698428869247,
+          "max_link_error_m": 0.22004565596580505,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.001049917913618359,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3510183095932007
+        },
+        {
+          "start_frame": 7,
+          "mean_link_error_m": 0.06519506871700287,
+          "max_link_error_m": 0.20496875047683716,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0003691678708577506,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3497939109802246
+        },
+        {
+          "start_frame": 8,
+          "mean_link_error_m": 0.07564401626586914,
+          "max_link_error_m": 0.22848506271839142,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.0008218152139677082,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3474370241165161
+        },
+        {
+          "start_frame": 9,
+          "mean_link_error_m": 0.0910094603896141,
+          "max_link_error_m": 0.24425075948238373,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.000534100649110858,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3528538942337036
+        },
+        {
+          "start_frame": 10,
+          "mean_link_error_m": 0.08623901754617691,
+          "max_link_error_m": 0.23717501759529114,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.00038149908120935216,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3511430025100708
+        },
+        {
+          "start_frame": 10,
+          "mean_link_error_m": 0.08326370269060135,
+          "max_link_error_m": 0.2225925624370575,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.0003886808636890948,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.35061514377594
+        },
+        {
+          "start_frame": 11,
+          "mean_link_error_m": 0.08414321392774582,
+          "max_link_error_m": 0.23170939087867737,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 9.10673785075311e-05,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3526785373687744
+        },
+        {
+          "start_frame": 12,
+          "mean_link_error_m": 0.06777240335941315,
+          "max_link_error_m": 0.2245648205280304,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0003016335947715054,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 1.3432475328445435
+        }
+      ],
+      "max_commanded_joint_limit_violation_rad": 0.0,
+      "one_step_dynamics_error": {
+        "root_position_rmse_m": 0.0007203115383163095,
+        "joint_position_rmse_rad": 0.009814594872295856,
+        "joint_velocity_rmse_rad_s": 0.5831685066223145,
+        "note": "Frozen world-model prediction of the next measured state under the same actor action; nominal simulator parameters"
+      }
+    },
+    "run": {
+      "upright": 16,
+      "trials": 16,
+      "tracking_pass": 0,
+      "mean_link_error_m": 0.5962740778923035,
+      "median_trial_mean_link_error_m": 0.5651557445526123,
+      "median_speed_m_s": 3.4431262016296387,
+      "median_peak_all_paw_clearance_m": 0.04860003278122593,
+      "control_steps_per_trial": 175,
+      "per_trial": [
+        {
+          "start_frame": 0,
+          "mean_link_error_m": 0.5278884768486023,
+          "max_link_error_m": 1.1902201175689697,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.048672475942225346,
+          "all_paw_clearance_above_15mm_s": 0.36666666666666664,
+          "speed_m_s": 3.47188663482666
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.3734760880470276,
+          "max_link_error_m": 1.1608011722564697,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.04278477833361133,
+          "all_paw_clearance_above_15mm_s": 0.3,
+          "speed_m_s": 3.4718966484069824
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.5633706450462341,
+          "max_link_error_m": 1.4975496530532837,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.05083808714911986,
+          "all_paw_clearance_above_15mm_s": 0.4,
+          "speed_m_s": 3.46451473236084
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.5659835934638977,
+          "max_link_error_m": 1.4114142656326294,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.04074214731080239,
+          "all_paw_clearance_above_15mm_s": 0.4,
+          "speed_m_s": 3.4493415355682373
+        },
+        {
+          "start_frame": 3,
+          "mean_link_error_m": 0.5135685205459595,
+          "max_link_error_m": 1.1925910711288452,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.03966203768144058,
+          "all_paw_clearance_above_15mm_s": 0.4666666666666667,
+          "speed_m_s": 3.4460270404815674
+        },
+        {
+          "start_frame": 4,
+          "mean_link_error_m": 0.6066423654556274,
+          "max_link_error_m": 1.6495063304901123,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.051853786264137613,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 3.402801036834717
+        },
+        {
+          "start_frame": 5,
+          "mean_link_error_m": 0.2588454484939575,
+          "max_link_error_m": 0.908617377281189,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.065824700240741,
+          "all_paw_clearance_above_15mm_s": 0.43333333333333335,
+          "speed_m_s": 3.539046049118042
+        },
+        {
+          "start_frame": 6,
+          "mean_link_error_m": 0.758864164352417,
+          "max_link_error_m": 1.4970048666000366,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.05043888850098238,
+          "all_paw_clearance_above_15mm_s": 0.5666666666666667,
+          "speed_m_s": 3.4130499362945557
+        },
+        {
+          "start_frame": 6,
+          "mean_link_error_m": 0.7306014895439148,
+          "max_link_error_m": 1.5366469621658325,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.034737167252578444,
+          "all_paw_clearance_above_15mm_s": 0.5333333333333333,
+          "speed_m_s": 3.4483797550201416
+        },
+        {
+          "start_frame": 7,
+          "mean_link_error_m": 0.5643279552459717,
+          "max_link_error_m": 1.473785400390625,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.043581483796087755,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 3.4240031242370605
+        },
+        {
+          "start_frame": 8,
+          "mean_link_error_m": 0.9507134556770325,
+          "max_link_error_m": 1.8510416746139526,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.06779320046797369,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 3.3833682537078857
+        },
+        {
+          "start_frame": 9,
+          "mean_link_error_m": 0.4043988585472107,
+          "max_link_error_m": 1.1604063510894775,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.06525875131233139,
+          "all_paw_clearance_above_15mm_s": 0.6,
+          "speed_m_s": 3.462519645690918
+        },
+        {
+          "start_frame": 10,
+          "mean_link_error_m": 0.8555577993392944,
+          "max_link_error_m": 1.6060552597045898,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.03383297662253246,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 3.362400770187378
+        },
+        {
+          "start_frame": 10,
+          "mean_link_error_m": 0.6784461736679077,
+          "max_link_error_m": 1.3129011392593384,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.04407952476054108,
+          "all_paw_clearance_above_15mm_s": 0.5333333333333333,
+          "speed_m_s": 3.420745849609375
+        },
+        {
+          "start_frame": 11,
+          "mean_link_error_m": 0.539962887763977,
+          "max_link_error_m": 1.4875869750976562,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.04852758962022652,
+          "all_paw_clearance_above_15mm_s": 0.36666666666666664,
+          "speed_m_s": 3.4135119915008545
+        },
+        {
+          "start_frame": 12,
+          "mean_link_error_m": 0.6477363109588623,
+          "max_link_error_m": 1.4600577354431152,
+          "finished_upright": true,
+          "tracking_pass": false,
+          "peak_all_paw_clearance_m": 0.06432867165486938,
+          "all_paw_clearance_above_15mm_s": 0.5666666666666667,
+          "speed_m_s": 3.44022536277771
+        }
+      ],
+      "max_commanded_joint_limit_violation_rad": 0.0,
+      "one_step_dynamics_error": {
+        "root_position_rmse_m": 0.002280596410855651,
+        "joint_position_rmse_rad": 0.033166952431201935,
+        "joint_velocity_rmse_rad_s": 2.2662734985351562,
+        "note": "Frozen world-model prediction of the next measured state under the same actor action; nominal simulator parameters"
+      }
+    },
+    "stalk": {
+      "upright": 16,
+      "trials": 16,
+      "tracking_pass": 16,
+      "mean_link_error_m": 0.06582867354154587,
+      "median_trial_mean_link_error_m": 0.0647435188293457,
+      "median_speed_m_s": 0.682294487953186,
+      "median_peak_all_paw_clearance_m": -0.0011519364408965616,
+      "control_steps_per_trial": 194,
+      "per_trial": [
+        {
+          "start_frame": 0,
+          "mean_link_error_m": 0.08514530211687088,
+          "max_link_error_m": 0.21735110878944397,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011160934148372326,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6893345713615417
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.08882035315036774,
+          "max_link_error_m": 0.21693582832813263,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0008740538338255777,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6878541111946106
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.06791952252388,
+          "max_link_error_m": 0.19028763473033905,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011593046279707864,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6837649345397949
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.06780027598142624,
+          "max_link_error_m": 0.19057300686836243,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.001157356748969357,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6838778853416443
+        },
+        {
+          "start_frame": 3,
+          "mean_link_error_m": 0.0632360428571701,
+          "max_link_error_m": 0.19111981987953186,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.001165144179776978,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6840621829032898
+        },
+        {
+          "start_frame": 4,
+          "mean_link_error_m": 0.05999388173222542,
+          "max_link_error_m": 0.18413542211055756,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011663871369681778,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6826133131980896
+        },
+        {
+          "start_frame": 5,
+          "mean_link_error_m": 0.059080660343170166,
+          "max_link_error_m": 0.18027837574481964,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.001182068710215367,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6819953918457031
+        },
+        {
+          "start_frame": 6,
+          "mean_link_error_m": 0.06676443666219711,
+          "max_link_error_m": 0.1878618746995926,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.001146516132823766,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6825935244560242
+        },
+        {
+          "start_frame": 6,
+          "mean_link_error_m": 0.06566772609949112,
+          "max_link_error_m": 0.1869194209575653,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011704258903199316,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6826069951057434
+        },
+        {
+          "start_frame": 7,
+          "mean_link_error_m": 0.06413494050502777,
+          "max_link_error_m": 0.18031761050224304,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011331804029844073,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.680956244468689
+        },
+        {
+          "start_frame": 8,
+          "mean_link_error_m": 0.06954893469810486,
+          "max_link_error_m": 0.17978118360042572,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011437008027369855,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6800791025161743
+        },
+        {
+          "start_frame": 9,
+          "mean_link_error_m": 0.06535210460424423,
+          "max_link_error_m": 0.171727254986763,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0011386492023702788,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6781079173088074
+        },
+        {
+          "start_frame": 10,
+          "mean_link_error_m": 0.058570485562086105,
+          "max_link_error_m": 0.17508459091186523,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.001100484560198789,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6742101311683655
+        },
+        {
+          "start_frame": 10,
+          "mean_link_error_m": 0.059806209057569504,
+          "max_link_error_m": 0.1751263588666916,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0010956086062388348,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.67425936460495
+        },
+        {
+          "start_frame": 11,
+          "mean_link_error_m": 0.0482642687857151,
+          "max_link_error_m": 0.17118309438228607,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0012273502203480058,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6748088598251343
+        },
+        {
+          "start_frame": 12,
+          "mean_link_error_m": 0.06315368413925171,
+          "max_link_error_m": 0.1620497703552246,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": -0.0012114288854405963,
+          "all_paw_clearance_above_15mm_s": 0.0,
+          "speed_m_s": 0.6752347350120544
+        }
+      ],
+      "max_commanded_joint_limit_violation_rad": 0.0,
+      "one_step_dynamics_error": {
+        "root_position_rmse_m": 0.0005090555641800165,
+        "joint_position_rmse_rad": 0.003976471722126007,
+        "joint_velocity_rmse_rad_s": 0.22882112860679626,
+        "note": "Frozen world-model prediction of the next measured state under the same actor action; nominal simulator parameters"
+      }
+    },
+    "jump": {
+      "upright": 16,
+      "trials": 16,
+      "tracking_pass": 16,
+      "mean_link_error_m": 0.05839411914348602,
+      "median_trial_mean_link_error_m": 0.05802112817764282,
+      "median_speed_m_s": 0.26133042573928833,
+      "median_peak_all_paw_clearance_m": 0.5353839010783363,
+      "control_steps_per_trial": 90,
+      "per_trial": [
+        {
+          "start_frame": 0,
+          "mean_link_error_m": 0.06584896147251129,
+          "max_link_error_m": 0.22444133460521698,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5391063394458563,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.27290695905685425
+        },
+        {
+          "start_frame": 0,
+          "mean_link_error_m": 0.057681191712617874,
+          "max_link_error_m": 0.20799610018730164,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5483255368106418,
+          "all_paw_clearance_above_15mm_s": 0.5333333333333333,
+          "speed_m_s": 0.2635965645313263
+        },
+        {
+          "start_frame": 0,
+          "mean_link_error_m": 0.06638689339160919,
+          "max_link_error_m": 0.25218677520751953,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5383654156104016,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.27084437012672424
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.052317000925540924,
+          "max_link_error_m": 0.21725019812583923,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5368561506407745,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.2602124512195587
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.05836106464266777,
+          "max_link_error_m": 0.21626076102256775,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5435676859895444,
+          "all_paw_clearance_above_15mm_s": 0.5333333333333333,
+          "speed_m_s": 0.258574515581131
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.05135015398263931,
+          "max_link_error_m": 0.21718837320804596,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5368996858271027,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.25989046692848206
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.05954562872648239,
+          "max_link_error_m": 0.2174416035413742,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5410833668794336,
+          "all_paw_clearance_above_15mm_s": 0.5333333333333333,
+          "speed_m_s": 0.24778413772583008
+        },
+        {
+          "start_frame": 1,
+          "mean_link_error_m": 0.057659804821014404,
+          "max_link_error_m": 0.2177308350801468,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5365168083292549,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.26244837045669556
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.05964134261012077,
+          "max_link_error_m": 0.21254180371761322,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5286717541986534,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.27202749252319336
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.06321986764669418,
+          "max_link_error_m": 0.2354508936405182,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5281235151919221,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.25723734498023987
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.06171134486794472,
+          "max_link_error_m": 0.22008801996707916,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5298192410595587,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.2673753499984741
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.057050589472055435,
+          "max_link_error_m": 0.22205965220928192,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5301203900572864,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.255950003862381
+        },
+        {
+          "start_frame": 2,
+          "mean_link_error_m": 0.06322105973958969,
+          "max_link_error_m": 0.2357112467288971,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5281652967373793,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.25715702772140503
+        },
+        {
+          "start_frame": 3,
+          "mean_link_error_m": 0.054752957075834274,
+          "max_link_error_m": 0.21383927762508392,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5342509938274177,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.26722994446754456
+        },
+        {
+          "start_frame": 3,
+          "mean_link_error_m": 0.05346806347370148,
+          "max_link_error_m": 0.21392588317394257,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5341138353724778,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.2690800428390503
+        },
+        {
+          "start_frame": 3,
+          "mean_link_error_m": 0.05209002271294594,
+          "max_link_error_m": 0.21998439729213715,
+          "finished_upright": true,
+          "tracking_pass": true,
+          "peak_all_paw_clearance_m": 0.5231930322165563,
+          "all_paw_clearance_above_15mm_s": 0.5,
+          "speed_m_s": 0.25199392437934875
+        }
+      ],
+      "max_commanded_joint_limit_violation_rad": 0.0,
+      "one_step_dynamics_error": {
+        "root_position_rmse_m": 0.000915026175789535,
+        "joint_position_rmse_rad": 0.00516439788043499,
+        "joint_velocity_rmse_rad_s": 0.4012623429298401,
+        "note": "Frozen world-model prediction of the next measured state under the same actor action; nominal simulator parameters"
+      }
+    }
+  },
+  "horizon": "study"
+}

@@ -15,6 +15,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from measure import ACTIONS, BASE, RUNS
+from render_report import render_markdown
 
 ROOT = Path.cwd().parents[1]
 REPORT = ROOT / "runs/physics-session"
@@ -28,9 +29,11 @@ LABEL = {
     "default-drops": "ProtoMotions Mimic · drop-trained",
     "v5-drops": "v5 · drop-trained",
 }
+ASSETS = {}
 
 
 def asset(source, name):
+    ASSETS[Path(source).resolve()] = name
     dest = REPORT / name
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists() and os.path.samefile(source, dest):
@@ -373,6 +376,7 @@ def main():
         )
     )
     downloads = [
+        (ROOT / "docs/anymimic/controller-training.png", "media/controller-training.png", "Controller learning time and tracking accuracy"),
         (ROOT / "docs/anymimic/study-curves.png", "media/study-curves.png", "Training-time comparison including SuperMimic"),
         (ROOT / "docs/anymimic/study-curves.json", "data/study-curves.json", "Training-time chart data"),
         (ROOT / "docs/anymimic/supermimic-pilot.mp4", "media/supermimic-pilot.mp4", "SuperMimic pilot replay"),
@@ -427,6 +431,33 @@ def main():
                 name = str(Path(movie).with_suffix("." + suffix))
                 downloads.append((ROOT / "docs/anymimic" / name, "media/" + name,
                                   "SuperMimic controller comparison " + suffix))
+    readiness = SPINE / "reports/supermimic/readiness.json"
+    if readiness.exists():
+        for name in ("readiness.json", "readiness-pilot-score.json", "readiness-pilot-audit.json",
+                     "readiness-legacy-score.json", "readiness-integration.json", "readiness-metrics.jsonl"):
+            downloads.append((readiness.with_name(name), "data/supermimic-" + name,
+                              "SuperMimic " + name))
+    three_hour = SPINE / "reports/supermimic/three-hour.json"
+    if three_hour.exists():
+        evidence = json.loads(three_hour.read_text())
+        for name in ("three-hour.json", "three-hour-audit.json", "three-hour-portable-check.json", "three-hour-run-diagnostic.json",
+                     "three-hour-metrics.jsonl", "three-hour-training.txt"):
+            downloads.append((three_hour.with_name(name), "data/supermimic-v2-" + name,
+                              "SuperMimic evidence: " + name))
+        for record in evidence["checkpoints"].values():
+            name = record["score_file"]
+            downloads.append((three_hour.with_name(name), "data/supermimic-v2-" + name,
+                              "SuperMimic checkpoint measurements: " + name))
+            name = record["video"]
+            downloads.append((ROOT / "docs/anymimic" / name, "media/" + name,
+                              "SuperMimic replay at " + str(record["training"]["target_minutes"]) + " minutes"))
+        for name in ("supermimic-v2-training.png", "supermimic-v2-180min-comparison.mp4",
+                     "supermimic-v2-180min-comparison.jpg"):
+            downloads.append((ROOT / "docs/anymimic" / name, "media/" + name,
+                              "SuperMimic " + ("training curve" if name.endswith(".png") else "four-controller comparison")))
+        for name in ("actor.pt", "world_model.pt", "run.json", "result.json"):
+            downloads.append((SPINE / "pretrained/supermimic-v2" / name,
+                              "models/supermimic-v2/" + name, "SuperMimic " + name))
     for skill in ["rig", "physics-rig", "motion-library", "physics-train"]:
         downloads.append(
             (
@@ -470,12 +501,15 @@ def main():
         if (REPORT / "data/long-study-640.json").is_file():
             study_section += '<p><a href="data/long-study-640.json">Download the 160-, 320- and 640-update scores, training times and 72 verified checkpoint hashes.</a></p>'
     template = jinja2.Environment(loader=jinja2.FileSystemLoader("comparison")).get_template("session.html")
+    archive_links = links(downloads)
+    (SPINE / "comparison/full-mimic-report.html").write_text(render_markdown(
+        ROOT / "docs/full-mimic-report.md", ROOT, ASSETS, asset, archive_links))
     full_report = template.render(
         full=True,
         **report_text,
         long_study=study_section,
         characters="".join(cards),
-        links=links(downloads),
+        links=archive_links,
         panel_table=table(
             ["Training recipe", "Walk", "Run", "Stalk", "Jump", "Verified hits"],
             panel_rows,
